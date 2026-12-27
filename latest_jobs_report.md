@@ -1,4 +1,4 @@
-# Job Hunter Sweep: Senior Associate Consultant (Recruitment & TA) (Last 24 Hours — 2026-12-26 23:22 IST)
+# Job Hunter Sweep: Senior Associate Consultant (Recruitment & TA) (Last 24 Hours — 2026-12-27 16:12 IST)
 
 *Estimated Match Scores (0–100) are generated based on profile alignment.*
 
@@ -7,354 +7,329 @@
 | Rank | Job Title | Company | Location / Work Mode | Posted Time | Experience Required | Salary | Match Score | Direct Apply Link |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | [Senior Recruitment Consultant / TA Specialist](https://www.iimjobs.com/j/talent-acquisition-role-it-1740105) | Michael Page | Bengaluru, India (Hybrid (3 days WFO / 2 days WFH)) | 1 hour ago (1-6h) | 3-7 years | INR 18,00,000 - 28,00,000 | 98/100 | [Direct Apply](https://www.iimjobs.com/j/talent-acquisition-role-it-1740105) |
-| 2 | [Talent Acquisition Specialist](https://in.indeed.com/viewjob?jk=b5709cd6c04ab341) | Job Search | Remote, India (Remote / WFH) | 2026-12-26 (Active Opening) | 2–5 Years | INR 272,481 - 400,000 | 97/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=b5709cd6c04ab341) |
-| 3 | [Senior IT Recruiter](https://in.indeed.com/viewjob?jk=0c69b15159b0a3c1) | Mikky Publication Services Pvt Ltd | HR, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 30,000 - 40,000 | 95/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=0c69b15159b0a3c1) |
-| 4 | [Talent Acquisition Specialist](https://www.linkedin.com/jobs/view/4506393514) | Indira IVF Group | Mumbai, Maharashtra, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 94/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506393514) |
-| 5 | [It Recruiter](https://www.naukri.com/job-listings-it-recruiter-kiya-ai-mumbai-navi-mumbai-3-to-4-years-211226014180) | Kiya.ai | Mumbai(Airoli), Navi Mumbai, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 94/100 | [Direct Apply](https://www.naukri.com/job-listings-it-recruiter-kiya-ai-mumbai-navi-mumbai-3-to-4-years-211226014180) |
-| 6 | [Technical Recruiter](https://www.naukri.com/job-listings-technical-recruiter-soundlines-consultancy-mumbai-new-delhi-pune-1-to-6-years-261226005103) | Soundlines Consultancy | Mumbai, New Delhi, Pune, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 400,000 - 600,000 | 94/100 | [Direct Apply](https://www.naukri.com/job-listings-technical-recruiter-soundlines-consultancy-mumbai-new-delhi-pune-1-to-6-years-261226005103) |
-| 7 | [Talent Acquisition Specialist](https://www.linkedin.com/jobs/view/4506603233) | Godrej Enterprises Group | Mumbai, Maharashtra, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 94/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506603233) |
-| 8 | [Talent Acquisition Specialist](https://in.indeed.com/viewjob?jk=4aea83edfac35373) | Solar Pawar | MH, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 94/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=4aea83edfac35373) |
-| 9 | [US IT Recruitment Consultant (30 Days Internship) Night Shifts](https://www.naukri.com/job-listings-us-it-recruitment-consultant-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000148) | Vcloud Technologies Investment | Hyderabad, India (Hybrid / On-site) | 2026-12-25 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 94/100 | [Direct Apply](https://www.naukri.com/job-listings-us-it-recruitment-consultant-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000148) |
-| 10 | [US IT Talent Acquisition Specialist (30 Days Internship) Night Shifts](https://www.naukri.com/job-listings-us-it-talent-acquisition-specialist-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000144) | Vcloud Technologies Investment | Hyderabad, India (Hybrid / On-site) | 2026-12-25 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 94/100 | [Direct Apply](https://www.naukri.com/job-listings-us-it-talent-acquisition-specialist-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000144) |
-| 11 | [US IT Recruiter (30 Days Internship) Night Shifts](https://www.naukri.com/job-listings-us-it-recruiter-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000048) | Vcloud Technologies Investment | Hyderabad, India (Hybrid / On-site) | 2026-12-25 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 94/100 | [Direct Apply](https://www.naukri.com/job-listings-us-it-recruiter-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000048) |
+| 2 | [Talent Acquisition Specialist](https://www.linkedin.com/jobs/view/4506603233) | Godrej Enterprises Group | Mumbai, Maharashtra, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 94/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506603233) |
+| 3 | [Walk-in || It Recruiter](https://www.naukri.com/job-listings-it-recruiter-primus-global-technologies-bengaluru-1-to-3-years-271226003207) | Primus Global Technologies | Bengaluru, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 475,000 | 94/100 | [Direct Apply](https://www.naukri.com/job-listings-it-recruiter-primus-global-technologies-bengaluru-1-to-3-years-271226003207) |
+| 4 | [It Recruiter](https://www.naukri.com/job-listings-it-recruiter-esoftlabs-hyderabad-0-to-3-years-271226002859) | Esoftlabs | Hyderabad, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 100,000 - 400,000 | 94/100 | [Direct Apply](https://www.naukri.com/job-listings-it-recruiter-esoftlabs-hyderabad-0-to-3-years-271226002859) |
+| 5 | [Talent Acquisition Specialist](https://www.naukri.com/job-listings-talent-acquisition-specialist-aaron-consultant-mumbai-3-to-5-years-271226000036) | Aaron Consultant | Mumbai(Worli), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 425,000 - 500,000 | 94/100 | [Direct Apply](https://www.naukri.com/job-listings-talent-acquisition-specialist-aaron-consultant-mumbai-3-to-5-years-271226000036) |
+| 6 | [It Recruiter](https://www.naukri.com/job-listings-it-recruiter-orcapod-consulting-services-mumbai-all-areas-0-to-3-years-111126017637) | Orcapod Consulting Services | India (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 94/100 | [Direct Apply](https://www.naukri.com/job-listings-it-recruiter-orcapod-consulting-services-mumbai-all-areas-0-to-3-years-111126017637) |
+| 7 | [RECRUITER-SENIOR RECRUITER-ACCOUNT MANAGER](https://www.linkedin.com/jobs/view/4505516378) | CGT Solutions | Bengaluru, Karnataka, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 94/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505516378) |
+| 8 | [Talent Acquisition Specialist](https://www.linkedin.com/jobs/view/4452780546) | Infobip | Mumbai Metropolitan Region (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 94/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4452780546) |
+| 9 | [It Recruiter](https://www.naukri.com/job-listings-it-recruiter-kiya-ai-mumbai-navi-mumbai-3-to-4-years-211226014180) | Kiya.ai | Mumbai(Airoli), Navi Mumbai, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 94/100 | [Direct Apply](https://www.naukri.com/job-listings-it-recruiter-kiya-ai-mumbai-navi-mumbai-3-to-4-years-211226014180) |
+| 10 | [REMOTE - US IT Recruiter](https://www.linkedin.com/jobs/view/4504937538) | PEOPLE FORCE CONSULTING INC | India (Remote / WFH) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 94/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504937538) |
+| 11 | [Technical Recruiter - Contractual](https://www.linkedin.com/jobs/view/4506639450) | Franklin Templeton | Greater Hyderabad Area (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 94/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506639450) |
 | 12 | [UK IT Recruiter](https://in.indeed.com/viewjob?jk=6cd451d4a163038b) | HireVibe Talent Solutions | TS, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 400,000 - 800,000 | 94/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=6cd451d4a163038b) |
-| 13 | [Senior Talent Acquisition Specialist](https://www.linkedin.com/jobs/view/4464106098) | Execaire Aviation | Dorval, Quebec, Canada (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4464106098) |
-| 14 | [Talent Acquisition Specialist](https://www.linkedin.com/jobs/view/4497578130) | Alto-Shaam, Inc. | Menomonee Falls, WI, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4497578130) |
-| 15 | [Talent Acquisition Specialist](https://www.linkedin.com/jobs/view/4504710311) | Tire Mall الديار الخضراء | Baghdad, Baghdad Governorate, Iraq (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504710311) |
-| 16 | [Bilingual Talent Acquisition Specialist (Spanish Required)](https://www.linkedin.com/jobs/view/4497571868) | Sinacola | Frisco, TX, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4497571868) |
-| 17 | [Talent Acquisition Specialist](https://www.linkedin.com/jobs/view/4452803804) | MR DIY Philippines | Quezon City, National Capital Region, Philippines (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4452803804) |
-| 18 | [Senior Recruiter (Tech)](https://www.linkedin.com/jobs/view/4489239426) | Zocdoc | Pune Division, Maharashtra, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4489239426) |
-| 19 | [Senior Talent Acquisition Specialist](https://www.linkedin.com/jobs/view/4498868921) | Omnicom Precision Marketing | Chicago, IL, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4498868921) |
-| 20 | [Talent Acquisition Specialist](https://www.linkedin.com/jobs/view/4464654718) | Green Infrastructure Partners | Markham, Ontario, Canada (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4464654718) |
-| 21 | [Recruiter/Senior Recruiter (Experienced Hire) - Human Resources - Hong Kong (107436)](https://www.linkedin.com/jobs/view/4490592491) | Deloitte | Hong Kong SAR (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4490592491) |
-| 22 | [Senior Recruiter -  IT & BFSI](https://www.naukri.com/job-listings-senior-recruiter-it-bfsi-prowiz-consulting-noida-2-to-7-years-060826000539) | Prowiz Consulting | Noida(Sector 32), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 250,000 - 500,000 | 86/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-recruiter-it-bfsi-prowiz-consulting-noida-2-to-7-years-060826000539) |
-| 23 | [Walk-in || Non It Recruiter | Manufacturing | Automotive](https://www.naukri.com/job-listings-non-it-recruiter-manufacturing-automotive-sp-staffing-sriperumbudur-2-to-7-years-261226007031) | SP Staffing | Sriperumbudur, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.naukri.com/job-listings-non-it-recruiter-manufacturing-automotive-sp-staffing-sriperumbudur-2-to-7-years-261226007031) |
-| 24 | [Senior Recruiter](https://www.naukri.com/job-listings-senior-recruiter-strelema-pune-0-to-1-years-261226006343) | Strelema | Pune(Senapati Bapat Road), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 240,000 - 360,000 | 86/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-recruiter-strelema-pune-0-to-1-years-261226006343) |
-| 25 | [Talent Acquisition Specialist](https://www.naukri.com/job-listings-talent-acquisition-specialist-kanakadurga-finance-vijayawada-1-to-5-years-261226005501) | Kanakadurga Finance | Vijayawada(Autonagar), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 450,000 | 86/100 | [Direct Apply](https://www.naukri.com/job-listings-talent-acquisition-specialist-kanakadurga-finance-vijayawada-1-to-5-years-261226005501) |
-| 26 | [NON IT Recruiter - RPO (Recruitment Process Outsourcing)](https://www.naukri.com/job-listings-non-it-recruiter-rpo-recruitment-process-outsourcing-career-tree-hr-solutions-sriperumbudur-thiruvallur-1-to-6-years-261226004327) | Career Tree Hr Solutions | Sriperumbudur, Thiruvallur, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 250,000 - 375,000 | 86/100 | [Direct Apply](https://www.naukri.com/job-listings-non-it-recruiter-rpo-recruitment-process-outsourcing-career-tree-hr-solutions-sriperumbudur-thiruvallur-1-to-6-years-261226004327) |
-| 27 | [IT Recruiter (Night Shift)](https://www.linkedin.com/jobs/view/4504111435) | ArrowCore Group | Noida, Uttar Pradesh, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504111435) |
-| 28 | [US IT Recruiter](https://www.linkedin.com/jobs/view/4502188873) | LanceSoft, Inc. | Noida, Uttar Pradesh, India (Hybrid / On-site) | 2026-12-25 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4502188873) |
-| 29 | [Senior Technical Recruiter](https://www.linkedin.com/jobs/view/4480083377) | Nominal | New York, NY, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4480083377) |
-| 30 | [Technical Recruiter - APAC](https://www.linkedin.com/jobs/view/4482513358) | Cognition | Singapore (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4482513358) |
-| 31 | [Technical Recruiter (Engineering)](https://www.linkedin.com/jobs/view/4472371705) | Scribe | San Francisco, CA, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4472371705) |
-| 32 | [Technical Recruiter](https://www.linkedin.com/jobs/view/4498872402) | American Bureau of Shipping (ABS) | Houston, TX, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4498872402) |
-| 33 | [US IT Recruiter](https://www.linkedin.com/jobs/view/4505292378) | N2P Systems | Chennai, Tamil Nadu, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505292378) |
-| 34 | [Senior Technical Recruiter](https://www.linkedin.com/jobs/view/4488584255) | David AI | New York, NY, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4488584255) |
-| 35 | [Senior Recruitment Consultant (m/w/d) TECH & IT](https://www.linkedin.com/jobs/view/4506381124) | mamgo | Talente 🔗 Jobs | Cologne, North Rhine-Westphalia, Germany (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506381124) |
-| 36 | [Technical Recruiter, Core Engineering](https://www.linkedin.com/jobs/view/4495744811) | Cognition | San Francisco, CA, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4495744811) |
-| 37 | [Senior Technical Recruiter](https://www.linkedin.com/jobs/view/4489507007) | Xometry | Waltham, MA, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4489507007) |
-| 38 | [Lead Technical Recruiter, Federal](https://www.linkedin.com/jobs/view/4496134540) | Okta | Washington, DC, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4496134540) |
-| 39 | [Technical Recruiter - Phoenix, AZ](https://www.linkedin.com/jobs/view/4328929396) | Black Diamond Networks | Phoenix, AZ, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4328929396) |
-| 40 | [Rruitment Consultant / Senior Recruitment Consultant](https://www.linkedin.com/jobs/view/4506389202) | EnviroDynamics Solutions Pte Ltd | Singapore, Singapore (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506389202) |
-| 41 | [Technical Recruiter](https://www.linkedin.com/jobs/view/4490550404) | Snowflake | Menlo Park, CA, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4490550404) |
-| 42 | [Talent Acquisition Specialist](https://www.linkedin.com/jobs/view/4505298137) | Talemexa | UK (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505298137) |
-| 43 | [US IT Recruiter](https://www.linkedin.com/jobs/view/4505290170) | SHARDA CONSULTANCY SERVICES | Greater Lucknow Area (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505290170) |
-| 44 | [AVP, Senior Recruiter](https://www.linkedin.com/jobs/view/4480042237) | Ares Management | Tokyo, Tokyo, Japan (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4480042237) |
-| 45 | [Technical Recruiter - Japan](https://www.linkedin.com/jobs/view/4482519129) | Cognition | Tokyo, Tokyo, Japan (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4482519129) |
-| 46 | [V.I.E - APAC Talent Acquisition Specialist](https://www.linkedin.com/jobs/view/4498538197) | Air Liquide | Minami-ku, Kyoto, Japan (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4498538197) |
-| 47 | [Talent Acquisition Specialist](https://www.naukri.com/job-listings-talent-acquisition-specialist-manpowergroup-services-india-kolkata-6-to-11-years-261226003841) | Manpowergroup Services India | Kolkata, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 700,000 - 1,200,000 | 86/100 | [Direct Apply](https://www.naukri.com/job-listings-talent-acquisition-specialist-manpowergroup-services-india-kolkata-6-to-11-years-261226003841) |
-| 48 | [HR Recruiter (Non-IT)](https://in.indeed.com/viewjob?jk=10c21bbdcc63604f) | Grafx | Remote, India (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 10,000 - 14,000 | 82/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=10c21bbdcc63604f) |
-| 49 | [Strategic HR Manager – Oxford School](https://in.indeed.com/viewjob?jk=4692fc689f018797) | OXFORD INTERNATIONAL SCHOOL | MH, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 40,000 - 70,000 | 82/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=4692fc689f018797) |
-| 50 | [Senior Full Stack Software Engineer (Python & React)](https://automattic.com/work-with-us/) | Automattic | Worldwide Remote (Remote / WFH) | 2 hours ago (1-6h) | 4-8 years | USD $120,000 - $160,000 | 82/100 | [Direct Apply](https://automattic.com/work-with-us/) |
-| 51 | [FP&A Lead (Strategic Growth & Forecasting)](https://stripe.com/jobs) | Stripe | Remote (Global / USA) (Remote / WFH) | Posted today (12-24h) | 4-8 years | USD $125,000 - $165,000 | 82/100 | [Direct Apply](https://stripe.com/jobs) |
-| 52 | [Technical Talent Sourcing Specialist](https://careers.microsoft.com/us/en/job/1749102) | Microsoft | Bengaluru / Hyderabad, India (Hybrid (3 days WFO / 2 days WFH)) | 2 hours ago (1-6h) | 3-7 years | INR 24,00,000 - 35,00,000 | 82/100 | [Direct Apply](https://careers.microsoft.com/us/en/job/1749102) |
-| 53 | [Senior HR Recruiter](https://in.indeed.com/viewjob?jk=9af276f3d3bccc76) | Mikky Publication Services Pvt. Ltd. | HR, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | 3–6 years | INR 25,000 - 40,000 | 80/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=9af276f3d3bccc76) |
-| 54 | [Contractual Recruiter](https://www.naukri.com/job-listings-contractual-recruiter-protiviti-india-gurugram-bengaluru-3-to-7-years-261226008202) | Protiviti India | Gurugram, Bengaluru, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-contractual-recruiter-protiviti-india-gurugram-bengaluru-3-to-7-years-261226008202) |
-| 55 | [Hr Executive And Recruiter](https://www.naukri.com/job-listings-hr-executive-and-recruiter-onniglane-digital-passage-solutions-hyderabad-bengaluru-2-to-6-years-261226007533) | Onniglane Digital Passage Solutions | Hyderabad, Bengaluru, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 800,000 - 1,800,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-executive-and-recruiter-onniglane-digital-passage-solutions-hyderabad-bengaluru-2-to-6-years-261226007533) |
-| 56 | [Hiring For Recruiter For Non IT - CtoH- WFO](https://www.naukri.com/job-listings-hiring-for-recruiter-for-non-it-ctoh-wfo-iitjobs-inc-hyderabad-2-to-5-years-261226007427) | Iitjobs Inc. | Hyderabad, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-hiring-for-recruiter-for-non-it-ctoh-wfo-iitjobs-inc-hyderabad-2-to-5-years-261226007427) |
-| 57 | [Walk-in || Human Resource Recruiter](https://www.naukri.com/job-listings-human-resource-recruiter-icici-lombard-navi-mumbai-1-to-5-years-261226007274) | ICICI Lombard | Navi Mumbai, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 250,000 - 325,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-human-resource-recruiter-icici-lombard-navi-mumbai-1-to-5-years-261226007274) |
-| 58 | [Senior Human Resource Executive](https://www.naukri.com/job-listings-senior-human-resource-executive-olyx-global-hr-hyderabad-4-to-9-years-261226006879) | Olyx Global Hr | Hyderabad, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 500,000 - 1,200,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-human-resource-executive-olyx-global-hr-hyderabad-4-to-9-years-261226006879) |
-| 59 | [Walk-in || HR Recruiter / Day Shift / 12th & grad / Immediate Joiners!!!!](https://www.naukri.com/job-listings-hr-recruiter-day-shift-12th-grad-immediate-joiners-jobshop-bengaluru-0-to-5-years-261226005126) | JobShop | Bengaluru, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 350,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-recruiter-day-shift-12th-grad-immediate-joiners-jobshop-bengaluru-0-to-5-years-261226005126) |
-| 60 | [Contract Recruitment Team Lead](https://www.naukri.com/job-listings-contract-recruitment-team-lead-people-prime-worldwide-hyderabad-3-to-6-years-261226004930) | People Prime Worldwide | Hyderabad, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 350,000 - 600,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-contract-recruitment-team-lead-people-prime-worldwide-hyderabad-3-to-6-years-261226004930) |
-| 61 | [Senior Hiring Executive](https://www.linkedin.com/jobs/view/4505287104) | Concept Clothing Pvt. Ltd. | Gurugram, Haryana, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505287104) |
-| 62 | [Recruiter](https://www.linkedin.com/jobs/view/4505272906) | Accadmix | Gurugram, Haryana, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505272906) |
-| 63 | [Sr. Associate - HR](https://www.linkedin.com/jobs/view/4505502015) | Filo | Gurugram, Haryana, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505502015) |
-| 64 | [Human Resources Executive](https://www.linkedin.com/jobs/view/4502943194) | BookMyTourNow | Gurugram, Haryana, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4502943194) |
-| 65 | [Manager - Placements](https://www.linkedin.com/jobs/view/4504971883) | School of Inspired Leadership | Gurugram, Haryana, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504971883) |
-| 66 | [HR – People & Operations Executive](https://www.linkedin.com/jobs/view/4505293063) | RCLASHERS MEDIA | Gurugram, Haryana, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505293063) |
-| 67 | [Sr.Manager / AGM Talent Acquisition](https://www.linkedin.com/jobs/view/4505295240) | Best Group | Gurugram, Haryana, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505295240) |
-| 68 | [Human Resources Executive](https://www.linkedin.com/jobs/view/4504292788) | Orbit Verify | Gurugram, Haryana, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504292788) |
-| 69 | [Human Resources Lead](https://www.linkedin.com/jobs/view/4503885454) | GoodSpace AI | Gurugram, Haryana, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4503885454) |
-| 70 | [Application Packaging Engineer](https://www.naukri.com/job-listings-application-packaging-engineer-black-and-white-business-solutions-noida-gurugram-delhi-ncr-3-to-7-years-261226002845) | Black And White Business Solutions | Gurugram, Noida, Delhi / NCR, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 500,000 - 1,500,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-application-packaging-engineer-black-and-white-business-solutions-noida-gurugram-delhi-ncr-3-to-7-years-261226002845) |
-| 71 | [Configuration Management Engineers](https://www.naukri.com/job-listings-configuration-management-engineers-black-and-white-business-solutions-noida-gurugram-delhi-ncr-5-to-10-years-261226002610) | Black And White Business Solutions | Gurugram, Noida, Delhi / NCR, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 650,000 - 1,650,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-configuration-management-engineers-black-and-white-business-solutions-noida-gurugram-delhi-ncr-5-to-10-years-261226002610) |
-| 72 | [HR Officer](https://www.linkedin.com/jobs/view/4504295277) | Duruper | Bengaluru, Karnataka, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504295277) |
-| 73 | [People Lead (Talent Acquisition & HR)](https://www.linkedin.com/jobs/view/4473736707) | Weekday (YC W21) | Bengaluru, Karnataka, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4473736707) |
-| 74 | [Associate, Talent Acquisition Sourcer](https://www.linkedin.com/jobs/view/4490391590) | Revantage, A Blackstone Portfolio Company | Bengaluru, Karnataka, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4490391590) |
-| 75 | [Recruitment](https://www.linkedin.com/jobs/view/4504715144) | TalMentra - Talent and Learning Solutions Private Limited | Greater Bengaluru Area (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504715144) |
-| 76 | [RECRUITMENT LEAD L2](https://www.linkedin.com/jobs/view/4506368731) | Wipro | Bengaluru, Karnataka, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506368731) |
-| 77 | [HR GENERALIST (FROM B2B INDUSTRY)](https://www.linkedin.com/jobs/view/4505279511) | CAREERBLOC ~ | Bengaluru, Karnataka, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505279511) |
-| 78 | [SM/AD – Talent Acquisition (Leadership Hiring)](https://www.linkedin.com/jobs/view/4428483843) | CoinDCX | Bengaluru, Karnataka, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4428483843) |
-| 79 | [Human Resources Intern](https://www.linkedin.com/jobs/view/4504702066) | NDHR Technologies | Bengaluru North, Karnataka, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504702066) |
-| 80 | [Placement & Corporate Relations Manager](https://www.linkedin.com/jobs/view/4504714163) | Proxima Skills Academy | Bengaluru, Karnataka, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504714163) |
-| 81 | [Human Resources Officer](https://www.linkedin.com/jobs/view/4506605560) | Hyatt Centric | Bengaluru, Karnataka, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506605560) |
-| 82 | [Senior Consultant - PAS WKFA - National - CNS-PC-Talent - BLR/HYD/Mumbai](https://www.linkedin.com/jobs/view/4462268249) | EY | Bengaluru, Karnataka, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4462268249) |
-| 83 | [Assistant Manager Human Resources](https://www.linkedin.com/jobs/view/4506397913) | Hyatt Centric | Bengaluru, Karnataka, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506397913) |
-| 84 | [Talent Acquisition Manager](https://www.naukri.com/job-listings-talent-acquisition-manager-smruthi-gowda-infrastructure-bengaluru-6-to-11-years-261226003840) | Smruthi Gowda Infrastructure | Bengaluru(Raja Rajeshwari Nagar), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 400,000 - 900,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-talent-acquisition-manager-smruthi-gowda-infrastructure-bengaluru-6-to-11-years-261226003840) |
-| 85 | [Team Leader(recruitment consultancy ) JP Nagar day shift salary 50k](https://www.naukri.com/job-listings-team-leader-recruitment-consultancy-jp-nagar-day-shift-salary-50k-ignites-human-capital-bengaluru-0-to-5-years-261226003800) | Ignites Human Capital | Bengaluru(JP Nagar), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 650,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-team-leader-recruitment-consultancy-jp-nagar-day-shift-salary-50k-ignites-human-capital-bengaluru-0-to-5-years-261226003800) |
-| 86 | [Recruiter Work From Home(BPO Recruitment experience is must)salary 15k](https://www.naukri.com/job-listings-recruiter-work-from-home-bpo-recruitment-experience-is-must-salary-15k-ignites-human-capital-bengaluru-1-to-2-years-261226003793) | Ignites Human Capital | India (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 125,000 - 250,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-recruiter-work-from-home-bpo-recruitment-experience-is-must-salary-15k-ignites-human-capital-bengaluru-1-to-2-years-261226003793) |
-| 87 | [Field Recruiter](https://www.naukri.com/job-listings-field-recruiter-servicecare-pune-chennai-bengaluru-3-to-5-years-261226003578) | Servicecare | Bengaluru(Domlur), Pune(Aundh), Chennai(Guindy), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-field-recruiter-servicecare-pune-chennai-bengaluru-3-to-5-years-261226003578) |
-| 88 | [Talent Acquisition Executive](https://www.naukri.com/job-listings-talent-acquisition-executive-nobroker-bengaluru-0-to-3-years-101026011710) | NoBroker | Bengaluru, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-talent-acquisition-executive-nobroker-bengaluru-0-to-3-years-101026011710) |
-| 89 | [Talent Acquisition Executive](https://www.naukri.com/job-listings-talent-acquisition-executive-k12-techno-services-bengaluru-0-to-3-years-201126014735) | K12 Techno Services | Bengaluru, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 350,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-talent-acquisition-executive-k12-techno-services-bengaluru-0-to-3-years-201126014735) |
-| 90 | [Dot Net Fullstack Developer](https://www.naukri.com/job-listings-dot-net-fullstack-developer-black-and-white-business-solutions-bangalore-rural-bengaluru-8-to-13-years-261226002538) | Black And White Business Solutions | Bengaluru, Bangalore Rural, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 1,200,000 - 2,200,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-dot-net-fullstack-developer-black-and-white-business-solutions-bangalore-rural-bengaluru-8-to-13-years-261226002538) |
-| 91 | [IT Recruitment Manager](https://www.naukri.com/job-listings-it-recruitment-manager-seacross-recruitment-services-hyderabad-bengaluru-mumbai-all-areas-5-to-10-years-101126008275) | Seacross Recruitment Services | Bengaluru, Hyderabad, Mumbai (All Areas), India (Hybrid / On-site) | 2026-12-25 (Active Opening) | See JD (Est. 2-6 yrs) | INR 1,000,000 - 1,800,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-it-recruitment-manager-seacross-recruitment-services-hyderabad-bengaluru-mumbai-all-areas-5-to-10-years-101126008275) |
-| 92 | [Senior Talent Acquisition Consultant - Mumbai](https://www.linkedin.com/jobs/view/4428410244) | Plante Moran | Mumbai, Maharashtra, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4428410244) |
-| 93 | [HR Recruiter](https://www.linkedin.com/jobs/view/4506394373) | Amitoje India | Mumbai, Maharashtra, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506394373) |
-| 94 | [HR Recruiter](https://www.linkedin.com/jobs/view/4505272814) | Salexi HR Advisory Pvt. Ltd | Mumbai, Maharashtra, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505272814) |
-| 95 | [Human Resources Relationship Manager](https://www.linkedin.com/jobs/view/4504288902) | ClayCo. Cosmetics Private Limited | Mumbai, Maharashtra, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504288902) |
-| 96 | [Talent Acquisition Intern](https://www.linkedin.com/jobs/view/4504298317) | Expertrons | Mumbai Metropolitan Region (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504298317) |
-| 97 | [Human Resources (HR) Internship in Mumbai](https://www.linkedin.com/jobs/view/4506375475) | IIEDM - Digital Marketing Institute | Mumbai Metropolitan Region (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506375475) |
-| 98 | [Human Resources Operations Intern](https://www.linkedin.com/jobs/view/4504706220) | Scale100x.ai | Mumbai, Maharashtra, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504706220) |
-| 99 | [HR Assistant](https://in.indeed.com/viewjob?jk=f980127a5c3b179e) | Duracool Airconditioning | MH, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | 0-2yrs | INR 15,000 - 25,000 | 79/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=f980127a5c3b179e) |
-| 100 | [Walk In - Executive Talent Acquisition (Male only)](https://www.naukri.com/job-listings-walk-in-executive-talent-acquisition-male-only-malabar-gold-diamonds-mumbai-1-to-5-years-021126003768) | MALABAR GOLD & DIAMONDS | Mumbai(Andheri MIDC), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-walk-in-executive-talent-acquisition-male-only-malabar-gold-diamonds-mumbai-1-to-5-years-021126003768) |
-| 101 | [Talent Acquisition Executive](https://www.naukri.com/job-listings-talent-acquisition-executive-wunderbar-kids-mumbai-1-to-3-years-261226003380) | Wunderbar Kids | Mumbai(Chembur), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 300,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-talent-acquisition-executive-wunderbar-kids-mumbai-1-to-3-years-261226003380) |
-| 102 | [Human Resource Recruiter](https://www.naukri.com/job-listings-human-resource-recruiter-vrinda-global-mumbai-1-to-3-years-261226002964) | Vrinda Global | Mumbai(Goregaon), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-human-resource-recruiter-vrinda-global-mumbai-1-to-3-years-261226002964) |
-| 103 | [Human Resource Recruiter](https://www.naukri.com/job-listings-human-resource-recruiter-pes-hr-services-navi-mumbai-0-to-1-years-291026025745) | PES Hr Services | Navi Mumbai, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-human-resource-recruiter-pes-hr-services-navi-mumbai-0-to-1-years-291026025745) |
-| 104 | [Hiring Now  HR Recruiter | Female Candidates Only | Hyderabad||](https://www.naukri.com/job-listings-hiring-now-hr-recruiter-female-candidates-only-hyderabad-axis-services-hyderabad-0-to-2-years-261226002595) | Axis Services | Hyderabad, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 90,000 - 300,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-hiring-now-hr-recruiter-female-candidates-only-hyderabad-axis-services-hyderabad-0-to-2-years-261226002595) |
-| 105 | [US IT Recruitment Specialist (30 Days Internship) Night Shifts](https://www.naukri.com/job-listings-us-it-recruitment-specialist-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000127) | Vcloud Technologies Investment | Hyderabad, India (Hybrid / On-site) | 2026-12-25 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-us-it-recruitment-specialist-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000127) |
-| 106 | [Talent Acquisition Intern](https://www.naukri.com/job-listings-talent-acquisition-intern-dr-reddys-foundation-drf-hyderabad-0-to-1-years-261226000043) | Dr Reddys Foundation (DRF) | Hyderabad(Somajiguda), India (Hybrid / On-site) | Posted today (12-24h) | See JD (Est. 2-6 yrs) | INR 15,000 - 15,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-talent-acquisition-intern-dr-reddys-foundation-drf-hyderabad-0-to-1-years-261226000043) |
-| 107 | [Information Technology Recruiter](https://www.linkedin.com/jobs/view/4504293972) | Avantez services india pvt ltd | Hyderabad, Telangana, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504293972) |
-| 108 | [Senior Services Support Associate - Talent Acquisition - Business Recruiting Coordination - Hyderabad](https://www.linkedin.com/jobs/view/4463822991) | Deloitte | Hyderabad, Telangana, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4463822991) |
-| 109 | [Human Resources Manager](https://www.linkedin.com/jobs/view/4505274853) | Sampangi Group | Hyderabad, Telangana, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505274853) |
-| 110 | [Senior Executive Human Resources](https://www.linkedin.com/jobs/view/4499349128) | Flow Interio Private Limited | Hyderabad, Telangana, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4499349128) |
-| 111 | [US IT Staffing Recruiter (30 Days Internship) Night Shifts](https://www.naukri.com/job-listings-us-it-staffing-recruiter-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000124) | Vcloud Technologies Investment | Hyderabad, India (Hybrid / On-site) | 2026-12-25 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-us-it-staffing-recruiter-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000124) |
-| 112 | [Technology Recruiter at Jobot - Work 100% Remote!](https://www.linkedin.com/jobs/view/4504705001) | Jobot | Tampa, FL, USA (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504705001) |
-| 113 | [Recruiter Tech (m/w/d) · 180° · 100 % Remote](https://www.linkedin.com/jobs/view/4500121133) | Recruitment Circle | Germany (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4500121133) |
-| 114 | [Sales Headhunter (Remote, Porto Alegre)](https://www.linkedin.com/jobs/view/4506365424) | Blacksmith Agency | Brazil (Remote / WFH) | 2026-12-25 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506365424) |
-| 115 | [Talent Acquisition Partner, Sales (Remote, Guayaquil)](https://www.linkedin.com/jobs/view/4506371369) | Blacksmith Agency | Ecuador (Remote / WFH) | 2026-12-25 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506371369) |
-| 116 | [Freshers APPLY!!! Hiring Business Associate BCOM-BBA-MBA-MCOM](https://www.naukri.com/job-listings-freshers-apply-hiring-business-associate-bcom-bba-mba-mcom-ascentia-organisation-bengaluru-0-to-2-years-261226008050) | Ascentia Organisation | Bengaluru(Indra Nagar +1), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 600,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-freshers-apply-hiring-business-associate-bcom-bba-mba-mcom-ascentia-organisation-bengaluru-0-to-2-years-261226008050) |
-| 117 | [Walk-in || Mega Walk-In Drive For Customer Service Executive](https://www.naukri.com/job-listings-mega-walk-in-drive-for-customer-service-executive-tp-gurugram-0-to-3-years-261226007833) | TP | Gurugram(Udyog Vihar), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 350,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-mega-walk-in-drive-for-customer-service-executive-tp-gurugram-0-to-3-years-261226007833) |
-| 118 | [Assistant Manager (Aluminum Profile Design)](https://www.naukri.com/job-listings-assistant-manager-aluminum-profile-design-steersman-talent-acquisition-gurugram-4-to-6-years-010826011462) | Steersman Talent Acquisition | Gurugram, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 900,000 - 1,300,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-assistant-manager-aluminum-profile-design-steersman-talent-acquisition-gurugram-4-to-6-years-010826011462) |
-| 119 | [Joint / Deputy Manager ( uPVC Profile Design)](https://www.naukri.com/job-listings-joint-deputy-manager-upvc-profile-design-steersman-talent-acquisition-noida-gurugram-delhi-ncr-5-to-10-years-310726026095) | Steersman Talent Acquisition | Noida, Gurugram, Delhi / NCR, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 1,900,000 - 2,500,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-joint-deputy-manager-upvc-profile-design-steersman-talent-acquisition-noida-gurugram-delhi-ncr-5-to-10-years-310726026095) |
-| 120 | [Assistant Manager ( uPVC Profile Design)](https://www.naukri.com/job-listings-assistant-manager-upvc-profile-design-steersman-talent-acquisition-gurugram-4-to-6-years-010826011566) | Steersman Talent Acquisition | Gurugram, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 900,000 - 1,300,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-assistant-manager-upvc-profile-design-steersman-talent-acquisition-gurugram-4-to-6-years-010826011566) |
-| 121 | [Counter Sales Executive](https://www.naukri.com/job-listings-counter-sales-executive-independent-recruitment-consultant-freelancer-mumbai-4-to-9-years-261226007831) | Independent Recruitment Consultant (freelancer) | Mumbai(Borivali West), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 350,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-counter-sales-executive-independent-recruitment-consultant-freelancer-mumbai-4-to-9-years-261226007831) |
-| 122 | [Photographer](https://www.naukri.com/job-listings-photographer-independent-recruitment-consultant-freelancer-mumbai-2-to-7-years-261226007828) | Independent Recruitment Consultant (freelancer) | Mumbai(Borivali West), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 350,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-photographer-independent-recruitment-consultant-freelancer-mumbai-2-to-7-years-261226007828) |
-| 123 | [Business Development Head | Oncology Business Vertical](https://www.naukri.com/job-listings-business-development-head-oncology-business-vertical-talent-corner-hr-services-navi-mumbai-5-to-10-years-261226007690) | Talent Corner Hr Services | Navi Mumbai, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 3,000,000 - 4,000,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-business-development-head-oncology-business-vertical-talent-corner-hr-services-navi-mumbai-5-to-10-years-261226007690) |
-| 124 | [Commerce Freshers For Accounts Executive Role](https://www.naukri.com/job-listings-commerce-freshers-for-accounts-executive-role-setplan-consultancy-services-bengaluru-0-to-1-years-101226023695) | Setplan Consultancy Services | Bengaluru(HSR Layout), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 250,000 - 250,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-commerce-freshers-for-accounts-executive-role-setplan-consultancy-services-bengaluru-0-to-1-years-101226023695) |
-| 125 | [Deputy General Manager- MEP](https://www.naukri.com/job-listings-deputy-general-manager-mep-kpc-projects-hyderabad-22-to-30-years-091226056936) | KPC Projects | Hyderabad, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 1,800,000 - 2,500,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-deputy-general-manager-mep-kpc-projects-hyderabad-22-to-30-years-091226056936) |
-| 126 | [MBA Freshers For Govt Tender Executive Role with Kannada Proficiency](https://www.naukri.com/job-listings-mba-freshers-for-govt-tender-executive-role-with-kannada-proficiency-setplan-consultancy-services-bengaluru-0-to-1-years-261226007520) | Setplan Consultancy Services | Bengaluru(Sector 3 HSR Layout ), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 250,000 - 250,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-mba-freshers-for-govt-tender-executive-role-with-kannada-proficiency-setplan-consultancy-services-bengaluru-0-to-1-years-261226007520) |
-| 127 | [Sales Intern with PPO](https://www.naukri.com/job-listings-sales-intern-with-ppo-growth-hire-partners-bengaluru-0-to-1-years-261226007872) | Growth Hire Partners | India (Remote / WFH) | Posted today (12-24h) | See JD (Est. 2-6 yrs) | INR 8,000 - 8,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-sales-intern-with-ppo-growth-hire-partners-bengaluru-0-to-1-years-261226007872) |
-| 128 | [Urgent hiring || Collection Executive || fresher || experienced](https://www.naukri.com/job-listings-urgent-hiring-collection-executive-fresher-experienced-globiva-gurugram-0-to-1-years-261226007353) | Globiva | Gurugram, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 50,000 - 250,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-urgent-hiring-collection-executive-fresher-experienced-globiva-gurugram-0-to-1-years-261226007353) |
-| 129 | [Walk-in || Bulk Hiring !! Customer Support Executive || Fresher and experience](https://www.naukri.com/job-listings-bulk-hiring-customer-support-executive-fresher-and-experience-globiva-gurugram-0-to-2-years-111226016811) | Globiva | Gurugram, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 175,000 - 375,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-bulk-hiring-customer-support-executive-fresher-and-experience-globiva-gurugram-0-to-2-years-111226016811) |
-| 130 | [Bulk Hiring !! Customer Support Executive || Fresher and experience](https://www.naukri.com/job-listings-bulk-hiring-customer-support-executive-fresher-and-experience-globiva-gurugram-0-to-2-years-300926034411) | Globiva | Gurugram, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 60,000 - 275,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-bulk-hiring-customer-support-executive-fresher-and-experience-globiva-gurugram-0-to-2-years-300926034411) |
-| 131 | [Walk-in || Customer Support Executive](https://www.naukri.com/job-listings-customer-support-executive-finagle-financial-services-gurugram-1-to-2-years-261226006608) | Finagle Financial Services | Gurugram(Sector 20), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 100,000 - 300,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-customer-support-executive-finagle-financial-services-gurugram-1-to-2-years-261226006608) |
-| 132 | [Manager Talent Acquisition](https://www.naukri.com/job-listings-manager-talent-acquisition-career-usher-gurugram-10-to-13-years-161226034167) | Career Usher | Gurugram, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 1,600,000 - 2,750,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-manager-talent-acquisition-career-usher-gurugram-10-to-13-years-161226034167) |
-| 133 | [Travel Process Associate/ Customer Service/ Jobs in Gurugram | Fresher](https://www.naukri.com/job-listings-travel-process-associate-customer-service-jobs-in-gurugram-fresher-talent-city-consultants-new-delhi-gurugram-delhi-ncr-0-to-1-years-161126023729) | Talent City Consultants | Gurugram, New Delhi, Delhi / NCR, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 250,000 - 500,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-travel-process-associate-customer-service-jobs-in-gurugram-fresher-talent-city-consultants-new-delhi-gurugram-delhi-ncr-0-to-1-years-161126023729) |
-| 134 | [Bulk Hiring !! Fresher and Exp !! Sales Executive !! apply now !!](https://www.naukri.com/job-listings-bulk-hiring-fresher-and-exp-sales-executive-apply-now-globiva-gurugram-0-to-3-years-241226024192) | Globiva | Gurugram, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 150,000 - 375,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-bulk-hiring-fresher-and-exp-sales-executive-apply-now-globiva-gurugram-0-to-3-years-241226024192) |
-| 135 | [Hiring For Customer Support Executive || Fresher and experienced](https://www.naukri.com/job-listings-hiring-for-customer-support-executive-fresher-and-experienced-globiva-gurugram-0-to-3-years-040926015005) | Globiva | Gurugram, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 175,000 - 375,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-hiring-for-customer-support-executive-fresher-and-experienced-globiva-gurugram-0-to-3-years-040926015005) |
-| 136 | [Customer  Support Process | Fresher Can Apply | 25k | Gurgaon](https://www.naukri.com/job-listings-customer-support-process-fresher-can-apply-25k-gurgaon-talent-city-consultants-new-delhi-gurugram-delhi-ncr-0-to-2-years-201126022710) | Talent City Consultants | Gurugram, New Delhi, Delhi / NCR, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-customer-support-process-fresher-can-apply-25k-gurgaon-talent-city-consultants-new-delhi-gurugram-delhi-ncr-0-to-2-years-201126022710) |
-| 137 | [Urgent Hiring Fresher | Travel Process | Travel CS | Gurgaon](https://www.naukri.com/job-listings-urgent-hiring-fresher-travel-process-travel-cs-gurgaon-talent-city-consultants-new-delhi-gurugram-delhi-ncr-0-to-2-years-201126016903) | Talent City Consultants | Gurugram, New Delhi, Delhi / NCR, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 250,000 - 450,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-urgent-hiring-fresher-travel-process-travel-cs-gurgaon-talent-city-consultants-new-delhi-gurugram-delhi-ncr-0-to-2-years-201126016903) |
-| 138 | [Hiring ! Hiring!  Experience- Customer Support](https://www.naukri.com/job-listings-hiring-hiring-experience-customer-support-globiva-gurugram-delhi-ncr-1-to-2-years-050326006766) | Globiva | Gurugram(Udyog Vihar Phase 4), Delhi / NCR, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 100,000 - 375,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-hiring-hiring-experience-customer-support-globiva-gurugram-delhi-ncr-1-to-2-years-050326006766) |
-| 139 | [Bulk Hiring !! Customer Support Executive || Experience and fresher ||](https://www.naukri.com/job-listings-bulk-hiring-customer-support-executive-experience-and-fresher-globiva-new-delhi-gurugram-0-to-3-years-031026008755) | Globiva | Gurugram(Udyog Vihar Phase 4), New Delhi, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 175,000 - 375,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-bulk-hiring-customer-support-executive-experience-and-fresher-globiva-new-delhi-gurugram-0-to-3-years-031026008755) |
-| 140 | [Apply Fresher and experienced || Immediate Hiring- Sales Ans customer](https://www.naukri.com/job-listings-apply-fresher-and-experienced-immediate-hiring-sales-ans-customer-globiva-gurugram-0-to-2-years-020726011796) | Globiva | Gurugram, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 150,000 - 275,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-apply-fresher-and-experienced-immediate-hiring-sales-ans-customer-globiva-gurugram-0-to-2-years-020726011796) |
-| 141 | [Hiring Sales Executive - Immediate Joiner|](https://www.naukri.com/job-listings-hiring-sales-executive-immediate-joiner-globiva-new-delhi-gurugram-delhi-ncr-0-to-3-years-260326020711) | Globiva | Gurugram(Udyog Vihar Phase 4), New Delhi, Delhi / NCR, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 100,000 - 300,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-hiring-sales-executive-immediate-joiner-globiva-new-delhi-gurugram-delhi-ncr-0-to-3-years-260326020711) |
-| 142 | [Walk-in || Bulk Hiring || Apply now !! Fresher and Exp !!Sales Executive !!](https://www.naukri.com/job-listings-bulk-hiring-apply-now-fresher-and-exp-sales-executive-globiva-new-delhi-gurugram-0-to-3-years-031226025069) | Globiva | Gurugram, New Delhi, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 150,000 - 375,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-bulk-hiring-apply-now-fresher-and-exp-sales-executive-globiva-new-delhi-gurugram-0-to-3-years-031226025069) |
-| 143 | [Sales executive- Fresher and Experienced || Immediate Joiner](https://www.naukri.com/job-listings-sales-executive-fresher-and-experienced-immediate-joiner-globiva-new-delhi-gurugram-delhi-ncr-0-to-1-years-050326011751) | Globiva | Gurugram(Udyog Vihar Phase 4), New Delhi, Delhi / NCR, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 250,000 - 275,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-sales-executive-fresher-and-experienced-immediate-joiner-globiva-new-delhi-gurugram-delhi-ncr-0-to-1-years-050326011751) |
-| 144 | [Business Development Manager-DaaS & Leasing Solution](https://www.naukri.com/job-listings-business-development-manager-daas-leasing-solution-seacross-recruitment-services-noida-gurugram-delhi-ncr-10-to-20-years-261226004578) | Seacross Recruitment Services | Gurugram, Noida, Delhi / NCR, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 3,000,000 - 4,500,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-business-development-manager-daas-leasing-solution-seacross-recruitment-services-noida-gurugram-delhi-ncr-10-to-20-years-261226004578) |
-| 145 | [Chief Manager HR/AVP HR](https://www.naukri.com/job-listings-chief-manager-hr-avp-hr-bajaj-capital-gurugram-delhi-ncr-5-to-9-years-181226016580) | Bajaj Capital | Gurugram, Delhi / NCR, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 1,000,000 - 1,900,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-chief-manager-hr-avp-hr-bajaj-capital-gurugram-delhi-ncr-5-to-9-years-181226016580) |
-| 146 | [Regional Manager – Corporate Relations](https://www.linkedin.com/jobs/view/4506390670) | Edunet Foundation | Bengaluru, Karnataka, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506390670) |
-| 147 | [We are Hiring Freshers](https://www.naukri.com/job-listings-we-are-hiring-freshers-creative-solutions-bengaluru-0-to-0-years-261226007724) | Creative Solutions | Bengaluru, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 175,000 - 300,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-we-are-hiring-freshers-creative-solutions-bengaluru-0-to-0-years-261226007724) |
-| 148 | [Paediatrics-Assocaiate/Professor](https://www.naukri.com/job-listings-paediatrics-assocaiate-professor-softline-recruitment-solutions-hyderabad-chennai-bengaluru-2-to-7-years-261226007507) | Softline Recruitment Solutions | Bengaluru, Hyderabad, Chennai, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 900,000 - 1,900,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-paediatrics-assocaiate-professor-softline-recruitment-solutions-hyderabad-chennai-bengaluru-2-to-7-years-261226007507) |
-| 149 | [Relationship Manager - Bangalore South & East](https://www.naukri.com/job-listings-relationship-manager-bangalore-south-east-profex-tech-bengaluru-0-to-5-years-261226003719) | Profex Tech | Bengaluru(Kaikondrahalli +4), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 275,000 - 450,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-relationship-manager-bangalore-south-east-profex-tech-bengaluru-0-to-5-years-261226003719) |
-| 150 | [Payment Controls - Delivery Manager](https://www.naukri.com/job-listings-controls-delivery-manager-centre-for-recruitment-selection-hyderabad-pune-bengaluru-10-to-20-years-261226007422) | Centre For Recruitment & Selection | Bengaluru, Hyderabad, Pune, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-controls-delivery-manager-centre-for-recruitment-selection-hyderabad-pune-bengaluru-10-to-20-years-261226007422) |
-| 151 | [ISO (GISO) Business Analyst](https://www.naukri.com/job-listings-iso-giso-business-analyst-centre-for-recruitment-selection-hyderabad-pune-bengaluru-10-to-20-years-261226007370) | Centre For Recruitment & Selection | Bengaluru, Hyderabad, Pune, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-iso-giso-business-analyst-centre-for-recruitment-selection-hyderabad-pune-bengaluru-10-to-20-years-261226007370) |
-| 152 | [International Support Executive - Freshers Welcome](https://www.naukri.com/job-listings-international-support-executive-freshers-welcome-jobshop-bengaluru-0-to-5-years-261226007345) | JobShop | Bengaluru, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 600,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-international-support-executive-freshers-welcome-jobshop-bengaluru-0-to-5-years-261226007345) |
-| 153 | [Customer Service Associate - 200+ Openings | BPO](https://www.naukri.com/job-listings-customer-service-associate-200-openings-bpo-jobshop-bengaluru-0-to-5-years-261226007308) | JobShop | Bengaluru, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 225,000 - 600,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-customer-service-associate-200-openings-bpo-jobshop-bengaluru-0-to-5-years-261226007308) |
-| 154 | [Join Our Team | UK Voice Process | Unlimited Earning Potential](https://www.naukri.com/job-listings-join-our-team-uk-voice-process-unlimited-earning-potential-jobshop-bengaluru-0-to-5-years-261226007278) | JobShop | Bengaluru, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 600,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-join-our-team-uk-voice-process-unlimited-earning-potential-jobshop-bengaluru-0-to-5-years-261226007278) |
-| 155 | [Good  Communication Skills Required || Crazy Incentives || UK Shift](https://www.naukri.com/job-listings-good-communication-skills-required-crazy-incentives-uk-shift-jobshop-bengaluru-0-to-5-years-261226007183) | JobShop | Bengaluru, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 225,000 - 650,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-good-communication-skills-required-crazy-incentives-uk-shift-jobshop-bengaluru-0-to-5-years-261226007183) |
-| 156 | [Designer](https://www.naukri.com/job-listings-designer-eleven-eleven-ind-culinarium-bengaluru-0-to-2-years-261226007111) | Eleven Eleven Ind Culinarium | Bengaluru(Koramangala), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 175,000 - 250,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-designer-eleven-eleven-ind-culinarium-bengaluru-0-to-2-years-261226007111) |
-| 157 | [Freshers APPLY!!! Hiring Business Associate IN Marketing Domain!!!!!](https://www.naukri.com/job-listings-freshers-apply-hiring-business-associate-in-marketing-domain-ascentia-organisation-bengaluru-0-to-3-years-261226007012) | Ascentia Organisation | Bengaluru(Indira Nagar +1), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 600,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-freshers-apply-hiring-business-associate-in-marketing-domain-ascentia-organisation-bengaluru-0-to-3-years-261226007012) |
-| 158 | [Area Sales Manager](https://www.naukri.com/job-listings-area-sales-manager-nobroker-pune-chennai-bengaluru-2-to-5-years-051226015688) | NoBroker | Bengaluru, Pune, Chennai, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 400,000 - 600,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-area-sales-manager-nobroker-pune-chennai-bengaluru-2-to-5-years-051226015688) |
-| 159 | [Corporate Sales Manager](https://www.naukri.com/job-listings-corporate-sales-manager-career-catch-solutions-chennai-bengaluru-0-to-4-years-261226006746) | Career Catch Solutions Chennai | Bengaluru, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 360,000 - 480,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-corporate-sales-manager-career-catch-solutions-chennai-bengaluru-0-to-4-years-261226006746) |
-| 160 | [Software Engineer](https://www.naukri.com/job-listings-software-engineer-movate-technologies-hyderabad-chennai-bengaluru-0-to-0-years-261226006596) | Movate Technologies | Bengaluru, Hyderabad, Chennai, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 800,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-software-engineer-movate-technologies-hyderabad-chennai-bengaluru-0-to-0-years-261226006596) |
-| 161 | [Walk-in || Health Manager | Hospital Sales](https://www.naukri.com/job-listings-health-manager-hospital-sales-hirepage-solutions-hyderabad-mysuru-bengaluru-1-to-3-years-261226006370) | Hirepage Solutions Hyderabad | Bengaluru, Mysuru, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-health-manager-hospital-sales-hirepage-solutions-hyderabad-mysuru-bengaluru-1-to-3-years-261226006370) |
-| 162 | [Hiring For US Recruitment Profile !! Salary Upto 6lpa](https://www.naukri.com/job-listings-hiring-for-us-recruitment-profile-salary-upto-6lpa-ishmeet-consultant-hyderabad-chennai-bengaluru-1-to-6-years-151226036107) | Ishmeet Consultant | Bengaluru, Hyderabad, Chennai, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 400,000 - 700,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-hiring-for-us-recruitment-profile-salary-upto-6lpa-ishmeet-consultant-hyderabad-chennai-bengaluru-1-to-6-years-151226036107) |
-| 163 | [Wanted Doctors and Specialist For Oman](https://www.naukri.com/job-listings-wanted-doctors-and-specialist-for-oman-resolve-itech-corp-new-delhi-bengaluru-oman-3-to-7-years-261226005770) | Resolve Itech Corp | Bengaluru, New Delhi, Oman, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 600,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-wanted-doctors-and-specialist-for-oman-resolve-itech-corp-new-delhi-bengaluru-oman-3-to-7-years-261226005770) |
-| 164 | [Hdfc Bank Hirirng -Virtual Relationship Manager -On Role -Up To 5 LPA](https://www.naukri.com/job-listings-hdfc-bank-hirirng-virtual-relationship-manager-on-role-up-to-5-lpa-undisclosed-recruiter-madurai-vijayawada-bengaluru-1-to-6-years-261226005769) | Undisclosed Recruiter | Bengaluru(M.G Road), Madurai(Gomathipuram), Vijayawada(Ibrahimpatnam), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 350,000 - 500,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-hdfc-bank-hirirng-virtual-relationship-manager-on-role-up-to-5-lpa-undisclosed-recruiter-madurai-vijayawada-bengaluru-1-to-6-years-261226005769) |
-| 165 | [Wanted Registered Nurse For Maldives](https://www.naukri.com/job-listings-wanted-registered-nurse-for-maldives-resolve-itech-corp-lucknow-bengaluru-mumbai-all-areas-2-to-6-years-261226005737) | Resolve Itech Corp | Bengaluru, Lucknow, Mumbai (All Areas), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 150,000 - 250,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-wanted-registered-nurse-for-maldives-resolve-itech-corp-lucknow-bengaluru-mumbai-all-areas-2-to-6-years-261226005737) |
-| 166 | [Assistant Manager - Customer Success Operations](https://www.naukri.com/job-listings-assistant-manager-customer-success-operations-talent-advisors-bengaluru-8-to-13-years-261226005688) | Talent Advisors | Bengaluru, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 1,000,000 - 1,800,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-assistant-manager-customer-success-operations-talent-advisors-bengaluru-8-to-13-years-261226005688) |
-| 167 | [Hiring For a HR Recruiter -Location Hennur || Good communication](https://www.naukri.com/job-listings-hiring-for-a-hr-recruiter-location-hennur-good-communication-jobshop-bengaluru-0-to-5-years-261226005664) | JobShop | Bengaluru, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 225,000 - 600,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-hiring-for-a-hr-recruiter-location-hennur-good-communication-jobshop-bengaluru-0-to-5-years-261226005664) |
-| 168 | [Urgently Hiring Nurses For Germany](https://www.naukri.com/job-listings-urgently-hiring-nurses-for-germany-resolve-itech-corp-new-delhi-bengaluru-mumbai-all-areas-1-to-5-years-261226005645) | Resolve Itech Corp | Bengaluru, New Delhi, Mumbai (All Areas), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 150,000 - 250,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-urgently-hiring-nurses-for-germany-resolve-itech-corp-new-delhi-bengaluru-mumbai-all-areas-1-to-5-years-261226005645) |
-| 169 | [International Voice Process | Experienced Candidates | Sal Up To 6LPA](https://www.naukri.com/job-listings-international-voice-process-experienced-candidates-sal-up-to-6lpa-jobshop-bengaluru-0-to-5-years-261226005517) | JobShop | Bengaluru, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 325,000 - 650,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-international-voice-process-experienced-candidates-sal-up-to-6lpa-jobshop-bengaluru-0-to-5-years-261226005517) |
-| 170 | [Wanted Staff Nurses For UAE](https://www.naukri.com/job-listings-wanted-staff-nurses-for-uae-resolve-itech-corp-chennai-bengaluru-united-arab-emirates-3-to-6-years-261226005512) | Resolve Itech Corp | Bengaluru, Chennai, United Arab Emirates, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 150,000 - 225,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-wanted-staff-nurses-for-uae-resolve-itech-corp-chennai-bengaluru-united-arab-emirates-3-to-6-years-261226005512) |
-| 171 | [Civil Engineer](https://www.naukri.com/job-listings-civil-engineer-falcon-services-mumbai-all-areas-4-to-5-years-261226007428) | Falcon Services | Mumbai (All Areas), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 500,000 - 600,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-civil-engineer-falcon-services-mumbai-all-areas-4-to-5-years-261226007428) |
-| 172 | [Work From Home | Data Entry Operator](https://www.naukri.com/job-listings-work-from-home-data-entry-operator-undisclosed-recruiter-mumbai-all-areas-0-to-5-years-261226007396) | Undisclosed Recruiter | India (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 800,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-work-from-home-data-entry-operator-undisclosed-recruiter-mumbai-all-areas-0-to-5-years-261226007396) |
-| 173 | [Business Development /Marketing Manager - Real Estate - Vashi](https://www.naukri.com/job-listings-business-development-marketing-manager-real-estate-vashi-sgm-placements-mumbai-navi-mumbai-3-to-8-years-261226007197) | SGM Placements | Mumbai(Shilphata +1), Navi Mumbai, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 400,000 - 700,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-business-development-marketing-manager-real-estate-vashi-sgm-placements-mumbai-navi-mumbai-3-to-8-years-261226007197) |
-| 174 | [Officer - Data Privacy & DPDP Compliance - MNC - Navi Mumbai](https://www.naukri.com/job-listings-officer-data-privacy-dpdp-compliance-mnc-navi-mumbai-sgm-placements-thane-navi-mumbai-mumbai-all-areas-1-to-6-years-261226007151) | SGM Placements | Navi Mumbai, Thane, Mumbai (All Areas), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 450,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-officer-data-privacy-dpdp-compliance-mnc-navi-mumbai-sgm-placements-thane-navi-mumbai-mumbai-all-areas-1-to-6-years-261226007151) |
-| 175 | [Accounts Executive](https://www.naukri.com/job-listings-accounts-executive-falcon-services-mumbai-suburban-1-to-3-years-091126007404) | Falcon Services | Mumbai Suburban, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-accounts-executive-falcon-services-mumbai-suburban-1-to-3-years-091126007404) |
-| 176 | [Business Development Executive](https://www.naukri.com/job-listings-business-development-executive-t-m-services-consulting-mumbai-mumbai-suburban-goregaon-1-to-4-years-261226006896) | T&M Services Consulting | Mumbai(Dahisar East), Mumbai Suburban, Goregaon, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-business-development-executive-t-m-services-consulting-mumbai-mumbai-suburban-goregaon-1-to-4-years-261226006896) |
-| 177 | [Tele Caller / Customer Care](https://www.naukri.com/job-listings-tele-caller-customer-care-papillon-resource-management-mumbai-0-to-2-years-261226006966) | Papillon Resource Management | Mumbai(Mira Road East), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-tele-caller-customer-care-papillon-resource-management-mumbai-0-to-2-years-261226006966) |
-| 178 | [Agency Sales Manager](https://www.naukri.com/job-listings-agency-sales-manager-anand-enterprises-mumbai-new-delhi-pune-1-to-6-years-261226006859) | Anand Enterprises | Mumbai(Titwala), New Delhi(Rohini), Pune(Shiva Nagar), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 275,000 - 375,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-agency-sales-manager-anand-enterprises-mumbai-new-delhi-pune-1-to-6-years-261226006859) |
-| 179 | [Medical Oncologist](https://www.naukri.com/job-listings-medical-oncologist-inventure-hr-solutions-nashik-mumbai-all-areas-0-to-2-years-061126022734) | Inventure Hr Solutions | Mumbai (All Areas), Nashik, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 6,000,000 - 6,500,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-medical-oncologist-inventure-hr-solutions-nashik-mumbai-all-areas-0-to-2-years-061126022734) |
-| 180 | [Business Development Executive & Coordinator| 1-6yrs| Remote](https://www.naukri.com/job-listings-business-development-executive-coordinator-1-6yrs-remote-gryphon-hytech-services-mumbai-all-areas-1-to-6-years-100125912830) | Gryphon Hytech Services | India (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-business-development-executive-coordinator-1-6yrs-remote-gryphon-hytech-services-mumbai-all-areas-1-to-6-years-100125912830) |
-| 181 | [Hiring For Sales Coordinator - Vashi - Freshers Can apply](https://www.naukri.com/job-listings-hiring-for-sales-coordinator-vashi-freshers-can-apply-aspire-consultancy-services-navi-mumbai-0-to-5-years-140225021578) | Aspire Consultancy Services | Navi Mumbai, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 550,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-hiring-for-sales-coordinator-vashi-freshers-can-apply-aspire-consultancy-services-navi-mumbai-0-to-5-years-140225021578) |
-| 182 | [Openings For Accountant - Andheri & Malad](https://www.naukri.com/job-listings-openings-for-accountant-andheri-malad-aspire-consultancy-services-mumbai-mumbai-all-areas-1-to-4-years-130226035498) | Aspire Consultancy Services | Mumbai(Andheri +1), Mumbai (All Areas), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 400,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-openings-for-accountant-andheri-malad-aspire-consultancy-services-mumbai-mumbai-all-areas-1-to-4-years-130226035498) |
-| 183 | [Assistant Brand Manager- Andheri](https://www.naukri.com/job-listings-assistant-brand-manager-andheri-aspire-consultancy-services-mumbai-5-to-10-years-071226013962) | Aspire Consultancy Services | Mumbai(Andheri East), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 900,000 - 1,200,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-assistant-brand-manager-andheri-aspire-consultancy-services-mumbai-5-to-10-years-071226013962) |
-| 184 | [Assistant Manager- Recruitment, Payroll and Compliance- only females](https://www.naukri.com/job-listings-assistant-manager-recruitment-payroll-and-compliance-only-females-aspire-consultancy-services-mumbai-4-to-9-years-211226025161) | Aspire Consultancy Services | Mumbai(Ghatkopar East), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 500,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-assistant-manager-recruitment-payroll-and-compliance-only-females-aspire-consultancy-services-mumbai-4-to-9-years-211226025161) |
-| 185 | [HR Executive (Recruitment & Operations](https://www.naukri.com/job-listings-hr-executive-recruitment-operations-kmi-business-technologies-mumbai-4-to-6-years-261226006401) | KMI Business Technologies | Mumbai, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-executive-recruitment-operations-kmi-business-technologies-mumbai-4-to-6-years-261226006401) |
-| 186 | [NICU Medical Officer](https://www.naukri.com/job-listings-nicu-medical-officer-eepic-management-mumbai-1-to-3-years-261226006085) | Eepic Management | Mumbai(Dombivli), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 800,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-nicu-medical-officer-eepic-management-mumbai-1-to-3-years-261226006085) |
-| 187 | [HR ADMIN](https://www.naukri.com/job-listings-hr-admin-namo-namokar-engineering-navi-mumbai-mumbai-all-areas-1-to-3-years-261226005891) | Namo Namokar Engineering | Navi Mumbai, Mumbai (All Areas), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-admin-namo-namokar-engineering-navi-mumbai-mumbai-all-areas-1-to-3-years-261226005891) |
-| 188 | [Travel Process Associate](https://www.naukri.com/job-listings-travel-process-associate-paradise-recruitment-consultant-thane-navi-mumbai-1-to-5-years-191126017443) | Paradise Recruitment Consultant | Navi Mumbai, Thane, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 425,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-travel-process-associate-paradise-recruitment-consultant-thane-navi-mumbai-1-to-5-years-191126017443) |
-| 189 | [Human Resource Executive](https://www.naukri.com/job-listings-human-resource-executive-loyka-navi-mumbai-mumbai-all-areas-3-to-7-years-261226005129) | Loyka | Navi Mumbai, Mumbai (All Areas), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-human-resource-executive-loyka-navi-mumbai-mumbai-all-areas-3-to-7-years-261226005129) |
-| 190 | [HR](https://www.naukri.com/job-listings-hr-independent-recruitment-consultant-freelancer-mumbai-2-to-4-years-261226004809) | Independent Recruitment Consultant (freelancer) | Mumbai(Marol), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 350,000 - 500,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-independent-recruitment-consultant-freelancer-mumbai-2-to-4-years-261226004809) |
-| 191 | [Human Resources Intern](https://www.linkedin.com/jobs/view/4504707213) | CSR Creations | Hyderabad, Telangana, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504707213) |
-| 192 | [Career Counsellor-Work from Home](https://www.naukri.com/job-listings-career-counsellor-work-from-home-ipi-technolab-hyderabad-1-to-5-years-261226007380) | IPI Technolab | India (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 400,000 - 600,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-career-counsellor-work-from-home-ipi-technolab-hyderabad-1-to-5-years-261226007380) |
-| 193 | [English / Social Teachers](https://www.naukri.com/job-listings-english-social-teachers-beta-education-hyderabad-telangana-andhra-pradesh-2-to-7-years-261226007099) | Beta Education | Hyderabad, Telangana, Andhra pradesh, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 450,000 - 650,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-english-social-teachers-beta-education-hyderabad-telangana-andhra-pradesh-2-to-7-years-261226007099) |
-| 194 | [Walk-in || Mega Walk-in  Drive For  International Semivoice Process](https://www.naukri.com/job-listings-mega-walk-in-drive-for-international-semivoice-process-intouchcx-hyderabad-1-to-6-years-261226006999) | IntouchCX | Hyderabad, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 250,000 - 450,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-mega-walk-in-drive-for-international-semivoice-process-intouchcx-hyderabad-1-to-6-years-261226006999) |
-| 195 | [Wanted Teachers ( All subjects)](https://www.naukri.com/job-listings-wanted-teachers-all-subjects-beta-education-hyderabad-telangana-andhra-pradesh-2-to-7-years-261226006942) | Beta Education | Hyderabad, Telangana, Andhra pradesh, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 450,000 - 700,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-wanted-teachers-all-subjects-beta-education-hyderabad-telangana-andhra-pradesh-2-to-7-years-261226006942) |
-| 196 | [Int Sales Executive || CTC Upto 8.5(Incl Vari) LPA || US Night Shifts](https://www.naukri.com/job-listings-int-sales-executive-ctc-upto-8-5-incl-vari-lpa-us-night-shifts-axis-services-hyderabad-2-to-7-years-261226006723) | Axis Services | Hyderabad, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 400,000 - 850,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-int-sales-executive-ctc-upto-8-5-incl-vari-lpa-us-night-shifts-axis-services-hyderabad-2-to-7-years-261226006723) |
-| 197 | [Human Resource Executive](https://www.naukri.com/job-listings-human-resource-executive-bvsr-constructions-hyderabad-1-to-5-years-261226006534) | Bvsr Constructions | Hyderabad, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 400,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-human-resource-executive-bvsr-constructions-hyderabad-1-to-5-years-261226006534) |
-| 198 | [WE ARE Hiring  HR Recruiter  Female  Hyderabad](https://www.naukri.com/job-listings-we-are-hiring-hr-recruiter-female-hyderabad-axis-services-hyderabad-0-to-1-years-261226006293) | Axis Services | Hyderabad, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 300,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-we-are-hiring-hr-recruiter-female-hyderabad-axis-services-hyderabad-0-to-1-years-261226006293) |
-| 199 | [HR Recruiters || Day Shift || Female || Freshers & Experienced || Hyd](https://www.naukri.com/job-listings-hr-day-shift-female-freshers-experienced-hyd-axis-services-hyderabad-0-to-1-years-261226006145) | Axis Services | Hyderabad, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 250,000 - 300,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-day-shift-female-freshers-experienced-hyd-axis-services-hyderabad-0-to-1-years-261226006145) |
-| 200 | [MULTI-CITY Career Opportunity | AR Callers](https://www.naukri.com/job-listings-multi-city-career-opportunity-ar-callers-axis-services-hyderabad-chennai-coimbatore-1-to-6-years-261226006076) | Axis Services | Hyderabad, Chennai, Coimbatore, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 800,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-multi-city-career-opportunity-ar-callers-axis-services-hyderabad-chennai-coimbatore-1-to-6-years-261226006076) |
-| 201 | [ERP End-User / Finance & Supply Chain Operations](https://www.naukri.com/job-listings-erp-end-user-finance-supply-chain-operations-vedamcloud-technologies-hyderabad-0-to-5-years-261226005884) | Vedamcloud Technologies | India (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 325,000 - 825,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-erp-end-user-finance-supply-chain-operations-vedamcloud-technologies-hyderabad-0-to-5-years-261226005884) |
-| 202 | [Registered Nurse Staff](https://www.naukri.com/job-listings-registered-nurse-staff-apollo-knowledge-ventures-limited-hyderabad-1-to-6-years-261226005576) | Apollo Knowledge Ventures Limited | Hyderabad, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 350,000 - 550,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-registered-nurse-staff-apollo-knowledge-ventures-limited-hyderabad-1-to-6-years-261226005576) |
-| 203 | [Walk-in || Tele Caller](https://www.naukri.com/job-listings-tele-caller-q-fleet-rangareddy-hyderabad-0-to-3-years-261226005391) | Q'fleet | Hyderabad, Rangareddy, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 150,000 - 225,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-tele-caller-q-fleet-rangareddy-hyderabad-0-to-3-years-261226005391) |
-| 204 | [Neurologist & Cardiologist medical professor](https://www.naukri.com/job-listings-neurologist-cardiologist-medical-professor-softline-recruitment-solutions-hyderabad-chennai-bengaluru-2-to-7-years-261226004646) | Softline Recruitment Solutions | Hyderabad, Chennai, Bengaluru, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 3,000,000 - 3,500,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-neurologist-cardiologist-medical-professor-softline-recruitment-solutions-hyderabad-chennai-bengaluru-2-to-7-years-261226004646) |
-| 205 | [Walk-in || Front Line Sales](https://www.naukri.com/job-listings-front-line-sales-casagrand-hyderabad-5-to-9-years-261226004608) | Casagrand | Hyderabad(Bogaram +1), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-front-line-sales-casagrand-hyderabad-5-to-9-years-261226004608) |
-| 206 | [C++ Technical Lead](https://www.naukri.com/job-listings-c-technical-lead-onzestt-services-hyderabad-pune-bengaluru-7-to-12-years-261226004397) | Onzestt Services | Hyderabad, Pune, Bengaluru, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 50,000 - 200,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-c-technical-lead-onzestt-services-hyderabad-pune-bengaluru-7-to-12-years-261226004397) |
-| 207 | [Senior Systems Engineer Medical Devices](https://www.naukri.com/job-listings-senior-systems-engineer-medical-devices-onzestt-services-hyderabad-pune-bengaluru-6-to-11-years-261226004257) | Onzestt Services | Hyderabad, Pune, Bengaluru, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 50,000 - 150,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-systems-engineer-medical-devices-onzestt-services-hyderabad-pune-bengaluru-6-to-11-years-261226004257) |
-| 208 | [Head Digital Marketing](https://www.naukri.com/job-listings-head-digital-marketing-vipra-fincorp-hyderabad-5-to-10-years-261226004125) | VIPRA FINCORP | Hyderabad(New Bowenpally), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-head-digital-marketing-vipra-fincorp-hyderabad-5-to-10-years-261226004125) |
-| 209 | [S&L Executive](https://www.naukri.com/job-listings-s-l-executive-lywo-recruitment-consulting-visakhapatnam-hyderabad-3-to-7-years-261226003807) | LYWO RECRUITMENT CONSULTING | Hyderabad(Kondapur), Visakhapatnam(Parwada), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 700,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-s-l-executive-lywo-recruitment-consulting-visakhapatnam-hyderabad-3-to-7-years-261226003807) |
-| 210 | [Sr. HR Recruiter](https://in.indeed.com/viewjob?jk=bd3fb0b4d7884284) | Muthoot FincorpLtd | KA, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | 3 to 5 Years | INR 30,000 - 55,000 | 79/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=bd3fb0b4d7884284) |
-| 211 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/4504700094) | Brickfolio Pvt. Ltd | Navi Mumbai, Maharashtra, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504700094) |
-| 212 | [Business Development Executive (BDE) Founding Team](https://www.naukri.com/job-listings-business-development-executive-bde-founding-team-anchorline-global-trade-mumbai-0-to-4-years-261226007677) | Anchorline Global Trade | Mumbai(Andheri East), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 204,000 - 228,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-business-development-executive-bde-founding-team-anchorline-global-trade-mumbai-0-to-4-years-261226007677) |
-| 213 | [Business Development Specialist-Work from Home](https://www.naukri.com/job-listings-business-development-specialist-work-from-home-ipi-technolab-dehradun-1-to-5-years-261226007421) | IPI Technolab | India (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 400,000 - 550,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-business-development-specialist-work-from-home-ipi-technolab-dehradun-1-to-5-years-261226007421) |
-| 214 | [Customer Support Executive (WFH)](https://www.naukri.com/job-listings-customer-support-executive-wfh-twelve-i-consultant-hyderabad-0-to-1-years-261226007194) | Twelve I Consultant | India (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 125,000 - 250,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-customer-support-executive-wfh-twelve-i-consultant-hyderabad-0-to-1-years-261226007194) |
-| 215 | [Customer Support Executive](https://www.naukri.com/job-listings-customer-support-executive-shining-stars-institution-travels-indore-0-to-4-years-261226007069) | Shining Stars Institution & travels | India (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 250,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-customer-support-executive-shining-stars-institution-travels-indore-0-to-4-years-261226007069) |
-| 216 | [Customer Service Executive @WFH](https://www.naukri.com/job-listings-customer-service-executive-wfh-shining-stars-institution-travels-kolkata-0-to-3-years-261226006863) | Shining Stars Institution & travels | India (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 150,000 - 225,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-customer-service-executive-wfh-shining-stars-institution-travels-kolkata-0-to-3-years-261226006863) |
-| 217 | [HR Recruiter executive (Recruitment) Work from Home.](https://www.naukri.com/job-listings-hr-recruiter-executive-recruitment-work-from-home-ayka-communication-ranchi-1-to-6-years-261226006332) | Ayka Communication | India (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 300,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-recruiter-executive-recruitment-work-from-home-ayka-communication-ranchi-1-to-6-years-261226006332) |
-| 218 | [SAP Basis Consultant](https://in.indeed.com/viewjob?jk=7b55b4e828b64a9d) | Ananta Services | UP, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 1,000,000 - 1,300,000 | 79/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=7b55b4e828b64a9d) |
-| 219 | [Tele Sales Executive](https://www.naukri.com/job-listings-tele-sales-executive-adda247-gurugram-0-to-2-years-261226004831) | Adda247 | Gurugram(Sector 39), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 350,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-tele-sales-executive-adda247-gurugram-0-to-2-years-261226004831) |
-| 220 | [HR Recruiter](https://www.naukri.com/job-listings-hr-recruiter-wrixty-services-gurugram-1-to-4-years-261226003294) | Wrixty Services | Gurugram, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 270,000 - 480,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-recruiter-wrixty-services-gurugram-1-to-4-years-261226003294) |
-| 221 | [AS. Customer Service Expert(Work from home)](https://www.naukri.com/job-listings-as-customer-service-expert-work-from-home-nobroker-bengaluru-1-to-2-years-221226021034) | NoBroker | India (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 100,000 - 150,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-as-customer-service-expert-work-from-home-nobroker-bengaluru-1-to-2-years-221226021034) |
-| 222 | [AS, Sales Executive (Work From Home)](https://www.naukri.com/job-listings-as-sales-executive-work-from-home-nobroker-bengaluru-1-to-2-years-261226004531) | NoBroker | India (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 100,000 - 175,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-as-sales-executive-work-from-home-nobroker-bengaluru-1-to-2-years-261226004531) |
-| 223 | [Presales Executive (WFH)](https://www.naukri.com/job-listings-presales-executive-wfh-nobroker-bengaluru-0-to-1-years-091026014318) | NoBroker | India (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-presales-executive-wfh-nobroker-bengaluru-0-to-1-years-091026014318) |
-| 224 | [Sales Executive](https://www.linkedin.com/jobs/view/4505277710) | Salexi HR Advisory Pvt. Ltd | Mumbai, Maharashtra, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505277710) |
-| 225 | [Head of Account Managers](https://www.linkedin.com/jobs/view/4506604205) | Series-A Hiring | Mumbai, Maharashtra, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506604205) |
-| 226 | [Research Manager - Insights (Expert Acquisition)](https://www.linkedin.com/jobs/view/4482847875) | Guidepoint | Mumbai Metropolitan Region (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4482847875) |
-| 227 | [Business Development Manager (BDM)](https://in.indeed.com/viewjob?jk=5af576e5c304d31b) | jobmatchmaker consultancy | MH, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | 4–8 Years | INR 50,000 - 80,000 | 79/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=5af576e5c304d31b) |
-| 228 | [SAP CPI / BTP Integration Consultant](https://in.indeed.com/viewjob?jk=111db9e4f848e6cd) | Sana web Technologies | TS, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 1,200,000 - 2,800,000 | 79/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=111db9e4f848e6cd) |
-| 229 | [Sales Executive](https://www.naukri.com/job-listings-sales-executive-tushar-gudhoo-hyderabad-1-to-6-years-261226003332) | Tushar Gudhoo | India (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 250,000 - 600,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-sales-executive-tushar-gudhoo-hyderabad-1-to-6-years-261226003332) |
-| 230 | [US Recruitment Executive (30 Days Internship) Night Shifts](https://www.naukri.com/job-listings-us-recruitment-executive-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000129) | Vcloud Technologies Investment | Hyderabad, India (Hybrid / On-site) | 2026-12-25 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-us-recruitment-executive-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000129) |
-| 231 | [US Staffing Specialist (30 Days Internship) Night Shifts](https://www.naukri.com/job-listings-us-staffing-specialist-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000118) | Vcloud Technologies Investment | Hyderabad, India (Hybrid / On-site) | 2026-12-25 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-us-staffing-specialist-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000118) |
-| 232 | [Lead Technical Talent Partner](https://www.thoughtworks.com/careers/jobs) | Thoughtworks | Hyderabad, India (Hybrid (2 days WFO)) | 5 hours ago (1-6h) | 4-7 years | INR 20,00,000 - 30,00,000 | 79/100 | [Direct Apply](https://www.thoughtworks.com/careers/jobs) |
-| 233 | [Global People Operations & HR Generalist](https://www.deel.com/careers) | Deel | Worldwide Remote (Remote / WFH) | 8 hours ago (6-12h) | 3-6 years | USD $70,000 - $90,000 | 79/100 | [Direct Apply](https://www.deel.com/careers) |
-| 234 | [Applied AI / Machine Learning Engineer](https://huggingface.co/jobs) | Hugging Face | Remote / San Francisco, CA (Remote / WFH) | 5 hours ago (1-6h) | 3-6 years | USD $130,000 - $175,000 | 79/100 | [Direct Apply](https://huggingface.co/jobs) |
-| 235 | [Strategic Partnerships & Enterprise BD Lead](https://www.notion.so/careers) | Notion | San Francisco, CA / Remote (Hybrid / Remote) | Posted today (12-24h) | 4-8 years | USD $130,000 - $165,000 + Equity | 79/100 | [Direct Apply](https://www.notion.so/careers) |
-| 236 | [Technical Content & SEO Strategist](https://www.cloudflare.com/careers/) | Cloudflare | Austin, TX / Remote (Remote / WFH) | Posted today (12-24h) | 3-6 years | USD $90,000 - $120,000 | 79/100 | [Direct Apply](https://www.cloudflare.com/careers/) |
-| 237 | [Senior Financial Analyst (M&A Advisory)](https://www2.deloitte.com/careers) | Deloitte | Mumbai, India (Hybrid (3 days WFO)) | 2 hours ago (1-6h) | 3-6 years | INR 16,00,000 - 24,00,000 | 79/100 | [Direct Apply](https://www2.deloitte.com/careers) |
-| 238 | [Talent Acquisition Manager](https://in.indeed.com/viewjob?jk=38b07d975b74bde8) | R.K interior Pvt. Ltd | MH, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 500,000 - 1,000,000 | 77/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=38b07d975b74bde8) |
-| 239 | [Senior Officer, Talent Acquisition (IDL) 1](https://www.linkedin.com/jobs/view/4472387855) | Celestica | Kulim, Kedah, Malaysia (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4472387855) |
-| 240 | [Specialist/ Senior Specialist, Talent Acquisition](https://www.linkedin.com/jobs/view/4436072386) | BorgWarner | Singapore, Singapore (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4436072386) |
-| 241 | [高级招聘专员](https://www.linkedin.com/jobs/view/4504290199) | 上海潓美医疗科技有限公司 | Shanghai, Shanghai, China (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504290199) |
-| 242 | [Specialist, Recruitment](https://www.linkedin.com/jobs/view/4498558519) | Athena | Nairobi, Nairobi County, Kenya (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4498558519) |
-| 243 | [Chuyên viên Nhân sự](https://www.linkedin.com/jobs/view/4210783429) | ITECOM., JSC | Hanoi Capital Region (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4210783429) |
-| 244 | [Recruiter](https://www.linkedin.com/jobs/view/4496135780) | Medline | Lithia Springs, GA, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4496135780) |
-| 245 | [Senior / People and Culture Executive (Talent Acquisition)](https://www.linkedin.com/jobs/view/4506386724) | Raffles Hotels & Resorts | Singapore, Singapore (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506386724) |
-| 246 | [Senior Recruiting Specialist](https://www.linkedin.com/jobs/view/4488592565) | BNBuilders | Seattle, WA, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4488592565) |
-| 247 | [Corporate Recruiter](https://www.linkedin.com/jobs/view/4491009471) | Invenergy | Chicago, IL, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4491009471) |
-| 248 | [Recruitment Specialist](https://www.linkedin.com/jobs/view/4505262807) | Sharon Joint Stock Company | District 2, Ho Chi Minh City, Vietnam (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505262807) |
-| 249 | [Lead Sourcing and Recruiting Specialist](https://www.linkedin.com/jobs/view/4498558285) | GE Aerospace | Shah Alam, Selangor, Malaysia (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4498558285) |
-| 250 | [High Volume Recruiter](https://www.linkedin.com/jobs/view/4496139659) | Medline | Mebane, NC, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4496139659) |
-| 251 | [Hr-specialist rekrytering](https://www.linkedin.com/jobs/view/4497566308) | FOI | Kista, Stockholm County, Sweden (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4497566308) |
-| 252 | [Recruitment Specialist](https://www.linkedin.com/jobs/view/4472831675) | Mobile Air & Power Rentals | Indianapolis, IN, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4472831675) |
-| 253 | [Talent Acquisition Officer -  environnement IT/Industrie - Antibes, France  (H/F)](https://www.linkedin.com/jobs/view/4480056426) | Astek | Antibes, Provence-Alpes-Côte d'Azur, France (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4480056426) |
-| 254 | [Senior Talent Acquisition Partner (R6153)](https://www.linkedin.com/jobs/view/4491003492) | Shield | Kyiv, Kyiv City, Ukraine (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4491003492) |
-| 255 | [RECRUITER L2 1 1 1](https://www.linkedin.com/jobs/view/4505264773) | Wipro | Chennai, Tamil Nadu, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505264773) |
-| 256 | [Talent Acquisition Partner EMEA](https://www.linkedin.com/jobs/view/4462852292) | Versigent | Tangier, Tanger-Tetouan-Al Hoceima, Morocco (Hybrid / On-site) | 2026-12-25 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4462852292) |
-| 257 | [HR Recruiter](https://www.naukri.com/job-listings-hr-recruiter-india-filings-pvt-ltd-chennai-2-to-6-years-261226007703) | India Filings Pvt Ltd | Chennai(Chetpet +1), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 400,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-recruiter-india-filings-pvt-ltd-chennai-2-to-6-years-261226007703) |
-| 258 | [Recruitment & Talent Acquisition Manager / Recruitment Team Leader](https://www.naukri.com/job-listings-recruitment-talent-acquisition-manager-recruitment-team-leader-bacs-energy-pune-bhilai-4-to-9-years-261226007049) | Bacs Energy | Pune, Bhilai, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 400,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-recruitment-talent-acquisition-manager-recruitment-team-leader-bacs-energy-pune-bhilai-4-to-9-years-261226007049) |
-| 259 | [Manager - HR / Industrial Relations / Site HR (Labour Compliance)](https://www.naukri.com/job-listings-manager-hr-industrial-relations-site-hr-labour-compliance-bacs-energy-devbhumi-dwarka-mangaluru-bhilai-10-to-12-years-261226006989) | Bacs Energy | Devbhumi dwarka, Mangaluru, Bhilai, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 400,000 - 700,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-manager-hr-industrial-relations-site-hr-labour-compliance-bacs-energy-devbhumi-dwarka-mangaluru-bhilai-10-to-12-years-261226006989) |
-| 260 | [Senior Human Resource Executive](https://www.naukri.com/job-listings-senior-human-resource-executive-conversehr-business-solutions-dahej-5-to-8-years-261226006795) | Conversehr Business Solutions | Dahej, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 550,000 - 800,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-human-resource-executive-conversehr-business-solutions-dahej-5-to-8-years-261226006795) |
-| 261 | [Hr Fresher](https://www.naukri.com/job-listings-hr-fresher-high-dive-international-ludhiana-0-to-5-years-100925022439) | High Dive International | Ludhiana(Dugri), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-fresher-high-dive-international-ludhiana-0-to-5-years-100925022439) |
-| 262 | [Talent Acquisition Executive](https://www.naukri.com/job-listings-talent-acquisition-executive-infinity-learn-noida-4-to-5-years-261226006431) | Infinity learn | Noida, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 600,000 - 700,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-talent-acquisition-executive-infinity-learn-noida-4-to-5-years-261226006431) |
-| 263 | [Telecaller Receptionist](https://www.naukri.com/job-listings-telecaller-receptionist-roster-hirings-panipat-0-to-2-years-261226005815) | Roster Hirings | Panipat(Model Town), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 100,000 - 200,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-telecaller-receptionist-roster-hirings-panipat-0-to-2-years-261226005815) |
-| 264 | [Human Resource Recruiter Executive Vadodara](https://www.naukri.com/job-listings-human-resource-recruiter-executive-vadodara-trust-triangle-management-vadodara-0-to-3-years-261226005814) | Trust Triangle Management | Vadodara(Hari Nagar), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 150,000 - 300,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-human-resource-recruiter-executive-vadodara-trust-triangle-management-vadodara-0-to-3-years-261226005814) |
-| 265 | [Human Resource Recruiter](https://www.naukri.com/job-listings-human-resource-recruiter-griffon-solar-lucknow-1-to-3-years-261226005562) | GRIFFON  SOLAR | Lucknow(Gomti Nagar), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 300,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-human-resource-recruiter-griffon-solar-lucknow-1-to-3-years-261226005562) |
-| 266 | [Walk-in || Sr. Executive-Recruitment](https://www.naukri.com/job-listings-sr-executive-recruitment-npcpl-bareilly-1-to-3-years-261226005502) | NPCPL | Bareilly(Civil Lines ), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-sr-executive-recruitment-npcpl-bareilly-1-to-3-years-261226005502) |
-| 267 | [Walk-in || Hybrid/WFH/Apprentice/HR/Sales/Med Coding/Lang Trainer/IT HW-NW](https://www.naukri.com/job-listings-hybrid-wfh-apprentice-hr-sales-med-coding-lang-trainer-it-hw-nw-ispeel-solution-chennai-0-to-5-years-261226005171) | Ispeel Solution | Chennai(Guindy), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-hybrid-wfh-apprentice-hr-sales-med-coding-lang-trainer-it-hw-nw-ispeel-solution-chennai-0-to-5-years-261226005171) |
-| 268 | [Human Resource Recruiter](https://www.naukri.com/job-listings-human-resource-recruiter-gamenation-chennai-2-to-7-years-200626013761) | Gamenation | Chennai(Adyar), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 350,000 - 500,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-human-resource-recruiter-gamenation-chennai-2-to-7-years-200626013761) |
-| 269 | [HR Recruiter (Work From Office)](https://www.naukri.com/job-listings-hr-recruiter-work-from-office-glorious-hr-services-ajmer-0-to-4-years-261226004584) | Glorious Hr Services | Ajmer, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 125,000 - 200,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-recruiter-work-from-office-glorious-hr-services-ajmer-0-to-4-years-261226004584) |
-| 270 | [Senior Executive - Recruitment](https://www.naukri.com/job-listings-senior-executive-recruitment-mccs-infra-jammu-5-to-8-years-261226004432) | Mccs Infra | Jammu(Channi Himmat), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-executive-recruitment-mccs-infra-jammu-5-to-8-years-261226004432) |
-| 271 | [Lead - Talent Acquisition](https://www.naukri.com/job-listings-lead-talent-acquisition-busy-infotech-new-delhi-3-to-5-years-220926008877) | Busy Infotech | New Delhi(Jhandewalan), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 500,000 - 700,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-talent-acquisition-busy-infotech-new-delhi-3-to-5-years-220926008877) |
-| 272 | [HR Recruiter Intern | Hybrid | Immediate Joiner Preferred](https://www.naukri.com/job-listings-hr-recruiter-intern-hybrid-immediate-joiner-preferred-profex-tech-noida-0-to-1-years-261226007455) | Profex Tech | Noida, India (Hybrid / On-site) | Posted today (12-24h) | See JD (Est. 2-6 yrs) | INR 5,000 - 5,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-recruiter-intern-hybrid-immediate-joiner-preferred-profex-tech-noida-0-to-1-years-261226007455) |
-| 273 | [Recruiter](https://www.linkedin.com/jobs/view/4504705086) | Orbit Verify | Delhi, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504705086) |
-| 274 | [Talent Acquisition Manager](https://www.linkedin.com/jobs/view/4504980047) | Sneakare | Delhi, Delhi, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504980047) |
-| 275 | [Executive Search Consultant |](https://www.linkedin.com/jobs/view/4504707077) | FyndBridge Consultants & Advisors | New Delhi, Delhi, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504707077) |
-| 276 | [Lead Recruitment - India](https://www.linkedin.com/jobs/view/4489258845) | apexanalytix | Noida, Uttar Pradesh, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4489258845) |
-| 277 | [Human Resources Associate](https://www.linkedin.com/jobs/view/4505281976) | Bloom Cafe & Cakery | New Delhi, Delhi, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505281976) |
-| 278 | [Associate Recruiter (temporary), Talent Acquisition, HR](https://www.linkedin.com/jobs/view/4410092596) | PATH | Greater Delhi Area (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4410092596) |
-| 279 | [Intern | Founder's office | Executive Search](https://www.linkedin.com/jobs/view/4504708049) | FyndBridge Consultants & Advisors | New Delhi, Delhi, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504708049) |
-| 280 | [HR Executive (Freshers Only - Noida)](https://www.linkedin.com/jobs/view/4505282404) | Value Prospect | Noida, Uttar Pradesh, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505282404) |
-| 281 | [Human Resources Administrative Specialist](https://www.linkedin.com/jobs/view/4504281534) | Payzaza Private Limited | Noida, Uttar Pradesh, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504281534) |
-| 282 | [Human Resources Intern](https://www.linkedin.com/jobs/view/4504702603) | Pehchaan The Street School - HR Internship | New Delhi, Delhi, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504702603) |
-| 283 | [Human Resources Manager](https://www.linkedin.com/jobs/view/4505293082) | SNEAKINN | New Delhi, Delhi, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505293082) |
-| 284 | [Human Resources Intern](https://www.linkedin.com/jobs/view/4505505177) | To-Let Globe | Delhi, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505505177) |
-| 285 | [EXECUTIVE - HR, ADMIN & ACCOUNTS](https://www.linkedin.com/jobs/view/4505287722) | Being Ingenious Media Private Limited | Gurgaon, Haryana, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505287722) |
-| 286 | [PRODUCTION SPECIALIST L1](https://www.linkedin.com/jobs/view/4505279019) | Wipro | Noida, Uttar Pradesh, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505279019) |
-| 287 | [Required Hospital experienced HR Manager](https://www.linkedin.com/jobs/view/4504295922) | Meddco | Vasai Virar, Maharashtra, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504295922) |
-| 288 | [Technical Talent Partner](https://www.linkedin.com/jobs/view/4472919996) | Intermedia Intelligent Communications | Bristol, England, UK (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4472919996) |
-| 289 | [Sr. Talent Acquisition Partner, Technical & Community](https://www.linkedin.com/jobs/view/4494072403) | Bentley Systems | Greater Quebec City Metropolitan Area (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4494072403) |
-| 290 | [Recruteur IT (H/F)](https://www.linkedin.com/jobs/view/4505285913) | Sword Group | Windhof, Luxembourg, Luxembourg (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505285913) |
-| 291 | [Recruiter](https://www.linkedin.com/jobs/view/4504298067) | SAN Engineering Solutions | Erode, Tamil Nadu, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504298067) |
-| 292 | [Field Service Recruiter](https://www.linkedin.com/jobs/view/4498529769) | Hitachi Energy | Raleigh, NC, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4498529769) |
-| 293 | [Senior Talent Acquisition Consultant](https://www.linkedin.com/jobs/view/4506606460) | WSP in the UK & Ireland | Newcastle Upon Tyne, England, UK (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506606460) |
-| 294 | [Sr. Talent Advisor](https://www.linkedin.com/jobs/view/4488235631) | Marvell Technology | Pavia, Lombardy, Italy (Hybrid / On-site) | 2026-12-25 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4488235631) |
-| 295 | [Max Healthcare Saket | Executive -HR Talent Acquistion](https://www.naukri.com/job-listings-max-healthcare-saket-executive-hr-talent-acquistion-max-healthcare-delhi-ncr-1-to-3-years-261226006142) | Max Healthcare | Delhi / NCR, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 350,000 - 500,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-max-healthcare-saket-executive-hr-talent-acquistion-max-healthcare-delhi-ncr-1-to-3-years-261226006142) |
-| 296 | [Senior Talent Attraction Business Partner](https://www.linkedin.com/jobs/view/4497565005) | Schneider Electric | Warsaw, Mazowieckie, Poland (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4497565005) |
-| 297 | [Recruiter, GTM/Sales - Japan](https://www.linkedin.com/jobs/view/4455892999) | Cognition | Tokyo, Tokyo, Japan (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4455892999) |
-| 298 | [Recruitment Partner Japan](https://www.linkedin.com/jobs/view/4490755081) | Games Workshop | Tokyo, Tokyo, Japan (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4490755081) |
-| 299 | [Talent Acquisition Partner – VIE](https://www.linkedin.com/jobs/view/4483111671) | Groupe SII | Barcelona, Catalonia, Spain (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4483111671) |
-| 300 | [Bilingual Talent Acquisition Partner (English/Spanish)](https://www.linkedin.com/jobs/view/4489579433) | EVERSANA | Memphis, TN, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4489579433) |
-| 301 | [招聘专家/资深专家(Global商业化)](https://www.linkedin.com/jobs/view/4504267972) | Momenta | Shanghai, Shanghai, China (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504267972) |
-| 302 | [Talent Acquisition Manager (m/w/d) International](https://www.linkedin.com/jobs/view/4490534364) | Dirk Rossmann GmbH | Burgwedel, Lower Saxony, Germany (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4490534364) |
-| 303 | [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/4440747791) | OKX | Hong Kong, Hong Kong SAR (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4440747791) |
-| 304 | [Recruiter](https://www.linkedin.com/jobs/view/4498571835) | McKinsey & Company | Taipei, Taipei City, Taiwan (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4498571835) |
-| 305 | [M&A Recruiter, People](https://www.linkedin.com/jobs/view/4497581876) | OpenAI | San Francisco, CA, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4497581876) |
-| 306 | [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/4482848781) | Prima | Milan, Lombardy, Italy (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4482848781) |
-| 307 | [Sr. Specialist, Talent Acquisition](https://www.linkedin.com/jobs/view/4483158072) | Royal Caribbean Group | Miguel Hidalgo, Mexico City, Mexico (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4483158072) |
-| 308 | [Talent Acquisition Senior Consultant](https://www.linkedin.com/jobs/view/4481198604) | Capital Group | Singapore (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4481198604) |
-| 309 | [Global Talent Acquisition (Exclusive Full-Time Contract)](https://www.linkedin.com/jobs/view/4504285839) | GWC GOLDSTAR | Port Harcourt, Rivers State, Nigeria (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504285839) |
-| 310 | [Recruiter - German-speaking](https://www.linkedin.com/jobs/view/4488542439) | Concentrix | Lisboa, Lisbon, Portugal (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4488542439) |
-| 311 | [Virtual Assistant](https://www.linkedin.com/jobs/view/4506600622) | Torentify | USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506600622) |
-| 312 | [Regional Talent Acquisition Lead, North Asia (Japan & Korea)](https://www.linkedin.com/jobs/view/4504283132) | Johnson Controls | Shibuya-ku, Tokyo, Japan (Hybrid / On-site) | 2026-12-25 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504283132) |
-| 313 | [Recruitment Partner (Japan)](https://www.linkedin.com/jobs/view/4486803462) | Hudson Talent Solutions | Japan (Hybrid / On-site) | 2026-12-25 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4486803462) |
-| 314 | [EMEA Talent Acquisition Partner (London)](https://www.linkedin.com/jobs/view/4505269172) | TikTok | London, England, UK (Hybrid / On-site) | 2026-12-25 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505269172) |
-| 315 | [Financial Accountant](https://www.naukri.com/job-listings-financial-accountant-marappan-recruitment-namakkal-0-to-3-years-261226008203) | Marappan Recruitment | Namakkal(Pallipalayam +3), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-financial-accountant-marappan-recruitment-namakkal-0-to-3-years-261226008203) |
-| 316 | [Tele Sales Executive](https://www.naukri.com/job-listings-tele-sales-executive-om-recruitment-agency-new-delhi-0-to-1-years-261226007824) | Om Recruitment Agency | New Delhi(Connaught Place), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 150,000 - 250,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-tele-sales-executive-om-recruitment-agency-new-delhi-0-to-1-years-261226007824) |
-| 317 | [Sales Manager-Rooftop mounting structure business](https://www.naukri.com/job-listings-sales-manager-rooftop-mounting-structure-business-undisclosed-recruiter-noida-4-to-9-years-261226007753) | Undisclosed Recruiter | Noida, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 600,000 - 1,200,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-sales-manager-rooftop-mounting-structure-business-undisclosed-recruiter-noida-4-to-9-years-261226007753) |
-| 318 | [Workshop Manager](https://www.naukri.com/job-listings-workshop-manager-arti-garg-zirakpur-0-to-5-years-261226007706) | Arti  Garg | Zirakpur, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 50,000 - 60,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-workshop-manager-arti-garg-zirakpur-0-to-5-years-261226007706) |
-| 319 | [Airport Staff Recruitment Ground Staff Limited Vacancies](https://www.naukri.com/job-listings-airport-staff-recruitment-ground-staff-limited-vacancies-pankaj-madhukar-pathare-varanasi-kolkata-dehradun-0-to-1-years-261226007646) | Pankaj Madhukar Pathare | Varanasi, Kolkata, Dehradun, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 600,000 - 750,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-airport-staff-recruitment-ground-staff-limited-vacancies-pankaj-madhukar-pathare-varanasi-kolkata-dehradun-0-to-1-years-261226007646) |
-| 320 | [Branch Manager - Affordable Housing Finance](https://www.naukri.com/job-listings-branch-manager-affordable-housing-finance-godrej-properties-chengalpattu-krishnagiri-chennai-5-to-10-years-261226007588) | Godrej Properties | Chengalpattu, Krishnagiri, Chennai(Poonamallee), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-branch-manager-affordable-housing-finance-godrej-properties-chengalpattu-krishnagiri-chennai-5-to-10-years-261226007588) |
-| 321 | [Internal Controls & Finance Process Audit Executive](https://www.naukri.com/job-listings-internal-controls-finance-process-audit-executive-undisclosed-recruiter-chennai-3-to-5-years-261226007559) | Undisclosed Recruiter | Chennai(Ambattur Industrial Estate), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 500,000 - 700,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-internal-controls-finance-process-audit-executive-undisclosed-recruiter-chennai-3-to-5-years-261226007559) |
-| 322 | [Mechanical Maintenance In-Charge - Food Factory & General Maintenance](https://www.naukri.com/job-listings-mechanical-maintenance-in-charge-food-factory-general-maintenance-zenso-global-recruitment-dr-congo-africa-5-to-10-years-261226007553) | Zenso Global Recruitment | DR Congo, Africa, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 1,300,000 - 1,600,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-mechanical-maintenance-in-charge-food-factory-general-maintenance-zenso-global-recruitment-dr-congo-africa-5-to-10-years-261226007553) |
-| 323 | [Deputy Manager || Hdfc Sales](https://www.naukri.com/job-listings-deputy-manager-hdfc-sales-profex-tech-rudrapur-4-to-6-years-261225018898) | Profex Tech | Rudrapur, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 450,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-deputy-manager-hdfc-sales-profex-tech-rudrapur-4-to-6-years-261225018898) |
-| 324 | [Hdfc Sales Officer || Tikamgarh || Bina || Damoh](https://www.naukri.com/job-listings-hdfc-sales-officer-tikamgarh-bina-damoh-profex-tech-tikamgarh-damoh-bina-1-to-6-years-271225015000) | Profex Tech | Tikamgarh, Damoh, Bina, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 100,000 - 300,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-hdfc-sales-officer-tikamgarh-bina-damoh-profex-tech-tikamgarh-damoh-bina-1-to-6-years-271225015000) |
-| 325 | [Senior Executive | Assistant Manager | HR Generalist](https://www.naukri.com/job-listings-senior-executive-assistant-manager-hr-generalist-talent-corner-hr-services-gandhinagar-ahmedabad-7-to-12-years-261226007537) | Talent Corner Hr Services | Gandhinagar, Ahmedabad, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 475,000 - 850,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-executive-assistant-manager-hr-generalist-talent-corner-hr-services-gandhinagar-ahmedabad-7-to-12-years-261226007537) |
-| 326 | [Hiring Sales officer | Hdfc | Bhopal | Jabalpur | Chhatarpur](https://www.naukri.com/job-listings-hiring-sales-officer-hdfc-bhopal-jabalpur-chhatarpur-profex-tech-bhopal-jabalpur-chhatarpur-1-to-6-years-271225015025) | Profex Tech | Bhopal(Vijay Nagar +1), Jabalpur, Chhatarpur, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 100,000 - 275,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-hiring-sales-officer-hdfc-bhopal-jabalpur-chhatarpur-profex-tech-bhopal-jabalpur-chhatarpur-1-to-6-years-271225015025) |
-| 327 | [Hiring Sales officer Hdfc || Hapur | Meerut | Gwalior](https://www.naukri.com/job-listings-hiring-sales-officer-hdfc-hapur-meerut-gwalior-profex-tech-hapur-gwalior-meerut-0-to-6-years-271225015059) | Profex Tech | Hapur, Gwalior, Meerut, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 100,000 - 250,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-hiring-sales-officer-hdfc-hapur-meerut-gwalior-profex-tech-hapur-gwalior-meerut-0-to-6-years-271225015059) |
-| 328 | [Maths / Physics / Chemistry Faculty](https://www.naukri.com/job-listings-maths-physics-chemistry-faculty-beta-education-telangana-maharashtra-andhra-pradesh-2-to-7-years-261226006619) | Beta Education | Telangana, Maharashtra, Andhra pradesh, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 500,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-maths-physics-chemistry-faculty-beta-education-telangana-maharashtra-andhra-pradesh-2-to-7-years-261226006619) |
-| 329 | [Requirement Of English / Social Teachers](https://www.naukri.com/job-listings-requirement-of-english-social-teachers-beta-education-telangana-karnataka-andhra-pradesh-2-to-7-years-261226004817) | Beta Education | Telangana, Karnataka, Andhra pradesh, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 450,000 - 550,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-requirement-of-english-social-teachers-beta-education-telangana-karnataka-andhra-pradesh-2-to-7-years-261226004817) |
-| 330 | [Wanted IIT Faculty (Maths/ Physics/ Chemistry)](https://www.naukri.com/job-listings-wanted-iit-faculty-maths-physics-chemistry-beta-education-telangana-karnataka-andhra-pradesh-4-to-9-years-261226004717) | Beta Education | Telangana, Karnataka, Andhra Pradesh, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 400,000 - 600,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-wanted-iit-faculty-maths-physics-chemistry-beta-education-telangana-karnataka-andhra-pradesh-4-to-9-years-261226004717) |
-| 331 | [Talent Acquisition Executive](https://www.naukri.com/job-listings-talent-acquisition-executive-inovance-technology-private-limited-chennai-3-to-6-years-261226003644) | Inovance Technology Private Limited | Chennai, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-talent-acquisition-executive-inovance-technology-private-limited-chennai-3-to-6-years-261226003644) |
-| 332 | [HR - Talent Acquisition Executive](https://www.naukri.com/job-listings-hr-talent-acquisition-executive-infiniti-power-noida-1-to-3-years-261226002968) | Infiniti Power | Noida(Sector 132), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 100,000 - 500,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-talent-acquisition-executive-infiniti-power-noida-1-to-3-years-261226002968) |
-| 333 | [Human Resource - Business Partner](https://www.linkedin.com/jobs/view/4446573653) | EXL | Noida, Uttar Pradesh, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4446573653) |
-| 334 | [International Process Associate](https://www.naukri.com/job-listings-international-process-associate-paradise-recruitment-consultant-thane-2-to-6-years-261226007453) | Paradise Recruitment Consultant | Thane, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 350,000 - 450,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-international-process-associate-paradise-recruitment-consultant-thane-2-to-6-years-261226007453) |
-| 335 | [Agriculture Process](https://www.naukri.com/job-listings-agriculture-process-paradise-recruitment-consultant-mohali-0-to-1-years-061126009244) | Paradise Recruitment Consultant | Mohali, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 150,000 - 200,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-agriculture-process-paradise-recruitment-consultant-mohali-0-to-1-years-061126009244) |
-| 336 | [Electrical Maintenance Engineer | Valsad](https://www.naukri.com/job-listings-electrical-maintenance-engineer-valsad-independent-recruitment-consultant-freelancer-valsad-vapi-daman-diu-6-to-11-years-261226006683) | Independent Recruitment Consultant (freelancer) | Valsad, Vapi, Daman & Diu(Daman), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 500,000 - 600,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-electrical-maintenance-engineer-valsad-independent-recruitment-consultant-freelancer-valsad-vapi-daman-diu-6-to-11-years-261226006683) |
-| 337 | [Refractory Lining Technician (Induction Furnace)](https://www.naukri.com/job-listings-refractory-lining-technician-induction-furnace-independent-recruitment-consultant-freelancer-bhiwadi-2-to-6-years-261226006449) | Independent Recruitment Consultant (freelancer) | Bhiwadi(RIICO Industrial Area), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 425,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-refractory-lining-technician-induction-furnace-independent-recruitment-consultant-freelancer-bhiwadi-2-to-6-years-261226006449) |
-| 338 | [Walk-in || Human Resource Recruiter](https://www.naukri.com/job-listings-human-resource-recruiter-kartar-valves-jalandhar-1-to-4-years-261226006392) | Kartar Valves | Jalandhar, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 175,000 - 400,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-human-resource-recruiter-kartar-valves-jalandhar-1-to-4-years-261226006392) |
-| 339 | [Human Resource Recruiter](https://www.naukri.com/job-listings-human-resource-recruiter-sehdev-travel-jalandhar-1-to-6-years-261226005776) | Sehdev Travel | Jalandhar(Mota Singh Nagar), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 50,000 - 300,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-human-resource-recruiter-sehdev-travel-jalandhar-1-to-6-years-261226005776) |
-| 340 | [SAP MM Consultant](https://in.indeed.com/viewjob?jk=1da1d2eb50f59c68) | Ananta Services | UP, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | 4-6 years | INR 1,000,000 - 1,300,000 | 71/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=1da1d2eb50f59c68) |
-| 341 | [SAP - GTS Analyst](https://in.indeed.com/viewjob?jk=92c5c7d32b56cdd7) | Solventum | KA, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | 4-5 years | Not disclosed | 71/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=92c5c7d32b56cdd7) |
-| 342 | [Senior Technical Consultant – Education Cloud](https://in.indeed.com/viewjob?jk=6b5aee7691c76964) | Krazytech | Remote, India (Remote / WFH) | 2026-12-26 (Active Opening) | 6 to 9 years | INR 190,000 - 215,000 | 70/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=6b5aee7691c76964) |
-| 343 | [Head of Talent Acquisition (Global Engineering)](https://www.iimjobs.com/j/head-talent-acquisition-zomato-1748291) | Zomato | Gurugram, India (Hybrid (3 days WFO)) | 3 hours ago (1-6h) | 6-10 years | INR 35,00,000 - 50,00,000 | 70/100 | [Direct Apply](https://www.iimjobs.com/j/head-talent-acquisition-zomato-1748291) |
-| 344 | [HR Recruiter](https://in.indeed.com/viewjob?jk=f2af9382c5910c98) | Alchemist | HR, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | 2–4 years | INR 20,000 - 25,000 | 68/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=f2af9382c5910c98) |
-| 345 | [HR Executive](https://in.indeed.com/viewjob?jk=31208aecc9346568) | Kiara Global Services | MH, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | 1–3 Years | INR 200,000 - 400,000 | 68/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=31208aecc9346568) |
-| 346 | [Senior HR Executive](https://in.indeed.com/viewjob?jk=55d0f931df94701f) | ARR Consultants | MH, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | 1–3 Years | INR 15,000 - 30,000 | 68/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=55d0f931df94701f) |
-| 347 | [Director (Corporate Finance & Strategy)](https://www.iimjobs.com/j/director-corporate-finance-flipkart-1749283) | Flipkart | Bengaluru, India (Hybrid / On-site) | 4 hours ago (1-6h) | 7-12 years | INR 40,00,000 - 58,00,000 | 67/100 | [Direct Apply](https://www.iimjobs.com/j/director-corporate-finance-flipkart-1749283) |
-| 348 | [Junior HR Executive](https://in.indeed.com/viewjob?jk=6b64b80ec77f7603) | Starshine Manufacturing Company Pvt. Ltd | MH, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | 1–3 years | INR 9,300 - 28,000 | 65/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=6b64b80ec77f7603) |
-| 349 | [Vice President (Institutional & B2B Sales)](https://www.iimjobs.com/j/vp-institutional-sales-icici-1749811) | ICICI Securities | Mumbai, India (On-site / Hybrid) | 5 hours ago (1-6h) | 8-14 years | INR 38,00,000 - 55,00,000 | 64/100 | [Direct Apply](https://www.iimjobs.com/j/vp-institutional-sales-icici-1749811) |
+| 13 | [Talent Acquisition Specialist](https://www.linkedin.com/jobs/view/4506640258) | Confidential | Lusail, Qatar (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506640258) |
+| 14 | [Talent Acquisition Specialist](https://www.linkedin.com/jobs/view/4492641750) | Human Solutions - Conseil en recrutement | Greater Paris Metropolitan Region (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4492641750) |
+| 15 | [Senior Recruiter](https://www.linkedin.com/jobs/view/4504722355) | 科天国际贸易(上海)有限公司 | Shanghai, Shanghai, China (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504722355) |
+| 16 | [Talent Acquisition Specialist](https://www.linkedin.com/jobs/view/4504734389) | PARIS64 | Zaragoza, Aragon, Spain (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504734389) |
+| 17 | [Senior Talent Acquisition Specialist](https://www.linkedin.com/jobs/view/4464106098) | Execaire Aviation | Dorval, Quebec, Canada (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4464106098) |
+| 18 | [Talent Acquisition Specialist](https://www.linkedin.com/jobs/view/4497578130) | Alto-Shaam, Inc. | Menomonee Falls, WI, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4497578130) |
+| 19 | [Bilingual Talent Acquisition Specialist (Spanish Required)](https://www.linkedin.com/jobs/view/4497571868) | Sinacola | Frisco, TX, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4497571868) |
+| 20 | [Talent Acquisition Specialist](https://www.linkedin.com/jobs/view/4452803804) | MR DIY Philippines | Quezon City, National Capital Region, Philippines (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4452803804) |
+| 21 | [Senior Recruiter (Tech)](https://www.linkedin.com/jobs/view/4489239426) | Zocdoc | Pune Division, Maharashtra, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4489239426) |
+| 22 | [Talent Acquisition Specialist](https://www.linkedin.com/jobs/view/4464654718) | Green Infrastructure Partners | Markham, Ontario, Canada (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4464654718) |
+| 23 | [Senior Talent Acquisition Specialist](https://www.linkedin.com/jobs/view/4481638043) | SBM Management Services, LP | Detroit, MI, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4481638043) |
+| 24 | [Senior Recruiter](https://www.naukri.com/job-listings-senior-recruiter-pinnacleu-new-delhi-delhi-ncr-2-to-5-years-290926020006) | Pinnacleu | New Delhi, Delhi / NCR, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-recruiter-pinnacleu-new-delhi-delhi-ncr-2-to-5-years-290926020006) |
+| 25 | [Senior Recruiter -  IT & BFSI](https://www.naukri.com/job-listings-senior-recruiter-it-bfsi-prowiz-consulting-noida-2-to-7-years-060826000539) | Prowiz Consulting | Noida(Sector 32), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 250,000 - 500,000 | 86/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-recruiter-it-bfsi-prowiz-consulting-noida-2-to-7-years-060826000539) |
+| 26 | [Walk-in || Non It Recruiter | Manufacturing | Automotive](https://www.naukri.com/job-listings-non-it-recruiter-manufacturing-automotive-sp-staffing-sriperumbudur-2-to-7-years-261226007031) | SP Staffing | Sriperumbudur, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.naukri.com/job-listings-non-it-recruiter-manufacturing-automotive-sp-staffing-sriperumbudur-2-to-7-years-261226007031) |
+| 27 | [Senior IT Technical Recruiter -- Domestic Staffing](https://www.linkedin.com/jobs/view/4504719842) | PineQ Lab Technology | Noida, Uttar Pradesh, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504719842) |
+| 28 | [Technical Recruiter](https://www.linkedin.com/jobs/view/4340385684) | Agentio | New York, NY, USA (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4340385684) |
+| 29 | [Technical Recruiter](https://www.linkedin.com/jobs/view/4505516304) | Ajax Systems | Minh Duc Ward, Hung Yen, Vietnam (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505516304) |
+| 30 | [US IT Recruiter](https://www.linkedin.com/jobs/view/4505292378) | N2P Systems | Chennai, Tamil Nadu, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505292378) |
+| 31 | [Technical Recruiter - APAC](https://www.linkedin.com/jobs/view/4482513358) | Cognition | Singapore (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4482513358) |
+| 32 | [Technical Recruiter](https://www.linkedin.com/jobs/view/4492044848) | Sopra Steria | Montreal, Quebec, Canada (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4492044848) |
+| 33 | [Senior Technical Recruiter](https://www.linkedin.com/jobs/view/4480083377) | Nominal | New York, NY, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4480083377) |
+| 34 | [Senior Technical Recruiter](https://www.linkedin.com/jobs/view/4489507007) | Xometry | Waltham, MA, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4489507007) |
+| 35 | [Lead Technical Recruiter, Federal](https://www.linkedin.com/jobs/view/4496134540) | Okta | Washington, DC, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4496134540) |
+| 36 | [Technical Recruiter (Engineering)](https://www.linkedin.com/jobs/view/4472371705) | Scribe | San Francisco, CA, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4472371705) |
+| 37 | [Lead Technical Recruiter (Manager, IC) - Canada AI Hub](https://www.linkedin.com/jobs/view/4483338320) | Capital One | Toronto, Ontario, Canada (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4483338320) |
+| 38 | [Technical Recruiter](https://www.linkedin.com/jobs/view/4498872402) | American Bureau of Shipping (ABS) | Houston, TX, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4498872402) |
+| 39 | [IT Recruiter](https://in.indeed.com/viewjob?jk=0a6e4ad4e60fabab) | Kashoo Consultancy | TS, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | 2–7 years | INR 400,000 - 900,000 | 86/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=0a6e4ad4e60fabab) |
+| 40 | [Technical Recruiter - Japan](https://www.linkedin.com/jobs/view/4482519129) | Cognition | Tokyo, Tokyo, Japan (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4482519129) |
+| 41 | [Senior Recruiter (m/w/d)](https://www.linkedin.com/jobs/view/4506636273) | mamgo | Talente 🔗 Jobs | Munich, Bavaria, Germany (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506636273) |
+| 42 | [Senior Recruiter](https://www.naukri.com/job-listings-senior-recruiter-strelema-pune-0-to-1-years-261226006343) | Strelema | Pune(Senapati Bapat Road), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 240,000 - 360,000 | 86/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-recruiter-strelema-pune-0-to-1-years-261226006343) |
+| 43 | [Graduate Recruitment Consultant](https://www.linkedin.com/jobs/view/4506630651) | Gravitas Recruitment Group (Global) Ltd | London, England, UK (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506630651) |
+| 44 | [Senior Recruitment Consultant (m/w/d) FINANCE, OFFICE & HR](https://www.linkedin.com/jobs/view/4506634313) | mamgo | Talente 🔗 Jobs | Munich, Bavaria, Germany (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506634313) |
+| 45 | [Trainee Recruitment Consultant (Industry-Leading Opportunities)](https://www.linkedin.com/jobs/view/4504713434) | MDE UK | Greater Bristol Area, UK (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 86/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504713434) |
+| 46 | [Strategic HR Manager – Oxford School](https://in.indeed.com/viewjob?jk=4692fc689f018797) | OXFORD INTERNATIONAL SCHOOL | MH, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 40,000 - 70,000 | 82/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=4692fc689f018797) |
+| 47 | [Senior Full Stack Software Engineer (Python & React)](https://automattic.com/work-with-us/) | Automattic | Worldwide Remote (Remote / WFH) | 2 hours ago (1-6h) | 4-8 years | USD $120,000 - $160,000 | 82/100 | [Direct Apply](https://automattic.com/work-with-us/) |
+| 48 | [FP&A Lead (Strategic Growth & Forecasting)](https://stripe.com/jobs) | Stripe | Remote (Global / USA) (Remote / WFH) | Posted today (12-24h) | 4-8 years | USD $125,000 - $165,000 | 82/100 | [Direct Apply](https://stripe.com/jobs) |
+| 49 | [Technical Talent Sourcing Specialist](https://careers.microsoft.com/us/en/job/1749102) | Microsoft | Bengaluru / Hyderabad, India (Hybrid (3 days WFO / 2 days WFH)) | 2 hours ago (1-6h) | 3-7 years | INR 24,00,000 - 35,00,000 | 82/100 | [Direct Apply](https://careers.microsoft.com/us/en/job/1749102) |
+| 50 | [Female HR Recruiter - Private Bank | Goregaon | 12 Months Contract](https://www.naukri.com/job-listings-female-hr-recruiter-private-bank-goregaon-12-months-contract-yes-bank-mumbai-all-areas-0-to-2-years-271226003102) | Yes Bank | Mumbai (All Areas), India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 400,000 - 500,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-female-hr-recruiter-private-bank-goregaon-12-months-contract-yes-bank-mumbai-all-areas-0-to-2-years-271226003102) |
+| 51 | [Non-IT HR Recruiter | Permanent Work From Home (WFH)](https://www.naukri.com/job-listings-non-it-hr-recruiter-permanent-work-from-home-wfh-the-progressive-consulting-new-delhi-3-to-8-years-271226001867) | The Progressive Consulting | India (Remote / WFH) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-non-it-hr-recruiter-permanent-work-from-home-wfh-the-progressive-consulting-new-delhi-3-to-8-years-271226001867) |
+| 52 | [Recruiter- Female](https://www.naukri.com/job-listings-recruiter-female-plan-b-consulting-delhi-ncr-1-to-4-years-141126014528) | Plan B Consulting | India (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 150,000 - 300,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-recruiter-female-plan-b-consulting-delhi-ncr-1-to-4-years-141126014528) |
+| 53 | [Contractual Recruiter](https://www.naukri.com/job-listings-contractual-recruiter-protiviti-india-gurugram-bengaluru-3-to-7-years-261226008202) | Protiviti India | Gurugram, Bengaluru, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-contractual-recruiter-protiviti-india-gurugram-bengaluru-3-to-7-years-261226008202) |
+| 54 | [Hr Executive And Recruiter](https://www.naukri.com/job-listings-hr-executive-and-recruiter-onniglane-digital-passage-solutions-hyderabad-bengaluru-2-to-6-years-261226007533) | Onniglane Digital Passage Solutions | Hyderabad, Bengaluru, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 800,000 - 1,800,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-executive-and-recruiter-onniglane-digital-passage-solutions-hyderabad-bengaluru-2-to-6-years-261226007533) |
+| 55 | [Hiring For Recruiter For Non IT - CtoH- WFO](https://www.naukri.com/job-listings-hiring-for-recruiter-for-non-it-ctoh-wfo-iitjobs-inc-hyderabad-2-to-5-years-261226007427) | Iitjobs Inc. | Hyderabad, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-hiring-for-recruiter-for-non-it-ctoh-wfo-iitjobs-inc-hyderabad-2-to-5-years-261226007427) |
+| 56 | [Walk-in || Human Resource Recruiter](https://www.naukri.com/job-listings-human-resource-recruiter-icici-lombard-navi-mumbai-1-to-5-years-261226007274) | ICICI Lombard | Navi Mumbai, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 250,000 - 325,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-human-resource-recruiter-icici-lombard-navi-mumbai-1-to-5-years-261226007274) |
+| 57 | [Recruitment Intern | Work From Home | Full-Time Opportunity](https://www.naukri.com/job-listings-recruitment-intern-work-from-home-full-time-opportunity-the-progressive-consulting-new-delhi-0-to-1-years-271226001873) | The Progressive Consulting | India (Remote / WFH) | Posted today (12-24h) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-recruitment-intern-work-from-home-full-time-opportunity-the-progressive-consulting-new-delhi-0-to-1-years-271226001873) |
+| 58 | [HR & Talent Acquisition Manager](https://www.linkedin.com/jobs/view/4505522260) | Kusvaa | Gurugram, Haryana, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505522260) |
+| 59 | [HR Manager](https://www.linkedin.com/jobs/view/4505503889) | Tara Devi's, Shimla | Gurugram, Haryana, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505503889) |
+| 60 | [Human Resources Lead](https://www.linkedin.com/jobs/view/4503885454) | GoodSpace AI | Gurugram, Haryana, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4503885454) |
+| 61 | [Sr. Associate - HR](https://www.linkedin.com/jobs/view/4505502015) | Filo | Gurugram, Haryana, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505502015) |
+| 62 | [Sr.Manager / AGM Talent Acquisition](https://www.linkedin.com/jobs/view/4505295240) | Best Group | Gurugram, Haryana, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505295240) |
+| 63 | [Human Resources Executive](https://www.linkedin.com/jobs/view/4504292788) | Orbit Verify | Gurugram, Haryana, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504292788) |
+| 64 | [People Lead (Talent Acquisition & HR)](https://www.linkedin.com/jobs/view/4473736707) | Weekday (YC W21) | Bengaluru, Karnataka, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4473736707) |
+| 65 | [Associate, Talent Acquisition Sourcer](https://www.linkedin.com/jobs/view/4490391590) | Revantage, A Blackstone Portfolio Company | Bengaluru, Karnataka, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4490391590) |
+| 66 | [SM/AD – Talent Acquisition (Leadership Hiring)](https://www.linkedin.com/jobs/view/4428483843) | CoinDCX | Bengaluru, Karnataka, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4428483843) |
+| 67 | [Human Resources Officer](https://www.linkedin.com/jobs/view/4506605560) | Hyatt Centric | Bengaluru, Karnataka, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506605560) |
+| 68 | [Senior Consultant - PAS WKFA - National - CNS-PC-Talent - BLR/HYD/Mumbai](https://www.linkedin.com/jobs/view/4462268249) | EY | Bengaluru, Karnataka, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4462268249) |
+| 69 | [Assistant Manager Human Resources](https://www.linkedin.com/jobs/view/4506397913) | Hyatt Centric | Bengaluru, Karnataka, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506397913) |
+| 70 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/4505526058) | Talent Corner HR Services Pvt Ltd | Mumbai, Maharashtra, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505526058) |
+| 71 | [Human Resource Coordinator - Mumbai - India](https://www.linkedin.com/jobs/view/4489572173) | Plante Moran | Mumbai Metropolitan Region (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4489572173) |
+| 72 | [CWM Consultant Associate](https://www.linkedin.com/jobs/view/4464514718) | General Mills | Mumbai Metropolitan Region (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4464514718) |
+| 73 | [Human Resources Relationship Manager](https://www.linkedin.com/jobs/view/4504288902) | ClayCo. Cosmetics Private Limited | Mumbai, Maharashtra, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504288902) |
+| 74 | [Senior Human Resource Executive](https://www.naukri.com/job-listings-senior-human-resource-executive-olyx-global-hr-hyderabad-4-to-9-years-261226006879) | Olyx Global Hr | Hyderabad, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 500,000 - 1,200,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-human-resource-executive-olyx-global-hr-hyderabad-4-to-9-years-261226006879) |
+| 75 | [Talent Acquisition Intern](https://www.naukri.com/job-listings-talent-acquisition-intern-dr-reddys-foundation-drf-hyderabad-0-to-1-years-261226000043) | Dr Reddys Foundation (DRF) | Hyderabad(Somajiguda), India (Hybrid / On-site) | Posted today (12-24h) | See JD (Est. 2-6 yrs) | INR 15,000 - 15,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-talent-acquisition-intern-dr-reddys-foundation-drf-hyderabad-0-to-1-years-261226000043) |
+| 76 | [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/4498863684) | Peloton Consulting Group | Hyderabad, Telangana, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4498863684) |
+| 77 | [Recruitment Manager](https://www.linkedin.com/jobs/view/4505502967) | GLOBAL PLACEMENTS | Hyderabad, Telangana, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505502967) |
+| 78 | [Recruitment Specialist](https://www.linkedin.com/jobs/view/4505514446) | GLOBAL PLACEMENTS | Hyderabad, Telangana, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505514446) |
+| 79 | [Human Resources Intern](https://www.linkedin.com/jobs/view/4505521152) | GLOBAL PLACEMENTS | Hyderabad, Telangana, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505521152) |
+| 80 | [Senior Executive Human Resources](https://www.linkedin.com/jobs/view/4499349128) | Flow Interio Private Limited | Hyderabad, Telangana, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4499349128) |
+| 81 | [Client Account Manager](https://www.linkedin.com/jobs/view/4506619383) | Runmap Infotech Private Ltd. | Bengaluru, Karnataka, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506619383) |
+| 82 | [Oracle HCM Technical - Manager](https://www.linkedin.com/jobs/view/4471761185) | PwC Acceleration Center India | Bengaluru East, Karnataka, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4471761185) |
+| 83 | [Assistant Manager, Tech Services (Procurement)](https://www.linkedin.com/jobs/view/4481393259) | LSEG | Bengaluru, Karnataka, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4481393259) |
+| 84 | [Sales Headhunter (Remote, Sao Paulo)](https://www.linkedin.com/jobs/view/4506616305) | Blacksmith Agency | Brazil (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506616305) |
+| 85 | [Sales Job - Insurance Agency Manager](https://www.naukri.com/job-listings-sales-insurance-agency-manager-xwell-human-resource-noida-ahmedabad-gurugram-delhi-ncr-vadodara-mumbai-all-areas-3-to-8-years-271226003157) | Xwell Human Resource | Noida, Ahmedabad, Gurugram, Delhi / NCR, Vadodara, Mumbai (All Areas), India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 350,000 - 650,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-sales-insurance-agency-manager-xwell-human-resource-noida-ahmedabad-gurugram-delhi-ncr-vadodara-mumbai-all-areas-3-to-8-years-271226003157) |
+| 86 | [Store Manager](https://www.naukri.com/job-listings-store-manager-manpowergroup-services-india-pune-mumbai-all-areas-3-to-7-years-271226003151) | Manpowergroup Services India | Pune, Mumbai (All Areas), India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 400,000 - 650,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-store-manager-manpowergroup-services-india-pune-mumbai-all-areas-3-to-7-years-271226003151) |
+| 87 | [Talent Acquisition Manager || Thane](https://www.naukri.com/job-listings-talent-acquisition-manager-thane-tp-thane-navi-mumbai-mumbai-all-areas-4-to-9-years-121126035583) | TP | Thane, Navi Mumbai, Mumbai (All Areas), India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 600,000 - 1,200,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-talent-acquisition-manager-thane-tp-thane-navi-mumbai-mumbai-all-areas-4-to-9-years-121126035583) |
+| 88 | [Assistant Manager - Recruitment || Malad (Mumbai)](https://www.naukri.com/job-listings-assistant-manager-recruitment-malad-mumbai-tp-mumbai-suburban-goregaon-mumbai-all-areas-3-to-6-years-091226000020) | TP | Mumbai Suburban, Goregaon, Mumbai (All Areas)(Goregaon), India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 350,000 - 850,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-assistant-manager-recruitment-malad-mumbai-tp-mumbai-suburban-goregaon-mumbai-all-areas-3-to-6-years-091226000020) |
+| 89 | [Ayurvedic Doctor](https://www.naukri.com/job-listings-ayurvedic-doctor-hindustan-consulting-services-india-kochi-kolkata-bhopal-indore-thane-nashik-navi-mumbai-vadodara-thiruvananthapuram-1-to-6-years-271226003063) | Hindustan Consulting Services India | Kochi, Kolkata, Bhopal, Indore, Thane, Nashik, Navi Mumbai, Vadodara, Thiruvananthapuram, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 750,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-ayurvedic-doctor-hindustan-consulting-services-india-kochi-kolkata-bhopal-indore-thane-nashik-navi-mumbai-vadodara-thiruvananthapuram-1-to-6-years-271226003063) |
+| 90 | [Officer - TA](https://www.naukri.com/job-listings-officer-ta-jaquar-and-company-pvt-ltd-gurugram-6-to-11-years-271226002957) | Jaquar & Company | Gurugram, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-officer-ta-jaquar-and-company-pvt-ltd-gurugram-6-to-11-years-271226002957) |
+| 91 | [E-Commerce Team Leader & Recruitment Manager](https://www.naukri.com/job-listings-e-commerce-team-leader-recruitment-manager-bhushan-charkhi-dadri-0-to-1-years-271226002884) | Bhushan | India (Remote / WFH) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-e-commerce-team-leader-recruitment-manager-bhushan-charkhi-dadri-0-to-1-years-271226002884) |
+| 92 | [Sales Manager](https://www.naukri.com/job-listings-sales-manager-jobixo-gurugram-4-to-6-years-271226002842) | Jobixo | Gurugram, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-sales-manager-jobixo-gurugram-4-to-6-years-271226002842) |
+| 93 | [Senior SFCC Developer](https://www.naukri.com/job-listings-senior-sfcc-developer-epam-systems-pune-chennai-gurugram-5-to-8-years-121126034501) | Epam Systems | Gurugram, Pune, Chennai, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-sfcc-developer-epam-systems-pune-chennai-gurugram-5-to-8-years-121126034501) |
+| 94 | [Senior Security Testing Engineer - Penetration Testing](https://www.naukri.com/job-listings-senior-security-testing-engineer-penetration-testing-epam-systems-pune-gurugram-coimbatore-5-to-10-years-211226024719) | Epam Systems | Gurugram, Pune, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-security-testing-engineer-penetration-testing-epam-systems-pune-gurugram-coimbatore-5-to-10-years-211226024719) |
+| 95 | [Service Delivery Manager](https://www.naukri.com/job-listings-service-delivery-manager-epam-systems-pune-gurugram-coimbatore-10-to-16-years-041226016157) | Epam Systems | Gurugram, Pune, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-service-delivery-manager-epam-systems-pune-gurugram-coimbatore-10-to-16-years-041226016157) |
+| 96 | [Lead Business Analyst - Digital Asset Management](https://www.naukri.com/job-listings-lead-business-analyst-digital-asset-management-epam-systems-pune-gurugram-coimbatore-8-to-12-years-301126022885) | Epam Systems | Gurugram, Pune, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-business-analyst-digital-asset-management-epam-systems-pune-gurugram-coimbatore-8-to-12-years-301126022885) |
+| 97 | [Senior Security Systems Engineer - SailPoint + Java](https://www.naukri.com/job-listings-senior-security-systems-engineer-sailpoint-java-epam-systems-pune-gurugram-coimbatore-5-to-10-years-181226030345) | Epam Systems | Gurugram, Pune, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-security-systems-engineer-sailpoint-java-epam-systems-pune-gurugram-coimbatore-5-to-10-years-181226030345) |
+| 98 | [Lead/Senior Security System Engineer](https://www.naukri.com/job-listings-lead-senior-security-system-engineer-epam-systems-chennai-gurugram-coimbatore-10-to-15-years-261026020067) | Epam Systems | Gurugram, Chennai, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-senior-security-system-engineer-epam-systems-chennai-gurugram-coimbatore-10-to-15-years-261026020067) |
+| 99 | [Consultant Workforce Experience - Learning and Enablement](https://www.naukri.com/job-listings-consultant-workforce-experience-learning-and-enablement-epam-systems-chennai-gurugram-coimbatore-12-to-18-years-211026016100) | Epam Systems | Gurugram, Chennai, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-consultant-workforce-experience-learning-and-enablement-epam-systems-chennai-gurugram-coimbatore-12-to-18-years-211026016100) |
+| 100 | [Lead / Senior Software Engineer - Salesforce FSL](https://www.naukri.com/job-listings-lead-senior-software-engineer-salesforce-fsl-epam-systems-hyderabad-gurugram-bengaluru-7-to-12-years-091226026830) | Epam Systems | Gurugram, Hyderabad, Bengaluru, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-senior-software-engineer-salesforce-fsl-epam-systems-hyderabad-gurugram-bengaluru-7-to-12-years-091226026830) |
+| 101 | [DevOps-SRE Technology Consultant](https://www.naukri.com/job-listings-devops-sre-technology-consultant-epam-systems-pune-gurugram-coimbatore-20-to-25-years-161026025366) | Epam Systems | Gurugram, Pune, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-devops-sre-technology-consultant-epam-systems-pune-gurugram-coimbatore-20-to-25-years-161026025366) |
+| 102 | [Lead AI Solution Engineer](https://www.naukri.com/job-listings-lead-ai-solution-engineer-epam-systems-pune-gurugram-coimbatore-8-to-13-years-101226020678) | Epam Systems | Gurugram, Pune, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-ai-solution-engineer-epam-systems-pune-gurugram-coimbatore-8-to-13-years-101226020678) |
+| 103 | [Senior Software Engineer - BRAZE](https://www.naukri.com/job-listings-senior-software-engineer-braze-epam-systems-pune-gurugram-coimbatore-4-to-9-years-211226023801) | Epam Systems | Gurugram, Pune, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-software-engineer-braze-epam-systems-pune-gurugram-coimbatore-4-to-9-years-211226023801) |
+| 104 | [Senior Supply Chain Consultant](https://www.naukri.com/job-listings-senior-supply-chain-consultant-epam-systems-pune-gurugram-coimbatore-17-to-21-years-201126028943) | Epam Systems | Gurugram, Pune, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-supply-chain-consultant-epam-systems-pune-gurugram-coimbatore-17-to-21-years-201126028943) |
+| 105 | [Security Architect - Agent Identity Management](https://www.naukri.com/job-listings-security-architect-agent-identity-management-epam-systems-pune-gurugram-coimbatore-10-to-15-years-181226030418) | Epam Systems | Gurugram, Pune, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-security-architect-agent-identity-management-epam-systems-pune-gurugram-coimbatore-10-to-15-years-181226030418) |
+| 106 | [Lead Engineer - Neutronics](https://www.naukri.com/job-listings-lead-engineer-neutronics-epam-systems-pune-gurugram-coimbatore-8-to-13-years-221226032015) | Epam Systems | Gurugram, Pune, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-engineer-neutronics-epam-systems-pune-gurugram-coimbatore-8-to-13-years-221226032015) |
+| 107 | [Lead Generative AI Developer with AWS](https://www.naukri.com/job-listings-lead-generative-ai-developer-with-aws-epam-systems-pune-gurugram-coimbatore-10-to-15-years-231226030604) | Epam Systems | Gurugram, Pune, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-generative-ai-developer-with-aws-epam-systems-pune-gurugram-coimbatore-10-to-15-years-231226030604) |
+| 108 | [Lead/Senior Software Engineering - Camunda & Java](https://www.naukri.com/job-listings-lead-senior-software-engineering-camunda-java-epam-systems-pune-gurugram-coimbatore-5-to-10-years-171226021997) | Epam Systems | Gurugram, Pune, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-senior-software-engineering-camunda-java-epam-systems-pune-gurugram-coimbatore-5-to-10-years-171226021997) |
+| 109 | [Lead Forward Deployed Engineer - GCP](https://www.naukri.com/job-listings-lead-forward-deployed-engineer-gcp-epam-systems-pune-gurugram-coimbatore-8-to-13-years-111126034285) | Epam Systems | Gurugram, Pune, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-forward-deployed-engineer-gcp-epam-systems-pune-gurugram-coimbatore-8-to-13-years-111126034285) |
+| 110 | [Practice Leader - AI-Native Security Managed Services](https://www.naukri.com/job-listings-practice-leader-ai-native-security-managed-services-epam-systems-pune-gurugram-coimbatore-20-to-25-years-241226013699) | Epam Systems | Gurugram, Pune, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-practice-leader-ai-native-security-managed-services-epam-systems-pune-gurugram-coimbatore-20-to-25-years-241226013699) |
+| 111 | [Business Consulting Manufacturing](https://www.naukri.com/job-listings-business-consulting-manufacturing-epam-systems-pune-gurugram-coimbatore-13-to-19-years-071226032822) | Epam Systems | Gurugram, Pune, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-business-consulting-manufacturing-epam-systems-pune-gurugram-coimbatore-13-to-19-years-071226032822) |
+| 112 | [Senior Software Engineer - Boomi Integration Developer](https://www.naukri.com/job-listings-senior-software-engineer-boomi-integration-developer-epam-systems-chennai-gurugram-coimbatore-5-to-10-years-171226028406) | Epam Systems | Gurugram, Chennai, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-software-engineer-boomi-integration-developer-epam-systems-chennai-gurugram-coimbatore-5-to-10-years-171226028406) |
+| 113 | [Google Workspace Architect](https://www.naukri.com/job-listings-google-workspace-architect-epam-systems-pune-gurugram-coimbatore-11-to-17-years-081226050463) | Epam Systems | Gurugram, Pune, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-google-workspace-architect-epam-systems-pune-gurugram-coimbatore-11-to-17-years-081226050463) |
+| 114 | [Business Consulting - Supply Chain Management](https://www.naukri.com/job-listings-business-consulting-supply-chain-management-epam-systems-pune-gurugram-coimbatore-13-to-18-years-201126016957) | Epam Systems | Gurugram, Pune, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-business-consulting-supply-chain-management-epam-systems-pune-gurugram-coimbatore-13-to-18-years-201126016957) |
+| 115 | [Lead Business Analyst - Capital Markets Credit Risk](https://www.naukri.com/job-listings-lead-business-analyst-capital-markets-credit-risk-epam-systems-gurugram-bengaluru-10-to-15-years-021226047746) | Epam Systems | Gurugram, Bengaluru, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-business-analyst-capital-markets-credit-risk-epam-systems-gurugram-bengaluru-10-to-15-years-021226047746) |
+| 116 | [Senior Security Architect](https://www.naukri.com/job-listings-senior-security-architect-epam-systems-chennai-gurugram-coimbatore-12-to-20-years-261026020990) | Epam Systems | Gurugram, Chennai, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-security-architect-epam-systems-chennai-gurugram-coimbatore-12-to-20-years-261026020990) |
+| 117 | [Lead Software Engineer - BRAZE](https://www.naukri.com/job-listings-lead-software-engineer-braze-epam-systems-pune-gurugram-coimbatore-8-to-13-years-211226023787) | Epam Systems | Gurugram, Pune, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-software-engineer-braze-epam-systems-pune-gurugram-coimbatore-8-to-13-years-211226023787) |
+| 118 | [AI Native Forward Deployed Engineer](https://www.naukri.com/job-listings-ai-native-forward-deployed-engineer-epam-systems-pune-chennai-gurugram-6-to-11-years-241226022371) | Epam Systems | Gurugram, Pune, Chennai, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-ai-native-forward-deployed-engineer-epam-systems-pune-chennai-gurugram-6-to-11-years-241226022371) |
+| 119 | [Senior Functional Consultant - Content Authoring](https://www.naukri.com/job-listings-senior-functional-consultant-content-authoring-epam-systems-pune-gurugram-coimbatore-7-to-8-years-201126015857) | Epam Systems | Gurugram, Pune, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-functional-consultant-content-authoring-epam-systems-pune-gurugram-coimbatore-7-to-8-years-201126015857) |
+| 120 | [Hospitality Export Head (From 5 star hotels only)](https://www.linkedin.com/jobs/view/4505292742) | Beyond Border Consultants | Bengaluru, Karnataka, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505292742) |
+| 121 | [Regional Manager – Corporate Relations](https://www.linkedin.com/jobs/view/4506390670) | Edunet Foundation | Bengaluru, Karnataka, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506390670) |
+| 122 | [Quality Solution Architect](https://www.naukri.com/job-listings-quality-solution-architect-epam-systems-hyderabad-chennai-bengaluru-12-to-19-years-040926016754) | Epam Systems | Bengaluru, Hyderabad, Chennai, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-quality-solution-architect-epam-systems-hyderabad-chennai-bengaluru-12-to-19-years-040926016754) |
+| 123 | [Senior Python Software Engineer - R/Shiny](https://www.naukri.com/job-listings-senior-python-software-engineer-r-shiny-epam-systems-bengaluru-5-to-10-years-181226019626) | Epam Systems | Bengaluru, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-python-software-engineer-r-shiny-epam-systems-bengaluru-5-to-10-years-181226019626) |
+| 124 | [Solution Architect – Python with GenAI](https://www.naukri.com/job-listings-solution-architect-python-with-genai-epam-systems-hyderabad-bengaluru-9-to-14-years-040926017220) | Epam Systems | Bengaluru, Hyderabad, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-solution-architect-python-with-genai-epam-systems-hyderabad-bengaluru-9-to-14-years-040926017220) |
+| 125 | [Lead Systems Engineer - Data DevOps/MLOps](https://www.naukri.com/job-listings-lead-systems-engineer-data-devops-mlops-epam-systems-chennai-coimbatore-bengaluru-8-to-12-years-040926017805) | Epam Systems | Bengaluru, Chennai, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-systems-engineer-data-devops-mlops-epam-systems-chennai-coimbatore-bengaluru-8-to-12-years-040926017805) |
+| 126 | [Senior Data Software Engineer](https://www.naukri.com/job-listings-senior-data-software-engineer-epam-systems-hyderabad-pune-bengaluru-5-to-8-years-040926017992) | Epam Systems | Bengaluru, Hyderabad, Pune, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-data-software-engineer-epam-systems-hyderabad-pune-bengaluru-5-to-8-years-040926017992) |
+| 127 | [Senior Systems Engineer - Microsoft Azure with Gen AI](https://www.naukri.com/job-listings-senior-systems-engineer-microsoft-azure-with-gen-ai-epam-systems-hyderabad-chennai-bengaluru-5-to-8-years-040926017295) | Epam Systems | Bengaluru, Hyderabad, Chennai, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-systems-engineer-microsoft-azure-with-gen-ai-epam-systems-hyderabad-chennai-bengaluru-5-to-8-years-040926017295) |
+| 128 | [Lead Data Modeler](https://www.naukri.com/job-listings-lead-data-modeler-epam-systems-hyderabad-chennai-bengaluru-7-to-12-years-040926017859) | Epam Systems | Bengaluru, Hyderabad, Chennai, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-data-modeler-epam-systems-hyderabad-chennai-bengaluru-7-to-12-years-040926017859) |
+| 129 | [Senior Software Engineer - Salesforce Primary Cloud](https://www.naukri.com/job-listings-senior-software-engineer-salesforce-primary-cloud-epam-systems-chennai-jaipur-bengaluru-6-to-9-years-040926018184) | Epam Systems | Bengaluru, Chennai, Jaipur, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-software-engineer-salesforce-primary-cloud-epam-systems-chennai-jaipur-bengaluru-6-to-9-years-040926018184) |
+| 130 | [Lead Java Developer with GCP (AI/Agentic Workflows)](https://www.naukri.com/job-listings-lead-java-developer-with-gcp-ai-agentic-workflows-epam-systems-pune-bengaluru-8-to-13-years-181226018446) | Epam Systems | Bengaluru, Pune, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-java-developer-with-gcp-ai-agentic-workflows-epam-systems-pune-bengaluru-8-to-13-years-181226018446) |
+| 131 | [Senior Data Modeler](https://www.naukri.com/job-listings-senior-data-modeler-epam-systems-hyderabad-chennai-bengaluru-5-to-8-years-040926018164) | Epam Systems | Bengaluru, Hyderabad, Chennai, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-data-modeler-epam-systems-hyderabad-chennai-bengaluru-5-to-8-years-040926018164) |
+| 132 | [Lead / Senior Pricing Audit Specialist](https://www.naukri.com/job-listings-lead-senior-pricing-audit-specialist-epam-systems-hyderabad-jaipur-bengaluru-5-to-10-years-181126034068) | Epam Systems | Bengaluru, Hyderabad, Jaipur, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-senior-pricing-audit-specialist-epam-systems-hyderabad-jaipur-bengaluru-5-to-10-years-181126034068) |
+| 133 | [Senior Python Automation Test Engineer with AI](https://www.naukri.com/job-listings-senior-python-automation-test-engineer-with-ai-epam-systems-hyderabad-chennai-bengaluru-5-to-8-years-040926018148) | Epam Systems | Bengaluru, Hyderabad, Chennai, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-python-automation-test-engineer-with-ai-epam-systems-hyderabad-chennai-bengaluru-5-to-8-years-040926018148) |
+| 134 | [Solution Architect / Senior Solution Architect - Java with Any Cloud](https://www.naukri.com/job-listings-solution-architect-senior-solution-architect-java-with-any-cloud-epam-systems-hyderabad-pune-bengaluru-12-to-20-years-040926018257) | Epam Systems | Bengaluru, Hyderabad, Pune, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-solution-architect-senior-solution-architect-java-with-any-cloud-epam-systems-hyderabad-pune-bengaluru-12-to-20-years-040926018257) |
+| 135 | [Senior Java Developer with GCP (AI/Agentic Workflows)](https://www.naukri.com/job-listings-senior-java-developer-with-gcp-ai-agentic-workflows-epam-systems-pune-bengaluru-5-to-10-years-181226018790) | Epam Systems | Bengaluru, Pune, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-java-developer-with-gcp-ai-agentic-workflows-epam-systems-pune-bengaluru-5-to-10-years-181226018790) |
+| 136 | [Lead Software Engineer - Data](https://www.naukri.com/job-listings-lead-software-engineer-data-epam-systems-bengaluru-8-to-12-years-040926018440) | Epam Systems | Bengaluru, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-software-engineer-data-epam-systems-bengaluru-8-to-12-years-040926018440) |
+| 137 | [Lead Staffing Specialist](https://www.naukri.com/job-listings-lead-staffing-specialist-epam-systems-hyderabad-chennai-bengaluru-8-to-12-years-040926018448) | Epam Systems | Bengaluru, Hyderabad, Chennai, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-staffing-specialist-epam-systems-hyderabad-chennai-bengaluru-8-to-12-years-040926018448) |
+| 138 | [Lead Software Engineer - Salesforce Primary Cloud](https://www.naukri.com/job-listings-lead-software-engineer-salesforce-primary-cloud-epam-systems-hyderabad-chennai-bengaluru-8-to-12-years-040926018542) | Epam Systems | Bengaluru, Hyderabad, Chennai, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-software-engineer-salesforce-primary-cloud-epam-systems-hyderabad-chennai-bengaluru-8-to-12-years-040926018542) |
+| 139 | [Lead Snowflake Data Engineer](https://www.naukri.com/job-listings-lead-snowflake-data-engineer-epam-systems-hyderabad-pune-bengaluru-8-to-12-years-040926018661) | Epam Systems | Bengaluru, Hyderabad, Pune, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-snowflake-data-engineer-epam-systems-hyderabad-pune-bengaluru-8-to-12-years-040926018661) |
+| 140 | [Solution Architect - MERN](https://www.naukri.com/job-listings-solution-architect-mern-epam-systems-hyderabad-chennai-bengaluru-10-to-18-years-040926018690) | Epam Systems | Bengaluru, Hyderabad, Chennai, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-solution-architect-mern-epam-systems-hyderabad-chennai-bengaluru-10-to-18-years-040926018690) |
+| 141 | [Senior Software Engineer - (Java Fullstack Angular)](https://www.naukri.com/job-listings-senior-software-engineer-java-fullstack-angular-epam-systems-hyderabad-bengaluru-6-to-11-years-040926018636) | Epam Systems | Bengaluru, Hyderabad, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-software-engineer-java-fullstack-angular-epam-systems-hyderabad-bengaluru-6-to-11-years-040926018636) |
+| 142 | [Lead Mobile Automation Test Engineer](https://www.naukri.com/job-listings-lead-mobile-automation-test-engineer-epam-systems-hyderabad-chennai-bengaluru-9-to-14-years-040926018862) | Epam Systems | Bengaluru, Hyderabad, Chennai, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-mobile-automation-test-engineer-epam-systems-hyderabad-chennai-bengaluru-9-to-14-years-040926018862) |
+| 143 | [Senior Software Engineer - Python with GenAI, LLM](https://www.naukri.com/job-listings-senior-software-engineer-python-with-genai-llm-epam-systems-hyderabad-pune-bengaluru-5-to-8-years-040926018964) | Epam Systems | Bengaluru, Hyderabad, Pune, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-software-engineer-python-with-genai-llm-epam-systems-hyderabad-pune-bengaluru-5-to-8-years-040926018964) |
+| 144 | [Sr. Data / Data Solutions Architect - Databricks](https://www.naukri.com/job-listings-sr-data-data-solutions-architect-databricks-epam-systems-hyderabad-chennai-bengaluru-12-to-22-years-121026013132) | Epam Systems | Bengaluru, Hyderabad, Chennai, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-sr-data-data-solutions-architect-databricks-epam-systems-hyderabad-chennai-bengaluru-12-to-22-years-121026013132) |
+| 145 | [Lead AI Engineer](https://www.naukri.com/job-listings-lead-ai-engineer-epam-systems-hyderabad-pune-bengaluru-8-to-12-years-040926019001) | Epam Systems | Bengaluru, Hyderabad, Pune, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-ai-engineer-epam-systems-hyderabad-pune-bengaluru-8-to-12-years-040926019001) |
+| 146 | [Lead Palantir Data Software Engineer](https://www.naukri.com/job-listings-lead-palantir-data-software-engineer-epam-systems-hyderabad-pune-bengaluru-9-to-12-years-040926019106) | Epam Systems | Bengaluru, Hyderabad, Pune, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-palantir-data-software-engineer-epam-systems-hyderabad-pune-bengaluru-9-to-12-years-040926019106) |
+| 147 | [Director - Delivery Management](https://www.naukri.com/job-listings-director-delivery-management-epam-systems-hyderabad-chennai-bengaluru-20-to-30-years-040926019049) | Epam Systems | Bengaluru, Hyderabad, Chennai, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-director-delivery-management-epam-systems-hyderabad-chennai-bengaluru-20-to-30-years-040926019049) |
+| 148 | [Senior Palantir Data Software Engineer](https://www.naukri.com/job-listings-senior-palantir-data-software-engineer-epam-systems-hyderabad-pune-bengaluru-5-to-8-years-040926019177) | Epam Systems | Bengaluru, Hyderabad, Pune, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-palantir-data-software-engineer-epam-systems-hyderabad-pune-bengaluru-5-to-8-years-040926019177) |
+| 149 | [EDS Supplemental Workforce Lead - India](https://www.linkedin.com/jobs/view/4465640619) | Black & Veatch | Mumbai Metropolitan Region (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4465640619) |
+| 150 | [Junior Architect @ Andheri, Mumbai](https://www.naukri.com/job-listings-junior-architect-andheri-mumbai-talent-corner-hr-services-mumbai-suburban-navi-mumbai-mumbai-all-areas-1-to-6-years-120926016192) | Talent Corner Hr Services | Mumbai Suburban, Navi Mumbai, Mumbai (All Areas), India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 700,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-junior-architect-andheri-mumbai-talent-corner-hr-services-mumbai-suburban-navi-mumbai-mumbai-all-areas-1-to-6-years-120926016192) |
+| 151 | [Service Technician (Electronics) For Solar company @ Dombivali, Mumbai](https://www.naukri.com/job-listings-service-technician-electronics-for-solar-company-dombivali-mumbai-talent-corner-hr-services-mumbai-mumbai-suburban-navi-mumbai-1-to-4-years-191226017390) | Talent Corner Hr Services | Mumbai(Dombivli), Mumbai Suburban, Navi Mumbai, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 400,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-service-technician-electronics-for-solar-company-dombivali-mumbai-talent-corner-hr-services-mumbai-mumbai-suburban-navi-mumbai-1-to-4-years-191226017390) |
+| 152 | [Design & Estimation Engineer- LV Panel design & estimation @ Rabale](https://www.naukri.com/job-listings-design-estimation-engineer-lv-panel-design-estimation-rabale-talent-corner-hr-services-mumbai-suburban-navi-mumbai-mumbai-all-areas-1-to-6-years-141226019550) | Talent Corner Hr Services | Mumbai Suburban, Navi Mumbai, Mumbai (All Areas)(Rabale), India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 700,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-design-estimation-engineer-lv-panel-design-estimation-rabale-talent-corner-hr-services-mumbai-suburban-navi-mumbai-mumbai-all-areas-1-to-6-years-141226019550) |
+| 153 | [Territory Sales Manager :Bhopal, Ahmedabad, PUN, HYD, BLR, MUM, Luckno](https://www.naukri.com/job-listings-territory-sales-manager-bhopal-ahmedabad-pun-hyd-blr-mum-luckno-the-bhopal-indore-pune-lucknow-ahmedabad-mumbai-all-areas-2-to-5-years-221226033056) | The Recruiters | Mumbai (All Areas), Bhopal, Indore, Pune, Lucknow, Ahmedabad, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 475,000 - 800,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-territory-sales-manager-bhopal-ahmedabad-pun-hyd-blr-mum-luckno-the-bhopal-indore-pune-lucknow-ahmedabad-mumbai-all-areas-2-to-5-years-221226033056) |
+| 154 | [Zonal Sales Manager - 3 Vaccancies - Delhi, Mumbai and Kolkata](https://www.naukri.com/job-listings-zonal-sales-manager-3-vaccancies-delhi-mumbai-and-kolkata-the-kolkata-new-delhi-mumbai-all-areas-10-to-15-years-221226032325) | The Recruiters | Mumbai (All Areas), Kolkata, New Delhi, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 1,000,000 - 1,400,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-zonal-sales-manager-3-vaccancies-delhi-mumbai-and-kolkata-the-kolkata-new-delhi-mumbai-all-areas-10-to-15-years-221226032325) |
+| 155 | [Senior Collibra Engineer](https://www.naukri.com/job-listings-senior-collibra-engineer-epam-systems-mumbai-9-to-14-years-040926018777) | Epam Systems | Mumbai, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-collibra-engineer-epam-systems-mumbai-9-to-14-years-040926018777) |
+| 156 | [B2B Enterprise Sales Executive - ILL, Broadband & Managed Wi-Fi](https://www.naukri.com/job-listings-b2b-enterprise-sales-executive-ill-broadband-managed-wi-fi-independent-recruitment-consultant-freelancer-pune-mumbai-all-areas-1-to-6-years-141226025612) | Independent Recruitment Consultant (freelancer) | Mumbai (All Areas), Pune, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-b2b-enterprise-sales-executive-ill-broadband-managed-wi-fi-independent-recruitment-consultant-freelancer-pune-mumbai-all-areas-1-to-6-years-141226025612) |
+| 157 | [Counter Sales Executive](https://www.naukri.com/job-listings-counter-sales-executive-independent-recruitment-consultant-freelancer-mumbai-4-to-9-years-261226007831) | Independent Recruitment Consultant (freelancer) | Mumbai(Borivali West), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 350,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-counter-sales-executive-independent-recruitment-consultant-freelancer-mumbai-4-to-9-years-261226007831) |
+| 158 | [Photographer](https://www.naukri.com/job-listings-photographer-independent-recruitment-consultant-freelancer-mumbai-2-to-7-years-261226007828) | Independent Recruitment Consultant (freelancer) | Mumbai(Borivali West), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 350,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-photographer-independent-recruitment-consultant-freelancer-mumbai-2-to-7-years-261226007828) |
+| 159 | [Business Development Head | Oncology Business Vertical](https://www.naukri.com/job-listings-business-development-head-oncology-business-vertical-talent-corner-hr-services-navi-mumbai-5-to-10-years-261226007690) | Talent Corner Hr Services | Navi Mumbai, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 3,000,000 - 4,000,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-business-development-head-oncology-business-vertical-talent-corner-hr-services-navi-mumbai-5-to-10-years-261226007690) |
+| 160 | [Civil Engineer](https://www.naukri.com/job-listings-civil-engineer-falcon-services-mumbai-all-areas-4-to-5-years-261226007428) | Falcon Services | Mumbai (All Areas), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 500,000 - 600,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-civil-engineer-falcon-services-mumbai-all-areas-4-to-5-years-261226007428) |
+| 161 | [Work From Home | Data Entry Operator](https://www.naukri.com/job-listings-work-from-home-data-entry-operator-undisclosed-recruiter-mumbai-all-areas-0-to-5-years-261226007396) | Undisclosed Recruiter | India (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 800,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-work-from-home-data-entry-operator-undisclosed-recruiter-mumbai-all-areas-0-to-5-years-261226007396) |
+| 162 | [Business Development /Marketing Manager - Real Estate - Vashi](https://www.naukri.com/job-listings-business-development-marketing-manager-real-estate-vashi-sgm-placements-mumbai-navi-mumbai-3-to-8-years-261226007197) | SGM Placements | Mumbai(Shilphata +1), Navi Mumbai, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 400,000 - 700,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-business-development-marketing-manager-real-estate-vashi-sgm-placements-mumbai-navi-mumbai-3-to-8-years-261226007197) |
+| 163 | [Officer - Data Privacy & DPDP Compliance - MNC - Navi Mumbai](https://www.naukri.com/job-listings-officer-data-privacy-dpdp-compliance-mnc-navi-mumbai-sgm-placements-thane-navi-mumbai-mumbai-all-areas-1-to-6-years-261226007151) | SGM Placements | Navi Mumbai, Thane, Mumbai (All Areas), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 450,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-officer-data-privacy-dpdp-compliance-mnc-navi-mumbai-sgm-placements-thane-navi-mumbai-mumbai-all-areas-1-to-6-years-261226007151) |
+| 164 | [Accounts Executive](https://www.naukri.com/job-listings-accounts-executive-falcon-services-mumbai-suburban-1-to-3-years-091126007404) | Falcon Services | Mumbai Suburban, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-accounts-executive-falcon-services-mumbai-suburban-1-to-3-years-091126007404) |
+| 165 | [Business Development Executive](https://www.naukri.com/job-listings-business-development-executive-t-m-services-consulting-mumbai-mumbai-suburban-goregaon-1-to-4-years-261226006896) | T&M Services Consulting | Mumbai(Dahisar East), Mumbai Suburban, Goregaon, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-business-development-executive-t-m-services-consulting-mumbai-mumbai-suburban-goregaon-1-to-4-years-261226006896) |
+| 166 | [Tele Caller / Customer Care](https://www.naukri.com/job-listings-tele-caller-customer-care-papillon-resource-management-mumbai-0-to-2-years-261226006966) | Papillon Resource Management | Mumbai(Mira Road East), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-tele-caller-customer-care-papillon-resource-management-mumbai-0-to-2-years-261226006966) |
+| 167 | [Agency Sales Manager](https://www.naukri.com/job-listings-agency-sales-manager-anand-enterprises-mumbai-new-delhi-pune-1-to-6-years-261226006859) | Anand Enterprises | Mumbai(Titwala), New Delhi(Rohini), Pune(Shiva Nagar), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 275,000 - 375,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-agency-sales-manager-anand-enterprises-mumbai-new-delhi-pune-1-to-6-years-261226006859) |
+| 168 | [Medical Oncologist](https://www.naukri.com/job-listings-medical-oncologist-inventure-hr-solutions-nashik-mumbai-all-areas-0-to-2-years-061126022734) | Inventure Hr Solutions | Mumbai (All Areas), Nashik, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 6,000,000 - 6,500,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-medical-oncologist-inventure-hr-solutions-nashik-mumbai-all-areas-0-to-2-years-061126022734) |
+| 169 | [Business Development Executive & Coordinator| 1-6yrs| Remote](https://www.naukri.com/job-listings-business-development-executive-coordinator-1-6yrs-remote-gryphon-hytech-services-mumbai-all-areas-1-to-6-years-100125912830) | Gryphon Hytech Services | India (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-business-development-executive-coordinator-1-6yrs-remote-gryphon-hytech-services-mumbai-all-areas-1-to-6-years-100125912830) |
+| 170 | [Human Resources Intern](https://www.linkedin.com/jobs/view/4504707213) | CSR Creations | Hyderabad, Telangana, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504707213) |
+| 171 | [Lead / Senior Business Analyst - Energy Resources](https://www.naukri.com/job-listings-lead-senior-business-analyst-energy-resources-epam-systems-hyderabad-pune-coimbatore-7-to-12-years-111226023159) | Epam Systems | Hyderabad, Pune, Coimbatore, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-senior-business-analyst-energy-resources-epam-systems-hyderabad-pune-coimbatore-7-to-12-years-111226023159) |
+| 172 | [AI Testing](https://www.naukri.com/job-listings-ai-testing-epam-systems-hyderabad-pune-chennai-6-to-11-years-011226027506) | Epam Systems | Hyderabad, Pune, Chennai, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-ai-testing-epam-systems-hyderabad-pune-chennai-6-to-11-years-011226027506) |
+| 173 | [Lead/Senior Software Engineer - Flowable Java](https://www.naukri.com/job-listings-lead-senior-software-engineer-flowable-java-epam-systems-hyderabad-pune-8-to-13-years-171226024925) | Epam Systems | Hyderabad, Pune, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-senior-software-engineer-flowable-java-epam-systems-hyderabad-pune-8-to-13-years-171226024925) |
+| 174 | [Solution Architect, Production Support (SFCC B2C)](https://www.naukri.com/job-listings-solution-architect-production-support-sfcc-b2c-epam-systems-hyderabad-pune-chennai-10-to-13-years-121126034645) | Epam Systems | Hyderabad, Pune, Chennai, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-solution-architect-production-support-sfcc-b2c-epam-systems-hyderabad-pune-chennai-10-to-13-years-121126034645) |
+| 175 | [Senior Python Software Engineer - Data](https://www.naukri.com/job-listings-senior-python-software-engineer-data-epam-systems-hyderabad-5-to-10-years-181226020239) | Epam Systems | Hyderabad, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-python-software-engineer-data-epam-systems-hyderabad-5-to-10-years-181226020239) |
+| 176 | [Lead Security System Engineer - Vulnerability Management with Python](https://www.naukri.com/job-listings-lead-security-system-engineer-vulnerability-management-with-python-epam-systems-hyderabad-8-to-13-years-211226024887) | Epam Systems | Hyderabad, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-security-system-engineer-vulnerability-management-with-python-epam-systems-hyderabad-8-to-13-years-211226024887) |
+| 177 | [Solution Architect / Senior Solution Architect - MEAN](https://www.naukri.com/job-listings-solution-architect-senior-solution-architect-mean-epam-systems-hyderabad-12-to-18-years-040926018985) | Epam Systems | Hyderabad, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-solution-architect-senior-solution-architect-mean-epam-systems-hyderabad-12-to-18-years-040926018985) |
+| 178 | [Lead / Senior AI Testing](https://www.naukri.com/job-listings-lead-senior-ai-testing-epam-systems-hyderabad-pune-chennai-7-to-12-years-011226027591) | Epam Systems | Hyderabad, Pune, Chennai, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-lead-senior-ai-testing-epam-systems-hyderabad-pune-chennai-7-to-12-years-011226027591) |
+| 179 | [Senior Python Software Engineer](https://www.naukri.com/job-listings-senior-python-software-engineer-epam-systems-hyderabad-5-to-10-years-171226037242) | Epam Systems | Hyderabad, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-python-software-engineer-epam-systems-hyderabad-5-to-10-years-171226037242) |
+| 180 | [Assistant Manager (Aluminum Profile Design)](https://www.naukri.com/job-listings-assistant-manager-aluminum-profile-design-steersman-talent-acquisition-gurugram-4-to-6-years-010826011462) | Steersman Talent Acquisition | Gurugram, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 900,000 - 1,300,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-assistant-manager-aluminum-profile-design-steersman-talent-acquisition-gurugram-4-to-6-years-010826011462) |
+| 181 | [Joint / Deputy Manager ( uPVC Profile Design)](https://www.naukri.com/job-listings-joint-deputy-manager-upvc-profile-design-steersman-talent-acquisition-noida-gurugram-delhi-ncr-5-to-10-years-310726026095) | Steersman Talent Acquisition | Noida, Gurugram, Delhi / NCR, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 1,900,000 - 2,500,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-joint-deputy-manager-upvc-profile-design-steersman-talent-acquisition-noida-gurugram-delhi-ncr-5-to-10-years-310726026095) |
+| 182 | [Assistant Manager ( uPVC Profile Design)](https://www.naukri.com/job-listings-assistant-manager-upvc-profile-design-steersman-talent-acquisition-gurugram-4-to-6-years-010826011566) | Steersman Talent Acquisition | Gurugram, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 900,000 - 1,300,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-assistant-manager-upvc-profile-design-steersman-talent-acquisition-gurugram-4-to-6-years-010826011566) |
+| 183 | [English / Social Teachers](https://www.naukri.com/job-listings-english-social-teachers-beta-education-hyderabad-telangana-andhra-pradesh-2-to-7-years-261226007099) | Beta Education | Hyderabad, Telangana, Andhra pradesh, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 450,000 - 650,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-english-social-teachers-beta-education-hyderabad-telangana-andhra-pradesh-2-to-7-years-261226007099) |
+| 184 | [Wanted Teachers ( All subjects)](https://www.naukri.com/job-listings-wanted-teachers-all-subjects-beta-education-hyderabad-telangana-andhra-pradesh-2-to-7-years-261226006942) | Beta Education | Hyderabad, Telangana, Andhra pradesh, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 450,000 - 700,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-wanted-teachers-all-subjects-beta-education-hyderabad-telangana-andhra-pradesh-2-to-7-years-261226006942) |
+| 185 | [Construction Recruiter at Jobot - Work 100% Remote!](https://www.linkedin.com/jobs/view/4504731400) | Jobot | Charlotte, NC, USA (Remote / WFH) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504731400) |
+| 186 | [USA Accountant Bookkeeper Payroll & 1099Specialist (Part-Time, Remote)](https://www.naukri.com/job-listings-usa-accountant-bookkeeper-payroll-1099specialist-part-time-remote-smooth-back-office-new-delhi-2-to-4-years-271226001818) | Smooth Back Office | India (Remote / WFH) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 350,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-usa-accountant-bookkeeper-payroll-1099specialist-part-time-remote-smooth-back-office-new-delhi-2-to-4-years-271226001818) |
+| 187 | [Business Development Executive (BDE) Founding Team](https://www.naukri.com/job-listings-business-development-executive-bde-founding-team-anchorline-global-trade-mumbai-0-to-4-years-261226007677) | Anchorline Global Trade | Mumbai(Andheri East), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 204,000 - 228,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-business-development-executive-bde-founding-team-anchorline-global-trade-mumbai-0-to-4-years-261226007677) |
+| 188 | [Business Development Executive](https://www.linkedin.com/jobs/view/4506645200) | Whizz HR | Bengaluru, Karnataka, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506645200) |
+| 189 | [Head of Account Managers](https://www.linkedin.com/jobs/view/4506604205) | Series-A Hiring | Mumbai, Maharashtra, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506604205) |
+| 190 | [Research Manager - Insights (Expert Acquisition)](https://www.linkedin.com/jobs/view/4482847875) | Guidepoint | Mumbai Metropolitan Region (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 79/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4482847875) |
+| 191 | [Career Counsellor-Work from Home](https://www.naukri.com/job-listings-career-counsellor-work-from-home-ipi-technolab-hyderabad-1-to-5-years-261226007380) | IPI Technolab | India (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 400,000 - 600,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-career-counsellor-work-from-home-ipi-technolab-hyderabad-1-to-5-years-261226007380) |
+| 192 | [Customer Support Executive (WFH)](https://www.naukri.com/job-listings-customer-support-executive-wfh-twelve-i-consultant-hyderabad-0-to-1-years-261226007194) | Twelve I Consultant | India (Remote / WFH) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 125,000 - 250,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-customer-support-executive-wfh-twelve-i-consultant-hyderabad-0-to-1-years-261226007194) |
+| 193 | [WE ARE Hiring  HR Recruiter  Female  Hyderabad](https://www.naukri.com/job-listings-we-are-hiring-hr-recruiter-female-hyderabad-axis-services-hyderabad-0-to-1-years-261226006293) | Axis Services | Hyderabad, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 300,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-we-are-hiring-hr-recruiter-female-hyderabad-axis-services-hyderabad-0-to-1-years-261226006293) |
+| 194 | [HR Recruiters || Day Shift || Female || Freshers & Experienced || Hyd](https://www.naukri.com/job-listings-hr-day-shift-female-freshers-experienced-hyd-axis-services-hyderabad-0-to-1-years-261226006145) | Axis Services | Hyderabad, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 250,000 - 300,000 | 79/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-day-shift-female-freshers-experienced-hyd-axis-services-hyderabad-0-to-1-years-261226006145) |
+| 195 | [Lead Technical Talent Partner](https://www.thoughtworks.com/careers/jobs) | Thoughtworks | Hyderabad, India (Hybrid (2 days WFO)) | 5 hours ago (1-6h) | 4-7 years | INR 20,00,000 - 30,00,000 | 79/100 | [Direct Apply](https://www.thoughtworks.com/careers/jobs) |
+| 196 | [Global People Operations & HR Generalist](https://www.deel.com/careers) | Deel | Worldwide Remote (Remote / WFH) | 8 hours ago (6-12h) | 3-6 years | USD $70,000 - $90,000 | 79/100 | [Direct Apply](https://www.deel.com/careers) |
+| 197 | [Applied AI / Machine Learning Engineer](https://huggingface.co/jobs) | Hugging Face | Remote / San Francisco, CA (Remote / WFH) | 5 hours ago (1-6h) | 3-6 years | USD $130,000 - $175,000 | 79/100 | [Direct Apply](https://huggingface.co/jobs) |
+| 198 | [Strategic Partnerships & Enterprise BD Lead](https://www.notion.so/careers) | Notion | San Francisco, CA / Remote (Hybrid / Remote) | Posted today (12-24h) | 4-8 years | USD $130,000 - $165,000 + Equity | 79/100 | [Direct Apply](https://www.notion.so/careers) |
+| 199 | [Technical Content & SEO Strategist](https://www.cloudflare.com/careers/) | Cloudflare | Austin, TX / Remote (Remote / WFH) | Posted today (12-24h) | 3-6 years | USD $90,000 - $120,000 | 79/100 | [Direct Apply](https://www.cloudflare.com/careers/) |
+| 200 | [Senior Financial Analyst (M&A Advisory)](https://www2.deloitte.com/careers) | Deloitte | Mumbai, India (Hybrid (3 days WFO)) | 2 hours ago (1-6h) | 3-6 years | INR 16,00,000 - 24,00,000 | 79/100 | [Direct Apply](https://www2.deloitte.com/careers) |
+| 201 | [Business Head](https://in.indeed.com/viewjob?jk=d327141e3ba8f4ad) | Weekday | DL, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 3,000,000 - 7,000,000 | 74/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=d327141e3ba8f4ad) |
+| 202 | [高级招聘专员](https://www.linkedin.com/jobs/view/4504711738) | 东莞安联电器元件有限公司 | Xiamen, Fujian, China (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504711738) |
+| 203 | [Talent Acquisition Business Partner](https://www.linkedin.com/jobs/view/4472589205) | Stryker | Sydney, New South Wales, Australia (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4472589205) |
+| 204 | [Talent-Acquisition-Specialist.](https://www.linkedin.com/jobs/view/4504725744) | Fixed Solutions | Cairo, Egypt (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504725744) |
+| 205 | [Senior Officer, Talent Acquisition (IDL) 1](https://www.linkedin.com/jobs/view/4472387855) | Celestica | Kulim, Kedah, Malaysia (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4472387855) |
+| 206 | [Specialist/ Senior Specialist, Talent Acquisition](https://www.linkedin.com/jobs/view/4436072386) | BorgWarner | Singapore, Singapore (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4436072386) |
+| 207 | [Specialist, Recruitment](https://www.linkedin.com/jobs/view/4498558519) | Athena | Nairobi, Nairobi County, Kenya (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4498558519) |
+| 208 | [Recruiter](https://www.linkedin.com/jobs/view/4496135780) | Medline | Lithia Springs, GA, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4496135780) |
+| 209 | [Senior / People and Culture Executive (Talent Acquisition)](https://www.linkedin.com/jobs/view/4506386724) | Raffles Hotels & Resorts | Singapore, Singapore (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506386724) |
+| 210 | [Senior Recruiting Specialist](https://www.linkedin.com/jobs/view/4488592565) | BNBuilders | Seattle, WA, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4488592565) |
+| 211 | [Lead Sourcing and Recruiting Specialist](https://www.linkedin.com/jobs/view/4498558285) | GE Aerospace | Shah Alam, Selangor, Malaysia (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4498558285) |
+| 212 | [High Volume Recruiter](https://www.linkedin.com/jobs/view/4496139659) | Medline | Mebane, NC, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4496139659) |
+| 213 | [Hr-specialist rekrytering](https://www.linkedin.com/jobs/view/4497566308) | FOI | Kista, Stockholm County, Sweden (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4497566308) |
+| 214 | [Recruitment Specialist](https://www.linkedin.com/jobs/view/4472831675) | Mobile Air & Power Rentals | Indianapolis, IN, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4472831675) |
+| 215 | [Talent Acquisition Officer -  environnement IT/Industrie - Antibes, France  (H/F)](https://www.linkedin.com/jobs/view/4480056426) | Astek | Antibes, Provence-Alpes-Côte d'Azur, France (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4480056426) |
+| 216 | [Senior Talent Acquisition Partner (R6153)](https://www.linkedin.com/jobs/view/4491003492) | Shield | Kyiv, Kyiv City, Ukraine (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4491003492) |
+| 217 | [人力资源专员](https://www.linkedin.com/jobs/view/4506612730) | TCL.Online Services Incorporated | Shenzhen, Guangdong, China (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506612730) |
+| 218 | [US Healthcare Recruiter](https://www.naukri.com/job-listings-us-healthcare-recruiter-adientone-noida-0-to-5-years-171126028501) | Adientone | Noida(Sector 63), India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 275,000 - 500,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-us-healthcare-recruiter-adientone-noida-0-to-5-years-171126028501) |
+| 219 | [HR Executive - Recruitment & HR Operations](https://www.naukri.com/job-listings-hr-executive-recruitment-hr-operations-kovans-ventures-ahmedabad-0-to-2-years-271226003107) | Kovans Ventures | Ahmedabad(Navrangpura), India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 360,000 - 540,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-executive-recruitment-hr-operations-kovans-ventures-ahmedabad-0-to-2-years-271226003107) |
+| 220 | [Hiring For Talent Acquisition Trainee](https://www.naukri.com/job-listings-hiring-for-talent-acquisition-trainee-nj-technologies-thiruvananthapuram-0-to-1-years-271226003104) | NJ Technologies | Thiruvananthapuram, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 50,000 - 225,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-hiring-for-talent-acquisition-trainee-nj-technologies-thiruvananthapuram-0-to-1-years-271226003104) |
+| 221 | [HR-Talent Aquisition](https://www.naukri.com/job-listings-hr-talent-aquisition-sarga-consultants-mohali-0-to-2-years-220823003930) | Sarga Consultants | Mohali(Phase 8B), India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 100,000 - 200,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-talent-aquisition-sarga-consultants-mohali-0-to-2-years-220823003930) |
+| 222 | [Senior Human Resource Executive](https://www.naukri.com/job-listings-senior-human-resource-executive-miss-highness-noida-kaushambi-delhi-ncr-1-to-4-years-271226001950) | Miss Highness | Noida, Kaushambi, Delhi / NCR(Anand Vihar +1), India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 500,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-human-resource-executive-miss-highness-noida-kaushambi-delhi-ncr-1-to-4-years-271226001950) |
+| 223 | [HR Recruiter](https://www.naukri.com/job-listings-hr-recruiter-dequadra-tech-bhilai-0-to-3-years-271226001949) | Dequadra Tech | Bhilai, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 180,000 - 300,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-recruiter-dequadra-tech-bhilai-0-to-3-years-271226001949) |
+| 224 | [HR Recruiter | Recruitment Consultancy Exp. Required | Janakpuri](https://www.naukri.com/job-listings-hr-recruiter-recruitment-consultancy-exp-required-janakpuri-the-progressive-consulting-new-delhi-1-to-5-years-271226001882) | The Progressive Consulting | New Delhi(Janakpuri), India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-recruiter-recruitment-consultancy-exp-required-janakpuri-the-progressive-consulting-new-delhi-1-to-5-years-271226001882) |
+| 225 | [Recruitment Specialist | Multi-Domain Hiring | Janakpuri](https://www.naukri.com/job-listings-recruitment-specialist-multi-domain-hiring-janakpuri-the-progressive-consulting-new-delhi-0-to-5-years-271226001869) | The Progressive Consulting | New Delhi(Janakpuri), India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-recruitment-specialist-multi-domain-hiring-janakpuri-the-progressive-consulting-new-delhi-0-to-5-years-271226001869) |
+| 226 | [HR Intern](https://www.naukri.com/job-listings-hr-intern-urdriver-chennai-0-to-1-years-271226001785) | Saiq Mobility | Chennai, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 60,000 - 72,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-intern-urdriver-chennai-0-to-1-years-271226001785) |
+| 227 | [Walk-in || Human Resource Recruiter](https://www.naukri.com/job-listings-human-resource-recruiter-uphire-talent-solutions-ahmedabad-0-to-3-years-150826002665) | Uphire Talent Solutions | Ahmedabad(Thaltej), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 125,000 - 335,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-human-resource-recruiter-uphire-talent-solutions-ahmedabad-0-to-3-years-150826002665) |
+| 228 | [Walk-in || Hr Fresher](https://www.naukri.com/job-listings-hr-fresher-uphire-talent-solutions-ahmedabad-0-to-1-years-261226000114) | Uphire Talent Solutions | Ahmedabad(Thaltej), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 60,000 - 175,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-fresher-uphire-talent-solutions-ahmedabad-0-to-1-years-261226000114) |
+| 229 | [HR Recruiter](https://www.naukri.com/job-listings-hr-recruiter-india-filings-pvt-ltd-chennai-2-to-6-years-261226007703) | India Filings Pvt Ltd | Chennai(Chetpet +1), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 400,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-recruiter-india-filings-pvt-ltd-chennai-2-to-6-years-261226007703) |
+| 230 | [Recruitment & Talent Acquisition Manager / Recruitment Team Leader](https://www.naukri.com/job-listings-recruitment-talent-acquisition-manager-recruitment-team-leader-bacs-energy-pune-bhilai-4-to-9-years-261226007049) | Bacs Energy | Pune, Bhilai, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 400,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-recruitment-talent-acquisition-manager-recruitment-team-leader-bacs-energy-pune-bhilai-4-to-9-years-261226007049) |
+| 231 | [HR Recruitment Intern | Full-Time | Work From Office](https://www.naukri.com/job-listings-hr-recruitment-intern-full-time-work-from-office-the-progressive-consulting-new-delhi-0-to-1-years-271226001878) | The Progressive Consulting | New Delhi, India (Hybrid / On-site) | Posted today (12-24h) | See JD (Est. 2-6 yrs) | INR 5,000 - 5,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-recruitment-intern-full-time-work-from-office-the-progressive-consulting-new-delhi-0-to-1-years-271226001878) |
+| 232 | [HR Recruiter Intern | Hybrid | Immediate Joiner Preferred](https://www.naukri.com/job-listings-hr-recruiter-intern-hybrid-immediate-joiner-preferred-profex-tech-noida-0-to-1-years-261226007455) | Profex Tech | Noida, India (Hybrid / On-site) | Posted today (12-24h) | See JD (Est. 2-6 yrs) | INR 5,000 - 5,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-recruiter-intern-hybrid-immediate-joiner-preferred-profex-tech-noida-0-to-1-years-261226007455) |
+| 233 | [Human Resources Intern (Unpaid)](https://www.linkedin.com/jobs/view/4504731064) | Cook N Klean Page of Hiring | New Delhi, Delhi, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504731064) |
+| 234 | [Human Resources Intern](https://www.linkedin.com/jobs/view/4504018487) | Pehchaan The Street School - HR Internship | Greater Delhi Area (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504018487) |
+| 235 | [Human Resources Executive](https://www.linkedin.com/jobs/view/4505518262) | Miss Highness | Delhi, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505518262) |
+| 236 | [LAW FIRM MANAGER](https://www.linkedin.com/jobs/view/4505510648) | Jurisiti | Delhi, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505510648) |
+| 237 | [Executive Search Consultant |](https://www.linkedin.com/jobs/view/4504707077) | FyndBridge Consultants & Advisors | New Delhi, Delhi, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504707077) |
+| 238 | [Lead Recruitment - India](https://www.linkedin.com/jobs/view/4489258845) | apexanalytix | Noida, Uttar Pradesh, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4489258845) |
+| 239 | [Human Resources Associate](https://www.linkedin.com/jobs/view/4505281976) | Bloom Cafe & Cakery | New Delhi, Delhi, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505281976) |
+| 240 | [Associate Recruiter (temporary), Talent Acquisition, HR](https://www.linkedin.com/jobs/view/4410092596) | PATH | Greater Delhi Area (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4410092596) |
+| 241 | [Intern | Founder's office | Executive Search](https://www.linkedin.com/jobs/view/4504708049) | FyndBridge Consultants & Advisors | New Delhi, Delhi, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504708049) |
+| 242 | [EXECUTIVE - HR, ADMIN & ACCOUNTS](https://www.linkedin.com/jobs/view/4505287722) | Being Ingenious Media Private Limited | Gurgaon, Haryana, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505287722) |
+| 243 | [HR Manager](https://www.linkedin.com/jobs/view/4505511568) | Recloud Consulting | Nelamangala, Karnataka, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505511568) |
+| 244 | [Required Hospital experienced HR Manager](https://www.linkedin.com/jobs/view/4504295922) | Meddco | Vasai Virar, Maharashtra, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504295922) |
+| 245 | [Information Technology Recruiter](https://www.linkedin.com/jobs/view/4489425625) | Newtone consulting | Singapore (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4489425625) |
+| 246 | [Corporate Recruiter Consulting](https://www.linkedin.com/jobs/view/4504721678) | Deloitte | Amsterdam, North Holland, Netherlands (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504721678) |
+| 247 | [Recruiter II, Business Recruiting](https://www.linkedin.com/jobs/view/4378746506) | Datadog | Tokyo, Japan (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4378746506) |
+| 248 | [Recruiter - UK](https://www.linkedin.com/jobs/view/4483497112) | Cognition | London Area, UK (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4483497112) |
+| 249 | [Recruiter](https://www.linkedin.com/jobs/view/4447008384) | Info Support | Veenendaal, Utrecht, Netherlands (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4447008384) |
+| 250 | [Recruiter](https://www.linkedin.com/jobs/view/4504719046) | ApTask | Pune City, Maharashtra, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504719046) |
+| 251 | [Senior Professional Recruiter](https://www.linkedin.com/jobs/view/4471922607) | Tata Consultancy Services | Santa Clara, CA, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4471922607) |
+| 252 | [Forward Deployed Recruiter - Tech](https://www.linkedin.com/jobs/view/4414574511) | Sxaler | London Area, UK (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4414574511) |
+| 253 | [V.I.E - Talent Acquisition Partner - IT Lausanne](https://www.linkedin.com/jobs/view/4489596140) | Extia | Lausanne, Vaud, Switzerland (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4489596140) |
+| 254 | [Senior TA Business Partner](https://www.linkedin.com/jobs/view/4482780168) | Guidewire Software | Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4482780168) |
+| 255 | [Senior Talent Acquisition Partner](https://www.linkedin.com/jobs/view/4496134714) | Securitas Security Services USA, Inc. | Troy Hills, NJ, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4496134714) |
+| 256 | [Senior Talent Acquisition Partner - Product and Engineering](https://www.linkedin.com/jobs/view/4490589622) | Trustly | New York City Metropolitan Area (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4490589622) |
+| 257 | [Forward Deployed Recruiter - SWE](https://www.linkedin.com/jobs/view/4415512668) | Sxaler | San Francisco, CA, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4415512668) |
+| 258 | [Manager - HR / Industrial Relations / Site HR (Labour Compliance)](https://www.naukri.com/job-listings-manager-hr-industrial-relations-site-hr-labour-compliance-bacs-energy-devbhumi-dwarka-mangaluru-bhilai-10-to-12-years-261226006989) | Bacs Energy | Devbhumi dwarka, Mangaluru, Bhilai, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 400,000 - 700,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-manager-hr-industrial-relations-site-hr-labour-compliance-bacs-energy-devbhumi-dwarka-mangaluru-bhilai-10-to-12-years-261226006989) |
+| 259 | [Senior Human Resource Executive](https://www.naukri.com/job-listings-senior-human-resource-executive-conversehr-business-solutions-dahej-5-to-8-years-261226006795) | Conversehr Business Solutions | Dahej, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 550,000 - 800,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-human-resource-executive-conversehr-business-solutions-dahej-5-to-8-years-261226006795) |
+| 260 | [Business Development Manager Recruitment](https://www.linkedin.com/jobs/view/4504741087) | Women First Jobs | Delhi, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504741087) |
+| 261 | [Manager, Talent Acquisition (Executive Recruitment)](https://www.linkedin.com/jobs/view/4504726266) | ERM | Barcelona, Catalonia, Spain (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504726266) |
+| 262 | [Executive Talent Scouting & Search Partner](https://www.linkedin.com/jobs/view/4504842577) | Nestlé | Esplugues de Llobregat, Catalonia, Spain (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504842577) |
+| 263 | [海外招聘专员](https://www.linkedin.com/jobs/view/4504711872) | United Service Technology Ltd. | Shanghai, Shanghai, China (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504711872) |
+| 264 | [Senior Talent Acquisition Partner](https://www.linkedin.com/jobs/view/4438225496) | PwC Luxembourg | Luxembourg (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4438225496) |
+| 265 | [In charge of Recruitment (Tokyo Head Office) - Talent Acquisition Group Talent Acquisition & Organization/Talent Development Section Mobile/RTS Human Resources Department](https://www.linkedin.com/jobs/view/4437128609) | Rakuten | Tokyo, Tokyo, Japan (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4437128609) |
+| 266 | [资深招聘HR（英语可作为工作语言）](https://www.linkedin.com/jobs/view/4504711801) | 中宠生物科技股份公司 | Shanghai, Shanghai, China (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504711801) |
+| 267 | [Senior Talent Attraction Business Partner](https://www.linkedin.com/jobs/view/4497565005) | Schneider Electric | Warsaw, Mazowieckie, Poland (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4497565005) |
+| 268 | [Recruiter, GTM/Sales - Japan](https://www.linkedin.com/jobs/view/4455892999) | Cognition | Tokyo, Tokyo, Japan (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4455892999) |
+| 269 | [Recruitment Partner Japan](https://www.linkedin.com/jobs/view/4490755081) | Games Workshop | Tokyo, Tokyo, Japan (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4490755081) |
+| 270 | [Talent Acquisition Recruiter - Japan (B4)](https://www.linkedin.com/jobs/view/4484372878) | Applied Materials | Tokyo, Tokyo, Japan (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4484372878) |
+| 271 | [Talent Acquisition Partner – VIE](https://www.linkedin.com/jobs/view/4483111671) | Groupe SII | Barcelona, Catalonia, Spain (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4483111671) |
+| 272 | [Talent Acquisition Manager (m/w/d) International](https://www.linkedin.com/jobs/view/4490534364) | Dirk Rossmann GmbH | Burgwedel, Lower Saxony, Germany (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4490534364) |
+| 273 | [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/4440747791) | OKX | Hong Kong, Hong Kong SAR (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4440747791) |
+| 274 | [M&A Recruiter, People](https://www.linkedin.com/jobs/view/4497581876) | OpenAI | San Francisco, CA, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4497581876) |
+| 275 | [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/4482848781) | Prima | Milan, Lombardy, Italy (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4482848781) |
+| 276 | [Sr. Specialist, Talent Acquisition](https://www.linkedin.com/jobs/view/4483158072) | Royal Caribbean Group | Miguel Hidalgo, Mexico City, Mexico (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4483158072) |
+| 277 | [Talent Acquisition Senior Consultant](https://www.linkedin.com/jobs/view/4481198604) | Capital Group | Singapore (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4481198604) |
+| 278 | [Recruiter - German-speaking](https://www.linkedin.com/jobs/view/4488542439) | Concentrix | Lisboa, Lisbon, Portugal (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4488542439) |
+| 279 | [Authorization Executive](https://www.naukri.com/job-listings-authorization-executive-paradise-recruitment-consultant-thane-1-to-3-years-271226003240) | Paradise Recruitment Consultant | Thane, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 300,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-authorization-executive-paradise-recruitment-consultant-thane-1-to-3-years-271226003240) |
+| 280 | [OBDX Expert , Digital Banking From Banking Industry Only](https://www.naukri.com/job-listings-obdx-expert-digital-banking-from-banking-industry-only-international-afghanistan-8-to-10-years-271226003193) | International Recruiters | Afghanistan, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | USD 40,000 - 50,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-obdx-expert-digital-banking-from-banking-industry-only-international-afghanistan-8-to-10-years-271226003193) |
+| 281 | [Hiring Freshers banking and sales](https://www.naukri.com/job-listings-hiring-freshers-banking-and-sales-techno-info-solutions-karur-coimbatore-erode-0-to-0-years-271226003181) | Techno Info Solutions | Karur, Coimbatore, Erode, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 425,000 - 550,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-hiring-freshers-banking-and-sales-techno-info-solutions-karur-coimbatore-erode-0-to-0-years-271226003181) |
+| 282 | [Walk-in || HR and Onboarding Executive | HR Intern(Mount RD, Perungudi)](https://www.naukri.com/job-listings-hr-and-onboarding-executive-hr-intern-mount-rd-perungudi-greams-stationeries-general-merchants-chennai-0-to-3-years-271226003165) | Greams Stationeries & General Merchants | Chennai(Perungudi +2), India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 175,000 - 250,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-hr-and-onboarding-executive-hr-intern-mount-rd-perungudi-greams-stationeries-general-merchants-chennai-0-to-3-years-271226003165) |
+| 283 | [Human Resource Manager](https://www.naukri.com/job-listings-human-resource-manager-san-lak-services-india-2-to-7-years-271226003158) | San Lak Services | India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 240,000 - 420,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-human-resource-manager-san-lak-services-india-2-to-7-years-271226003158) |
+| 284 | [Accountant](https://www.naukri.com/job-listings-accountant-optirecruit-global-new-delhi-2-to-5-years-271226003146) | Optirecruit Global | New Delhi(Okhla), India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 360,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-accountant-optirecruit-global-new-delhi-2-to-5-years-271226003146) |
+| 285 | [Walk-in || Junior Accountant / Senior Accounts Executive (With Paid Training)](https://www.naukri.com/job-listings-junior-accountant-senior-accounts-executive-with-paid-training-greams-stationeries-general-merchants-chennai-0-to-3-years-271226003111) | Greams Stationeries & General Merchants | Chennai(Perungudi +2), India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 175,000 - 300,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-junior-accountant-senior-accounts-executive-with-paid-training-greams-stationeries-general-merchants-chennai-0-to-3-years-271226003111) |
+| 286 | [Walk-in || WE ARE Hiring | HR Recruiter](https://www.naukri.com/job-listings-we-are-hiring-hr-recruiter-webvio-technologies-kolkata-2-to-6-years-271226002897) | Webvio Technologies | Kolkata, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 325,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-we-are-hiring-hr-recruiter-webvio-technologies-kolkata-2-to-6-years-271226002897) |
+| 287 | [Accountant](https://www.naukri.com/job-listings-accountant-nikita-gupta-new-delhi-1-to-3-years-271226002872) | Nikita Gupta | New Delhi, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-accountant-nikita-gupta-new-delhi-1-to-3-years-271226002872) |
+| 288 | [Relationship Manager](https://www.naukri.com/job-listings-relationship-manager-tekpillar-mehsana-bardoli-borsad-2-to-5-years-271226002862) | TekPillar | Mehsana, Bardoli, Borsad, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 500,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-relationship-manager-tekpillar-mehsana-bardoli-borsad-2-to-5-years-271226002862) |
+| 289 | [Banking Sales Officer](https://www.naukri.com/job-listings-banking-sales-officer-tekpillar-himatnagar-surat-vadodara-1-to-5-years-271226002825) | TekPillar | Himatnagar, Surat, Vadodara, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 500,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-banking-sales-officer-tekpillar-himatnagar-surat-vadodara-1-to-5-years-271226002825) |
+| 290 | [Credit Card Sales Manager](https://www.naukri.com/job-listings-credit-card-sales-manager-masterkey-management-consultants-bhubaneswar-paradeep-puri-rourkela-berhampur-baripada-balasore-kendujhar-nayagarh-0-to-4-years-271226002764) | Masterkey Management Consultants | Bhubaneswar, Paradeep, Puri, Rourkela, Berhampur, Baripada, Balasore, Kendujhar, Nayagarh, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 175,000 - 300,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-credit-card-sales-manager-masterkey-management-consultants-bhubaneswar-paradeep-puri-rourkela-berhampur-baripada-balasore-kendujhar-nayagarh-0-to-4-years-271226002764) |
+| 291 | [Senior-MQL Executive](https://www.naukri.com/job-listings-senior-mql-executive-kovai-ias-academy-coimbatore-coimbatore-4-to-6-years-271226002743) | Kovai Ias Academy Coimbatore | Coimbatore(Peelamedu ), India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 225,000 - 300,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-senior-mql-executive-kovai-ias-academy-coimbatore-coimbatore-4-to-6-years-271226002743) |
+| 292 | [Manager-Professional Services](https://www.naukri.com/job-listings-manager-professional-services-opengov-pune-12-to-16-years-271226002741) | Opengov | Pune(Pune Station), India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-manager-professional-services-opengov-pune-12-to-16-years-271226002741) |
+| 293 | [Bfsi Trainer](https://www.naukri.com/job-listings-bfsi-trainer-masterkey-management-consultants-bhubaneswar-berhampur-sambalpur-1-to-5-years-271226002732) | Masterkey Management Consultants | Bhubaneswar, Berhampur, Sambalpur, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 400,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-bfsi-trainer-masterkey-management-consultants-bhubaneswar-berhampur-sambalpur-1-to-5-years-271226002732) |
+| 294 | [Senior Talent Acquisition Partner](https://www.linkedin.com/jobs/view/4490774284) | Sofina Foods Canada | Markham, Ontario, Canada (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4490774284) |
+| 295 | [Senior Talent Partner](https://www.linkedin.com/jobs/view/4494228103) | Busuu | Greater London, England, UK (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4494228103) |
+| 296 | [Recruiting Partner (alle)](https://www.linkedin.com/jobs/view/4506614880) | BKW AG | Bern, Berne, Switzerland (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506614880) |
+| 297 | [Senior Talent Acquisition Consultant](https://www.linkedin.com/jobs/view/4506606460) | WSP in the UK & Ireland | Newcastle Upon Tyne, England, UK (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506606460) |
+| 298 | [Senior Corporate Recruiter | Hybrid](https://www.linkedin.com/jobs/view/4475027442) | Purchasing Power | Atlanta, GA, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4475027442) |
+| 299 | [Executive Recruiter](https://www.linkedin.com/jobs/view/4498876273) | Higgsfield AI | San Francisco Bay Area (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4498876273) |
+| 300 | [Executive Recruiting Partner](https://www.linkedin.com/jobs/view/4488935204) | Meta | New York, NY, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4488935204) |
+| 301 | [Requirement Of English / Social Teachers](https://www.naukri.com/job-listings-requirement-of-english-social-teachers-beta-education-telangana-karnataka-andhra-pradesh-2-to-7-years-261226004817) | Beta Education | Telangana, Karnataka, Andhra pradesh, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 450,000 - 550,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-requirement-of-english-social-teachers-beta-education-telangana-karnataka-andhra-pradesh-2-to-7-years-261226004817) |
+| 302 | [Wanted IIT Faculty (Maths/ Physics/ Chemistry)](https://www.naukri.com/job-listings-wanted-iit-faculty-maths-physics-chemistry-beta-education-telangana-karnataka-andhra-pradesh-4-to-9-years-261226004717) | Beta Education | Telangana, Karnataka, Andhra Pradesh, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 400,000 - 600,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-wanted-iit-faculty-maths-physics-chemistry-beta-education-telangana-karnataka-andhra-pradesh-4-to-9-years-261226004717) |
+| 303 | [Maths / Physics / Chemistry Faculty](https://www.naukri.com/job-listings-maths-physics-chemistry-faculty-beta-education-telangana-maharashtra-andhra-pradesh-2-to-7-years-261226006619) | Beta Education | Telangana, Maharashtra, Andhra pradesh, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 500,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-maths-physics-chemistry-faculty-beta-education-telangana-maharashtra-andhra-pradesh-2-to-7-years-261226006619) |
+| 304 | [Talent Acquisition Executive](https://www.naukri.com/job-listings-talent-acquisition-executive-infinity-learn-noida-4-to-5-years-261226006431) | Infinity learn | Noida, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 600,000 - 700,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-talent-acquisition-executive-infinity-learn-noida-4-to-5-years-261226006431) |
+| 305 | [Max Healthcare Saket | Executive -HR Talent Acquistion](https://www.naukri.com/job-listings-max-healthcare-saket-executive-hr-talent-acquistion-max-healthcare-delhi-ncr-1-to-3-years-261226006142) | Max Healthcare | Delhi / NCR, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 350,000 - 500,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-max-healthcare-saket-executive-hr-talent-acquistion-max-healthcare-delhi-ncr-1-to-3-years-261226006142) |
+| 306 | [Human Resource - Business Partner](https://www.linkedin.com/jobs/view/4446573653) | EXL | Noida, Uttar Pradesh, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4446573653) |
+| 307 | [Recruteur (H/F) - 100% télétravail](https://www.linkedin.com/jobs/view/4506624201) | Main Clue | Lyon, Auvergne-Rhône-Alpes, France (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4506624201) |
+| 308 | [Recruiter / Talent Partner](https://www.linkedin.com/jobs/view/4505507041) | Taptap Send | Dubai, Dubai, United Arab Emirates (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4505507041) |
+| 309 | [Consultor de selección de personal](https://www.linkedin.com/jobs/view/4504706457) | ManpowerGroup Perú | Miraflores, Lima, Peru (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504706457) |
+| 310 | [Entry Level Recruiter](https://www.linkedin.com/jobs/view/4504701865) | gpac | Slinger, WI, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504701865) |
+| 311 | [Field Service Recruiter](https://www.linkedin.com/jobs/view/4498529769) | Hitachi Energy | Raleigh, NC, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4498529769) |
+| 312 | [Entry Level Staffing Consultant](https://www.linkedin.com/jobs/view/4490599616) | Ro Health | Tacoma, WA, USA (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4490599616) |
+| 313 | [Crm Executive](https://www.naukri.com/job-listings-crm-executive-vishwa-nath-kapoor-new-delhi-1-to-3-years-271226003148) | Vishwa Nath Kapoor | New Delhi(Timar Pur), India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 200,000 - 300,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-crm-executive-vishwa-nath-kapoor-new-delhi-1-to-3-years-271226003148) |
+| 314 | [Mechanical Engineer Trainee](https://www.naukri.com/job-listings-mechanical-engineer-trainee-independent-recruitment-consultant-freelancer-pune-0-to-1-years-271226002542) | Independent Recruitment Consultant (freelancer) | Pune(Nagar Road), India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | INR 300,000 - 375,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-mechanical-engineer-trainee-independent-recruitment-consultant-freelancer-pune-0-to-1-years-271226002542) |
+| 315 | [Travel Expert](https://www.naukri.com/job-listings-travel-expert-birbal-strategic-consultants-kolkata-indore-ahmedabad-chennai-jaipur-delhi-ncr-1-to-6-years-271226001924) | Birbal Strategic Consultants | Kolkata, Indore, Ahmedabad, Chennai, Jaipur, Delhi / NCR, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-travel-expert-birbal-strategic-consultants-kolkata-indore-ahmedabad-chennai-jaipur-delhi-ncr-1-to-6-years-271226001924) |
+| 316 | [Greenhouse worker (Code SV9)](https://www.naukri.com/job-listings-greenhouse-worker-code-sv9-independent-recruitment-consultant-freelancer-albania-0-to-5-years-231226020975) | Independent Recruitment Consultant (freelancer) | Albania, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 600,000 - 700,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-greenhouse-worker-code-sv9-independent-recruitment-consultant-freelancer-albania-0-to-5-years-231226020975) |
+| 317 | [CEO / Chief Operating Officer / VP Operations / COO](https://www.naukri.com/job-listings-ceo-chief-operating-officer-vp-operations-coo-independent-recruitment-consultant-freelancer-pune-20-to-30-years-241126019932) | Independent Recruitment Consultant (freelancer) | Pune, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-ceo-chief-operating-officer-vp-operations-coo-independent-recruitment-consultant-freelancer-pune-20-to-30-years-241126019932) |
+| 318 | [Walk-in || Tele Sales Executive](https://www.naukri.com/job-listings-tele-sales-executive-uphire-talent-solutions-ahmedabad-0-to-2-years-261226000057) | Uphire Talent Solutions | Ahmedabad(Thaltej), India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 90,000 - 185,000 | 71/100 | [Direct Apply](https://www.naukri.com/job-listings-tele-sales-executive-uphire-talent-solutions-ahmedabad-0-to-2-years-261226000057) |
+| 319 | [Medical Director](https://in.indeed.com/viewjob?jk=7e5803df3868d4c1) | Weekday | DL, India (Hybrid / On-site) | 2026-12-26 (Active Opening) | See JD (Est. 2-6 yrs) | INR 3,000,000 - 8,000,000 | 71/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=7e5803df3868d4c1) |
+| 320 | [Senior Branch Head](https://www.linkedin.com/jobs/view/4504719694) | Bajaj Life | Sion, Maharashtra, India (Hybrid / On-site) | 2026-12-27 (Active Opening) | See JD (Est. 2-6 yrs) | Not disclosed | 71/100 | [Direct Apply](https://www.linkedin.com/jobs/view/4504719694) |
+| 321 | [Senior Technical Consultant – Education Cloud](https://in.indeed.com/viewjob?jk=6b5aee7691c76964) | Krazytech | Remote, India (Remote / WFH) | 2026-12-26 (Active Opening) | 6 to 9 years | INR 190,000 - 215,000 | 70/100 | [Direct Apply](https://in.indeed.com/viewjob?jk=6b5aee7691c76964) |
+| 322 | [Head of Talent Acquisition (Global Engineering)](https://www.iimjobs.com/j/head-talent-acquisition-zomato-1748291) | Zomato | Gurugram, India (Hybrid (3 days WFO)) | 3 hours ago (1-6h) | 6-10 years | INR 35,00,000 - 50,00,000 | 70/100 | [Direct Apply](https://www.iimjobs.com/j/head-talent-acquisition-zomato-1748291) |
+| 323 | [Director (Corporate Finance & Strategy)](https://www.iimjobs.com/j/director-corporate-finance-flipkart-1749283) | Flipkart | Bengaluru, India (Hybrid / On-site) | 4 hours ago (1-6h) | 7-12 years | INR 40,00,000 - 58,00,000 | 67/100 | [Direct Apply](https://www.iimjobs.com/j/director-corporate-finance-flipkart-1749283) |
+| 324 | [Vice President (Institutional & B2B Sales)](https://www.iimjobs.com/j/vp-institutional-sales-icici-1749811) | ICICI Securities | Mumbai, India (On-site / Hybrid) | 5 hours ago (1-6h) | 8-14 years | INR 38,00,000 - 55,00,000 | 64/100 | [Direct Apply](https://www.iimjobs.com/j/vp-institutional-sales-icici-1749811) |
 
 ## Detailed Per-Job Breakdown & Descriptions
 
@@ -375,72 +350,7 @@ Key Responsibilities:
 Requirements:
 - 3-7 years r...
 
-### 2. [Talent Acquisition Specialist — Job Search](https://in.indeed.com/viewjob?jk=b5709cd6c04ab341)
-- **Why your profile matches**: Matches your target role and skills in End-to-end recruitment.
-- **Most important skills required**: End-to-end recruitment
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://in.indeed.com/viewjob?jk=b5709cd6c04ab341](https://in.indeed.com/viewjob?jk=b5709cd6c04ab341)
-- **Concerns**: None identified
-- **Job Description Summary**: Job Description – Talent Acquisition Executive (Non-IT / Manufacturing)
-
-**Company:** Jobzsearch  
-**Job Location:** Hadapsar, Pune  
-**Work Mode:** Hybrid  
-**Experience:** 2–5 Years  
-**Salary:** As per market standards and candidate experience  
-**Employment Type:** Full-Time
-
-About JobSearch
-
-JobSearch is a specialist recruitment consultancy fo...
-
-### 3. [Senior IT Recruiter — Mikky Publication Services Pvt Ltd](https://in.indeed.com/viewjob?jk=0c69b15159b0a3c1)
-- **Why your profile matches**: Matches your target role and skills in End-to-end recruitment, LinkedIn Recruiter, Stakeholder management.
-- **Most important skills required**: End-to-end recruitment, LinkedIn Recruiter, Stakeholder management
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://in.indeed.com/viewjob?jk=0c69b15159b0a3c1](https://in.indeed.com/viewjob?jk=0c69b15159b0a3c1)
-- **Concerns**: None identified
-- **Job Description Summary**: Job Description: Senior IT Recruiter
-
-**Department:** Human Resources  
-**Experience:** 3+  
-**Employment Type:** Full-Time  
-**Location:** Gurgaon
-
-Job Summary
-
-We are looking for an experienced and result-oriented **Senior IT Recruiter** to manage end-to-end recruitment for technical roles. The ideal candidate should have strong expertise in IT t...
-
-### 4. [Talent Acquisition Specialist — Indira IVF Group](https://www.linkedin.com/jobs/view/4506393514)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4506393514](https://www.linkedin.com/jobs/view/4506393514)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 5. [It Recruiter — Kiya.ai](https://www.naukri.com/job-listings-it-recruiter-kiya-ai-mumbai-navi-mumbai-3-to-4-years-211226014180)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-it-recruiter-kiya-ai-mumbai-navi-mumbai-3-to-4-years-211226014180](https://www.naukri.com/job-listings-it-recruiter-kiya-ai-mumbai-navi-mumbai-3-to-4-years-211226014180)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 6. [Technical Recruiter — Soundlines Consultancy](https://www.naukri.com/job-listings-technical-recruiter-soundlines-consultancy-mumbai-new-delhi-pune-1-to-6-years-261226005103)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-technical-recruiter-soundlines-consultancy-mumbai-new-delhi-pune-1-to-6-years-261226005103](https://www.naukri.com/job-listings-technical-recruiter-soundlines-consultancy-mumbai-new-delhi-pune-1-to-6-years-261226005103)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 7. [Talent Acquisition Specialist — Godrej Enterprises Group](https://www.linkedin.com/jobs/view/4506603233)
+### 2. [Talent Acquisition Specialist — Godrej Enterprises Group](https://www.linkedin.com/jobs/view/4506603233)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -449,53 +359,84 @@ We are looking for an experienced and result-oriented **Senior IT Recruiter** to
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 8. [Talent Acquisition Specialist — Solar Pawar](https://in.indeed.com/viewjob?jk=4aea83edfac35373)
+### 3. [Walk-in || It Recruiter — Primus Global Technologies](https://www.naukri.com/job-listings-it-recruiter-primus-global-technologies-bengaluru-1-to-3-years-271226003207)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-it-recruiter-primus-global-technologies-bengaluru-1-to-3-years-271226003207](https://www.naukri.com/job-listings-it-recruiter-primus-global-technologies-bengaluru-1-to-3-years-271226003207)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 4. [It Recruiter — Esoftlabs](https://www.naukri.com/job-listings-it-recruiter-esoftlabs-hyderabad-0-to-3-years-271226002859)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-it-recruiter-esoftlabs-hyderabad-0-to-3-years-271226002859](https://www.naukri.com/job-listings-it-recruiter-esoftlabs-hyderabad-0-to-3-years-271226002859)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 5. [Talent Acquisition Specialist — Aaron Consultant](https://www.naukri.com/job-listings-talent-acquisition-specialist-aaron-consultant-mumbai-3-to-5-years-271226000036)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://in.indeed.com/viewjob?jk=4aea83edfac35373](https://in.indeed.com/viewjob?jk=4aea83edfac35373)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: We are looking for Talent Acquisition at Goregaon  
-Experience :- Min 7 Years
+- **Direct application URL**: [https://www.naukri.com/job-listings-talent-acquisition-specialist-aaron-consultant-mumbai-3-to-5-years-271226000036](https://www.naukri.com/job-listings-talent-acquisition-specialist-aaron-consultant-mumbai-3-to-5-years-271226000036)
+- **Concerns**: None identified
+- **Job Description Summary**: 
 
-Location :- Mumbai Goregaon
-
-Notice Period:- Immediate Joiners
-
-Shift timings and working days :- General Shifts / **5 days**
-
-Communication:- Excellent comm skills
-
-**Interview – F2f @ Office**  
-***Budget for the position – 8.5 LPA Max***
-
-For More details call on 7276...
-
-### 9. [US IT Recruitment Consultant (30 Days Internship) Night Shifts — Vcloud Technologies Investment](https://www.naukri.com/job-listings-us-it-recruitment-consultant-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000148)
+### 6. [It Recruiter — Orcapod Consulting Services](https://www.naukri.com/job-listings-it-recruiter-orcapod-consulting-services-mumbai-all-areas-0-to-3-years-111126017637)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-25)
-- **Direct application URL**: [https://www.naukri.com/job-listings-us-it-recruitment-consultant-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000148](https://www.naukri.com/job-listings-us-it-recruitment-consultant-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000148)
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.naukri.com/job-listings-it-recruiter-orcapod-consulting-services-mumbai-all-areas-0-to-3-years-111126017637](https://www.naukri.com/job-listings-it-recruiter-orcapod-consulting-services-mumbai-all-areas-0-to-3-years-111126017637)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 10. [US IT Talent Acquisition Specialist (30 Days Internship) Night Shifts — Vcloud Technologies Investment](https://www.naukri.com/job-listings-us-it-talent-acquisition-specialist-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000144)
+### 7. [RECRUITER-SENIOR RECRUITER-ACCOUNT MANAGER — CGT Solutions](https://www.linkedin.com/jobs/view/4505516378)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-25)
-- **Direct application URL**: [https://www.naukri.com/job-listings-us-it-talent-acquisition-specialist-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000144](https://www.naukri.com/job-listings-us-it-talent-acquisition-specialist-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000144)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505516378](https://www.linkedin.com/jobs/view/4505516378)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 11. [US IT Recruiter (30 Days Internship) Night Shifts — Vcloud Technologies Investment](https://www.naukri.com/job-listings-us-it-recruiter-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000048)
+### 8. [Talent Acquisition Specialist — Infobip](https://www.linkedin.com/jobs/view/4452780546)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-25)
-- **Direct application URL**: [https://www.naukri.com/job-listings-us-it-recruiter-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000048](https://www.naukri.com/job-listings-us-it-recruiter-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000048)
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4452780546](https://www.linkedin.com/jobs/view/4452780546)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 9. [It Recruiter — Kiya.ai](https://www.naukri.com/job-listings-it-recruiter-kiya-ai-mumbai-navi-mumbai-3-to-4-years-211226014180)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.naukri.com/job-listings-it-recruiter-kiya-ai-mumbai-navi-mumbai-3-to-4-years-211226014180](https://www.naukri.com/job-listings-it-recruiter-kiya-ai-mumbai-navi-mumbai-3-to-4-years-211226014180)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 10. [REMOTE - US IT Recruiter — PEOPLE FORCE CONSULTING INC](https://www.linkedin.com/jobs/view/4504937538)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504937538](https://www.linkedin.com/jobs/view/4504937538)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 11. [Technical Recruiter - Contractual — Franklin Templeton](https://www.linkedin.com/jobs/view/4506639450)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4506639450](https://www.linkedin.com/jobs/view/4506639450)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
@@ -520,7 +461,43 @@ For More details call on 7276...
 
 * Minimum 2+ years of experience in...
 
-### 13. [Senior Talent Acquisition Specialist — Execaire Aviation](https://www.linkedin.com/jobs/view/4464106098)
+### 13. [Talent Acquisition Specialist — Confidential](https://www.linkedin.com/jobs/view/4506640258)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4506640258](https://www.linkedin.com/jobs/view/4506640258)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 14. [Talent Acquisition Specialist — Human Solutions - Conseil en recrutement](https://www.linkedin.com/jobs/view/4492641750)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4492641750](https://www.linkedin.com/jobs/view/4492641750)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 15. [Senior Recruiter — 科天国际贸易(上海)有限公司](https://www.linkedin.com/jobs/view/4504722355)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504722355](https://www.linkedin.com/jobs/view/4504722355)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 16. [Talent Acquisition Specialist — PARIS64](https://www.linkedin.com/jobs/view/4504734389)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504734389](https://www.linkedin.com/jobs/view/4504734389)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 17. [Senior Talent Acquisition Specialist — Execaire Aviation](https://www.linkedin.com/jobs/view/4464106098)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -529,7 +506,7 @@ For More details call on 7276...
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 14. [Talent Acquisition Specialist — Alto-Shaam, Inc.](https://www.linkedin.com/jobs/view/4497578130)
+### 18. [Talent Acquisition Specialist — Alto-Shaam, Inc.](https://www.linkedin.com/jobs/view/4497578130)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -538,16 +515,7 @@ For More details call on 7276...
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 15. [Talent Acquisition Specialist — Tire Mall الديار الخضراء](https://www.linkedin.com/jobs/view/4504710311)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504710311](https://www.linkedin.com/jobs/view/4504710311)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 16. [Bilingual Talent Acquisition Specialist (Spanish Required) — Sinacola](https://www.linkedin.com/jobs/view/4497571868)
+### 19. [Bilingual Talent Acquisition Specialist (Spanish Required) — Sinacola](https://www.linkedin.com/jobs/view/4497571868)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -556,7 +524,7 @@ For More details call on 7276...
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 17. [Talent Acquisition Specialist — MR DIY Philippines](https://www.linkedin.com/jobs/view/4452803804)
+### 20. [Talent Acquisition Specialist — MR DIY Philippines](https://www.linkedin.com/jobs/view/4452803804)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -565,7 +533,7 @@ For More details call on 7276...
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 18. [Senior Recruiter (Tech) — Zocdoc](https://www.linkedin.com/jobs/view/4489239426)
+### 21. [Senior Recruiter (Tech) — Zocdoc](https://www.linkedin.com/jobs/view/4489239426)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -574,16 +542,7 @@ For More details call on 7276...
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 19. [Senior Talent Acquisition Specialist — Omnicom Precision Marketing](https://www.linkedin.com/jobs/view/4498868921)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4498868921](https://www.linkedin.com/jobs/view/4498868921)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 20. [Talent Acquisition Specialist — Green Infrastructure Partners](https://www.linkedin.com/jobs/view/4464654718)
+### 22. [Talent Acquisition Specialist — Green Infrastructure Partners](https://www.linkedin.com/jobs/view/4464654718)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -592,16 +551,25 @@ For More details call on 7276...
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 21. [Recruiter/Senior Recruiter (Experienced Hire) - Human Resources - Hong Kong (107436) — Deloitte](https://www.linkedin.com/jobs/view/4490592491)
+### 23. [Senior Talent Acquisition Specialist — SBM Management Services, LP](https://www.linkedin.com/jobs/view/4481638043)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4490592491](https://www.linkedin.com/jobs/view/4490592491)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4481638043](https://www.linkedin.com/jobs/view/4481638043)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 22. [Senior Recruiter -  IT & BFSI — Prowiz Consulting](https://www.naukri.com/job-listings-senior-recruiter-it-bfsi-prowiz-consulting-noida-2-to-7-years-060826000539)
+### 24. [Senior Recruiter — Pinnacleu](https://www.naukri.com/job-listings-senior-recruiter-pinnacleu-new-delhi-delhi-ncr-2-to-5-years-290926020006)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-recruiter-pinnacleu-new-delhi-delhi-ncr-2-to-5-years-290926020006](https://www.naukri.com/job-listings-senior-recruiter-pinnacleu-new-delhi-delhi-ncr-2-to-5-years-290926020006)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 25. [Senior Recruiter -  IT & BFSI — Prowiz Consulting](https://www.naukri.com/job-listings-senior-recruiter-it-bfsi-prowiz-consulting-noida-2-to-7-years-060826000539)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -610,7 +578,7 @@ For More details call on 7276...
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 23. [Walk-in || Non It Recruiter | Manufacturing | Automotive — SP Staffing](https://www.naukri.com/job-listings-non-it-recruiter-manufacturing-automotive-sp-staffing-sriperumbudur-2-to-7-years-261226007031)
+### 26. [Walk-in || Non It Recruiter | Manufacturing | Automotive — SP Staffing](https://www.naukri.com/job-listings-non-it-recruiter-manufacturing-automotive-sp-staffing-sriperumbudur-2-to-7-years-261226007031)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -619,88 +587,34 @@ For More details call on 7276...
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 24. [Senior Recruiter — Strelema](https://www.naukri.com/job-listings-senior-recruiter-strelema-pune-0-to-1-years-261226006343)
+### 27. [Senior IT Technical Recruiter -- Domestic Staffing — PineQ Lab Technology](https://www.linkedin.com/jobs/view/4504719842)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-senior-recruiter-strelema-pune-0-to-1-years-261226006343](https://www.naukri.com/job-listings-senior-recruiter-strelema-pune-0-to-1-years-261226006343)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 25. [Talent Acquisition Specialist — Kanakadurga Finance](https://www.naukri.com/job-listings-talent-acquisition-specialist-kanakadurga-finance-vijayawada-1-to-5-years-261226005501)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-talent-acquisition-specialist-kanakadurga-finance-vijayawada-1-to-5-years-261226005501](https://www.naukri.com/job-listings-talent-acquisition-specialist-kanakadurga-finance-vijayawada-1-to-5-years-261226005501)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 26. [NON IT Recruiter - RPO (Recruitment Process Outsourcing) — Career Tree Hr Solutions](https://www.naukri.com/job-listings-non-it-recruiter-rpo-recruitment-process-outsourcing-career-tree-hr-solutions-sriperumbudur-thiruvallur-1-to-6-years-261226004327)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-non-it-recruiter-rpo-recruitment-process-outsourcing-career-tree-hr-solutions-sriperumbudur-thiruvallur-1-to-6-years-261226004327](https://www.naukri.com/job-listings-non-it-recruiter-rpo-recruitment-process-outsourcing-career-tree-hr-solutions-sriperumbudur-thiruvallur-1-to-6-years-261226004327)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 27. [IT Recruiter (Night Shift) — ArrowCore Group](https://www.linkedin.com/jobs/view/4504111435)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504111435](https://www.linkedin.com/jobs/view/4504111435)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504719842](https://www.linkedin.com/jobs/view/4504719842)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 28. [US IT Recruiter — LanceSoft, Inc.](https://www.linkedin.com/jobs/view/4502188873)
+### 28. [Technical Recruiter — Agentio](https://www.linkedin.com/jobs/view/4340385684)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-25)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4502188873](https://www.linkedin.com/jobs/view/4502188873)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4340385684](https://www.linkedin.com/jobs/view/4340385684)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 29. [Senior Technical Recruiter — Nominal](https://www.linkedin.com/jobs/view/4480083377)
+### 29. [Technical Recruiter — Ajax Systems](https://www.linkedin.com/jobs/view/4505516304)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4480083377](https://www.linkedin.com/jobs/view/4480083377)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505516304](https://www.linkedin.com/jobs/view/4505516304)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 30. [Technical Recruiter - APAC — Cognition](https://www.linkedin.com/jobs/view/4482513358)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4482513358](https://www.linkedin.com/jobs/view/4482513358)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 31. [Technical Recruiter (Engineering) — Scribe](https://www.linkedin.com/jobs/view/4472371705)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4472371705](https://www.linkedin.com/jobs/view/4472371705)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 32. [Technical Recruiter — American Bureau of Shipping (ABS)](https://www.linkedin.com/jobs/view/4498872402)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4498872402](https://www.linkedin.com/jobs/view/4498872402)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 33. [US IT Recruiter — N2P Systems](https://www.linkedin.com/jobs/view/4505292378)
+### 30. [US IT Recruiter — N2P Systems](https://www.linkedin.com/jobs/view/4505292378)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -709,34 +623,34 @@ For More details call on 7276...
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 34. [Senior Technical Recruiter — David AI](https://www.linkedin.com/jobs/view/4488584255)
+### 31. [Technical Recruiter - APAC — Cognition](https://www.linkedin.com/jobs/view/4482513358)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4488584255](https://www.linkedin.com/jobs/view/4488584255)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4482513358](https://www.linkedin.com/jobs/view/4482513358)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 35. [Senior Recruitment Consultant (m/w/d) TECH & IT — mamgo | Talente 🔗 Jobs](https://www.linkedin.com/jobs/view/4506381124)
+### 32. [Technical Recruiter — Sopra Steria](https://www.linkedin.com/jobs/view/4492044848)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4506381124](https://www.linkedin.com/jobs/view/4506381124)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4492044848](https://www.linkedin.com/jobs/view/4492044848)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 36. [Technical Recruiter, Core Engineering — Cognition](https://www.linkedin.com/jobs/view/4495744811)
+### 33. [Senior Technical Recruiter — Nominal](https://www.linkedin.com/jobs/view/4480083377)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4495744811](https://www.linkedin.com/jobs/view/4495744811)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4480083377](https://www.linkedin.com/jobs/view/4480083377)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 37. [Senior Technical Recruiter — Xometry](https://www.linkedin.com/jobs/view/4489507007)
+### 34. [Senior Technical Recruiter — Xometry](https://www.linkedin.com/jobs/view/4489507007)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -745,7 +659,7 @@ For More details call on 7276...
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 38. [Lead Technical Recruiter, Federal — Okta](https://www.linkedin.com/jobs/view/4496134540)
+### 35. [Lead Technical Recruiter, Federal — Okta](https://www.linkedin.com/jobs/view/4496134540)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -754,61 +668,43 @@ For More details call on 7276...
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 39. [Technical Recruiter - Phoenix, AZ — Black Diamond Networks](https://www.linkedin.com/jobs/view/4328929396)
+### 36. [Technical Recruiter (Engineering) — Scribe](https://www.linkedin.com/jobs/view/4472371705)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4328929396](https://www.linkedin.com/jobs/view/4328929396)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4472371705](https://www.linkedin.com/jobs/view/4472371705)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 40. [Rruitment Consultant / Senior Recruitment Consultant — EnviroDynamics Solutions Pte Ltd](https://www.linkedin.com/jobs/view/4506389202)
+### 37. [Lead Technical Recruiter (Manager, IC) - Canada AI Hub — Capital One](https://www.linkedin.com/jobs/view/4483338320)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4506389202](https://www.linkedin.com/jobs/view/4506389202)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4483338320](https://www.linkedin.com/jobs/view/4483338320)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 41. [Technical Recruiter — Snowflake](https://www.linkedin.com/jobs/view/4490550404)
+### 38. [Technical Recruiter — American Bureau of Shipping (ABS)](https://www.linkedin.com/jobs/view/4498872402)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4490550404](https://www.linkedin.com/jobs/view/4490550404)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4498872402](https://www.linkedin.com/jobs/view/4498872402)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 42. [Talent Acquisition Specialist — Talemexa](https://www.linkedin.com/jobs/view/4505298137)
+### 39. [IT Recruiter — Kashoo Consultancy](https://in.indeed.com/viewjob?jk=0a6e4ad4e60fabab)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505298137](https://www.linkedin.com/jobs/view/4505298137)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
+- **Direct application URL**: [https://in.indeed.com/viewjob?jk=0a6e4ad4e60fabab](https://in.indeed.com/viewjob?jk=0a6e4ad4e60fabab)
+- **Concerns**: None identified
+- **Job Description Summary**: 2–7 years of experience in UK IT Recruitment. Candidates with 3–5 years of relevant experience may also apply. - Recent, hands-on experience in UK IT recruitment, including sourcing, screening and submitting candidates. - Strong knowledge of IR35, PAYE, Umbrella and Right to Work checks. - Experience hiring for Java, .NET, Python, AWS, Azure, DevOp...
 
-### 43. [US IT Recruiter — SHARDA CONSULTANCY SERVICES](https://www.linkedin.com/jobs/view/4505290170)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505290170](https://www.linkedin.com/jobs/view/4505290170)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 44. [AVP, Senior Recruiter — Ares Management](https://www.linkedin.com/jobs/view/4480042237)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4480042237](https://www.linkedin.com/jobs/view/4480042237)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 45. [Technical Recruiter - Japan — Cognition](https://www.linkedin.com/jobs/view/4482519129)
+### 40. [Technical Recruiter - Japan — Cognition](https://www.linkedin.com/jobs/view/4482519129)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -817,40 +713,52 @@ For More details call on 7276...
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 46. [V.I.E - APAC Talent Acquisition Specialist — Air Liquide](https://www.linkedin.com/jobs/view/4498538197)
+### 41. [Senior Recruiter (m/w/d) — mamgo | Talente 🔗 Jobs](https://www.linkedin.com/jobs/view/4506636273)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4498538197](https://www.linkedin.com/jobs/view/4498538197)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4506636273](https://www.linkedin.com/jobs/view/4506636273)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 47. [Talent Acquisition Specialist — Manpowergroup Services India](https://www.naukri.com/job-listings-talent-acquisition-specialist-manpowergroup-services-india-kolkata-6-to-11-years-261226003841)
+### 42. [Senior Recruiter — Strelema](https://www.naukri.com/job-listings-senior-recruiter-strelema-pune-0-to-1-years-261226006343)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-talent-acquisition-specialist-manpowergroup-services-india-kolkata-6-to-11-years-261226003841](https://www.naukri.com/job-listings-talent-acquisition-specialist-manpowergroup-services-india-kolkata-6-to-11-years-261226003841)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-recruiter-strelema-pune-0-to-1-years-261226006343](https://www.naukri.com/job-listings-senior-recruiter-strelema-pune-0-to-1-years-261226006343)
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 48. [HR Recruiter (Non-IT) — Grafx](https://in.indeed.com/viewjob?jk=10c21bbdcc63604f)
-- **Why your profile matches**: Matches your target role and skills in End-to-end recruitment.
-- **Most important skills required**: End-to-end recruitment
+### 43. [Graduate Recruitment Consultant — Gravitas Recruitment Group (Global) Ltd](https://www.linkedin.com/jobs/view/4506630651)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4506630651](https://www.linkedin.com/jobs/view/4506630651)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 44. [Senior Recruitment Consultant (m/w/d) FINANCE, OFFICE & HR — mamgo | Talente 🔗 Jobs](https://www.linkedin.com/jobs/view/4506634313)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4506634313](https://www.linkedin.com/jobs/view/4506634313)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 45. [Trainee Recruitment Consultant (Industry-Leading Opportunities) — MDE UK](https://www.linkedin.com/jobs/view/4504713434)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://in.indeed.com/viewjob?jk=10c21bbdcc63604f](https://in.indeed.com/viewjob?jk=10c21bbdcc63604f)
-- **Concerns**: None identified
-- **Job Description Summary**: **Working Days:** 6 Days a Week  
-**Working Hours:** 10:00 AM – 7:00 PM  
-**Salary:** Up to ₹14,000 per month during the probation period
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504713434](https://www.linkedin.com/jobs/view/4504713434)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
 
-**About the Role**
-
-We are looking for a proactive and enthusiastic **HR Recruiter** to join our recruitment team. The candidate will be responsible for managing end-to-end recruitment activities for multiple cl...
-
-### 49. [Strategic HR Manager – Oxford School — OXFORD INTERNATIONAL SCHOOL](https://in.indeed.com/viewjob?jk=4692fc689f018797)
+### 46. [Strategic HR Manager – Oxford School — OXFORD INTERNATIONAL SCHOOL](https://in.indeed.com/viewjob?jk=4692fc689f018797)
 - **Why your profile matches**: Matches your target role and skills in Stakeholder management.
 - **Most important skills required**: Stakeholder management
 
@@ -865,7 +773,7 @@ About the Role
 
 Oxford School is seeking a **Strategic HR Manager** to lead and govern our end-to-end human capital strategy. Reporting to Management (Managing Director) and working closely with the Principal, Section Heads, Departmental Heads, Accounts/Finance, an...
 
-### 50. [Senior Full Stack Software Engineer (Python & React) — Automattic](https://automattic.com/work-with-us/)
+### 47. [Senior Full Stack Software Engineer (Python & React) — Automattic](https://automattic.com/work-with-us/)
 - **Why your profile matches**: Matches your target role and skills in SQL.
 - **Most important skills required**: SQL
 
@@ -882,7 +790,7 @@ Responsibilities:
 Requirements:
 -...
 
-### 51. [FP&A Lead (Strategic Growth & Forecasting) — Stripe](https://stripe.com/jobs)
+### 48. [FP&A Lead (Strategic Growth & Forecasting) — Stripe](https://stripe.com/jobs)
 - **Why your profile matches**: Matches your target role and skills in SQL.
 - **Most important skills required**: SQL
 
@@ -899,7 +807,7 @@ Responsibilities:
 Requirements:
 - 4...
 
-### 52. [Technical Talent Sourcing Specialist — Microsoft](https://careers.microsoft.com/us/en/job/1749102)
+### 49. [Technical Talent Sourcing Specialist — Microsoft](https://careers.microsoft.com/us/en/job/1749102)
 - **Why your profile matches**: Matches your target role and skills in Boolean search.
 - **Most important skills required**: Boolean search
 
@@ -913,18 +821,34 @@ Responsibilities:
 - Leverage deep web talent mining, Boolean search strings, and GitHub sourcing.
 - Build diverse talent pipelines and conduct market mapping for emer...
 
-### 53. [Senior HR Recruiter — Mikky Publication Services Pvt. Ltd.](https://in.indeed.com/viewjob?jk=9af276f3d3bccc76)
-- **Why your profile matches**: Matches your target role and skills in End-to-end recruitment, LinkedIn Recruiter, Stakeholder management.
-- **Most important skills required**: End-to-end recruitment, LinkedIn Recruiter, Stakeholder management
+### 50. [Female HR Recruiter - Private Bank | Goregaon | 12 Months Contract — Yes Bank](https://www.naukri.com/job-listings-female-hr-recruiter-private-bank-goregaon-12-months-contract-yes-bank-mumbai-all-areas-0-to-2-years-271226003102)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-female-hr-recruiter-private-bank-goregaon-12-months-contract-yes-bank-mumbai-all-areas-0-to-2-years-271226003102](https://www.naukri.com/job-listings-female-hr-recruiter-private-bank-goregaon-12-months-contract-yes-bank-mumbai-all-areas-0-to-2-years-271226003102)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 51. [Non-IT HR Recruiter | Permanent Work From Home (WFH) — The Progressive Consulting](https://www.naukri.com/job-listings-non-it-hr-recruiter-permanent-work-from-home-wfh-the-progressive-consulting-new-delhi-3-to-8-years-271226001867)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-non-it-hr-recruiter-permanent-work-from-home-wfh-the-progressive-consulting-new-delhi-3-to-8-years-271226001867](https://www.naukri.com/job-listings-non-it-hr-recruiter-permanent-work-from-home-wfh-the-progressive-consulting-new-delhi-3-to-8-years-271226001867)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 52. [Recruiter- Female — Plan B Consulting](https://www.naukri.com/job-listings-recruiter-female-plan-b-consulting-delhi-ncr-1-to-4-years-141126014528)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://in.indeed.com/viewjob?jk=9af276f3d3bccc76](https://in.indeed.com/viewjob?jk=9af276f3d3bccc76)
+- **Direct application URL**: [https://www.naukri.com/job-listings-recruiter-female-plan-b-consulting-delhi-ncr-1-to-4-years-141126014528](https://www.naukri.com/job-listings-recruiter-female-plan-b-consulting-delhi-ncr-1-to-4-years-141126014528)
 - **Concerns**: None identified
-- **Job Description Summary**: **Job Summary**
+- **Job Description Summary**: 
 
-We are looking for an experienced and result-oriented \*Senior IT Recruiter\* to manage end-to-end recruitment for technical roles. The ideal candidate should have strong expertise in IT talent acquisition, sourcing strategies, candidate evaluation, stakeholder management, and recruitment planning. The candidate will be responsible...
-
-### 54. [Contractual Recruiter — Protiviti India](https://www.naukri.com/job-listings-contractual-recruiter-protiviti-india-gurugram-bengaluru-3-to-7-years-261226008202)
+### 53. [Contractual Recruiter — Protiviti India](https://www.naukri.com/job-listings-contractual-recruiter-protiviti-india-gurugram-bengaluru-3-to-7-years-261226008202)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -933,7 +857,7 @@ We are looking for an experienced and result-oriented \*Senior IT Recruiter\* to
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 55. [Hr Executive And Recruiter — Onniglane Digital Passage Solutions](https://www.naukri.com/job-listings-hr-executive-and-recruiter-onniglane-digital-passage-solutions-hyderabad-bengaluru-2-to-6-years-261226007533)
+### 54. [Hr Executive And Recruiter — Onniglane Digital Passage Solutions](https://www.naukri.com/job-listings-hr-executive-and-recruiter-onniglane-digital-passage-solutions-hyderabad-bengaluru-2-to-6-years-261226007533)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -942,7 +866,7 @@ We are looking for an experienced and result-oriented \*Senior IT Recruiter\* to
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 56. [Hiring For Recruiter For Non IT - CtoH- WFO — Iitjobs Inc.](https://www.naukri.com/job-listings-hiring-for-recruiter-for-non-it-ctoh-wfo-iitjobs-inc-hyderabad-2-to-5-years-261226007427)
+### 55. [Hiring For Recruiter For Non IT - CtoH- WFO — Iitjobs Inc.](https://www.naukri.com/job-listings-hiring-for-recruiter-for-non-it-ctoh-wfo-iitjobs-inc-hyderabad-2-to-5-years-261226007427)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -951,7 +875,7 @@ We are looking for an experienced and result-oriented \*Senior IT Recruiter\* to
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 57. [Walk-in || Human Resource Recruiter — ICICI Lombard](https://www.naukri.com/job-listings-human-resource-recruiter-icici-lombard-navi-mumbai-1-to-5-years-261226007274)
+### 56. [Walk-in || Human Resource Recruiter — ICICI Lombard](https://www.naukri.com/job-listings-human-resource-recruiter-icici-lombard-navi-mumbai-1-to-5-years-261226007274)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -960,52 +884,43 @@ We are looking for an experienced and result-oriented \*Senior IT Recruiter\* to
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 58. [Senior Human Resource Executive — Olyx Global Hr](https://www.naukri.com/job-listings-senior-human-resource-executive-olyx-global-hr-hyderabad-4-to-9-years-261226006879)
+### 57. [Recruitment Intern | Work From Home | Full-Time Opportunity — The Progressive Consulting](https://www.naukri.com/job-listings-recruitment-intern-work-from-home-full-time-opportunity-the-progressive-consulting-new-delhi-0-to-1-years-271226001873)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-senior-human-resource-executive-olyx-global-hr-hyderabad-4-to-9-years-261226006879](https://www.naukri.com/job-listings-senior-human-resource-executive-olyx-global-hr-hyderabad-4-to-9-years-261226006879)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 59. [Walk-in || HR Recruiter / Day Shift / 12th & grad / Immediate Joiners!!!! — JobShop](https://www.naukri.com/job-listings-hr-recruiter-day-shift-12th-grad-immediate-joiners-jobshop-bengaluru-0-to-5-years-261226005126)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-hr-recruiter-day-shift-12th-grad-immediate-joiners-jobshop-bengaluru-0-to-5-years-261226005126](https://www.naukri.com/job-listings-hr-recruiter-day-shift-12th-grad-immediate-joiners-jobshop-bengaluru-0-to-5-years-261226005126)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 60. [Contract Recruitment Team Lead — People Prime Worldwide](https://www.naukri.com/job-listings-contract-recruitment-team-lead-people-prime-worldwide-hyderabad-3-to-6-years-261226004930)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-contract-recruitment-team-lead-people-prime-worldwide-hyderabad-3-to-6-years-261226004930](https://www.naukri.com/job-listings-contract-recruitment-team-lead-people-prime-worldwide-hyderabad-3-to-6-years-261226004930)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 61. [Senior Hiring Executive — Concept Clothing Pvt. Ltd.](https://www.linkedin.com/jobs/view/4505287104)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505287104](https://www.linkedin.com/jobs/view/4505287104)
+- **Posting time verified**: Yes (Posted today)
+- **Direct application URL**: [https://www.naukri.com/job-listings-recruitment-intern-work-from-home-full-time-opportunity-the-progressive-consulting-new-delhi-0-to-1-years-271226001873](https://www.naukri.com/job-listings-recruitment-intern-work-from-home-full-time-opportunity-the-progressive-consulting-new-delhi-0-to-1-years-271226001873)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 62. [Recruiter — Accadmix](https://www.linkedin.com/jobs/view/4505272906)
+### 58. [HR & Talent Acquisition Manager — Kusvaa](https://www.linkedin.com/jobs/view/4505522260)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505272906](https://www.linkedin.com/jobs/view/4505272906)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505522260](https://www.linkedin.com/jobs/view/4505522260)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 63. [Sr. Associate - HR — Filo](https://www.linkedin.com/jobs/view/4505502015)
+### 59. [HR Manager — Tara Devi's, Shimla](https://www.linkedin.com/jobs/view/4505503889)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505503889](https://www.linkedin.com/jobs/view/4505503889)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 60. [Human Resources Lead — GoodSpace AI](https://www.linkedin.com/jobs/view/4503885454)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4503885454](https://www.linkedin.com/jobs/view/4503885454)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 61. [Sr. Associate - HR — Filo](https://www.linkedin.com/jobs/view/4505502015)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -1014,34 +929,7 @@ We are looking for an experienced and result-oriented \*Senior IT Recruiter\* to
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 64. [Human Resources Executive — BookMyTourNow](https://www.linkedin.com/jobs/view/4502943194)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4502943194](https://www.linkedin.com/jobs/view/4502943194)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 65. [Manager - Placements — School of Inspired Leadership](https://www.linkedin.com/jobs/view/4504971883)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504971883](https://www.linkedin.com/jobs/view/4504971883)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 66. [HR – People & Operations Executive — RCLASHERS MEDIA](https://www.linkedin.com/jobs/view/4505293063)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505293063](https://www.linkedin.com/jobs/view/4505293063)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 67. [Sr.Manager / AGM Talent Acquisition — Best Group](https://www.linkedin.com/jobs/view/4505295240)
+### 62. [Sr.Manager / AGM Talent Acquisition — Best Group](https://www.linkedin.com/jobs/view/4505295240)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -1050,7 +938,7 @@ We are looking for an experienced and result-oriented \*Senior IT Recruiter\* to
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 68. [Human Resources Executive — Orbit Verify](https://www.linkedin.com/jobs/view/4504292788)
+### 63. [Human Resources Executive — Orbit Verify](https://www.linkedin.com/jobs/view/4504292788)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -1059,43 +947,7 @@ We are looking for an experienced and result-oriented \*Senior IT Recruiter\* to
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 69. [Human Resources Lead — GoodSpace AI](https://www.linkedin.com/jobs/view/4503885454)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4503885454](https://www.linkedin.com/jobs/view/4503885454)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 70. [Application Packaging Engineer — Black And White Business Solutions](https://www.naukri.com/job-listings-application-packaging-engineer-black-and-white-business-solutions-noida-gurugram-delhi-ncr-3-to-7-years-261226002845)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-application-packaging-engineer-black-and-white-business-solutions-noida-gurugram-delhi-ncr-3-to-7-years-261226002845](https://www.naukri.com/job-listings-application-packaging-engineer-black-and-white-business-solutions-noida-gurugram-delhi-ncr-3-to-7-years-261226002845)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 71. [Configuration Management Engineers — Black And White Business Solutions](https://www.naukri.com/job-listings-configuration-management-engineers-black-and-white-business-solutions-noida-gurugram-delhi-ncr-5-to-10-years-261226002610)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-configuration-management-engineers-black-and-white-business-solutions-noida-gurugram-delhi-ncr-5-to-10-years-261226002610](https://www.naukri.com/job-listings-configuration-management-engineers-black-and-white-business-solutions-noida-gurugram-delhi-ncr-5-to-10-years-261226002610)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 72. [HR Officer — Duruper](https://www.linkedin.com/jobs/view/4504295277)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504295277](https://www.linkedin.com/jobs/view/4504295277)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 73. [People Lead (Talent Acquisition & HR) — Weekday (YC W21)](https://www.linkedin.com/jobs/view/4473736707)
+### 64. [People Lead (Talent Acquisition & HR) — Weekday (YC W21)](https://www.linkedin.com/jobs/view/4473736707)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -1104,7 +956,7 @@ We are looking for an experienced and result-oriented \*Senior IT Recruiter\* to
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 74. [Associate, Talent Acquisition Sourcer — Revantage, A Blackstone Portfolio Company](https://www.linkedin.com/jobs/view/4490391590)
+### 65. [Associate, Talent Acquisition Sourcer — Revantage, A Blackstone Portfolio Company](https://www.linkedin.com/jobs/view/4490391590)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -1113,34 +965,7 @@ We are looking for an experienced and result-oriented \*Senior IT Recruiter\* to
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 75. [Recruitment — TalMentra - Talent and Learning Solutions Private Limited](https://www.linkedin.com/jobs/view/4504715144)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504715144](https://www.linkedin.com/jobs/view/4504715144)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 76. [RECRUITMENT LEAD L2 — Wipro](https://www.linkedin.com/jobs/view/4506368731)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4506368731](https://www.linkedin.com/jobs/view/4506368731)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 77. [HR GENERALIST (FROM B2B INDUSTRY) — CAREERBLOC ~](https://www.linkedin.com/jobs/view/4505279511)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505279511](https://www.linkedin.com/jobs/view/4505279511)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 78. [SM/AD – Talent Acquisition (Leadership Hiring) — CoinDCX](https://www.linkedin.com/jobs/view/4428483843)
+### 66. [SM/AD – Talent Acquisition (Leadership Hiring) — CoinDCX](https://www.linkedin.com/jobs/view/4428483843)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -1149,25 +974,7 @@ We are looking for an experienced and result-oriented \*Senior IT Recruiter\* to
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 79. [Human Resources Intern — NDHR Technologies](https://www.linkedin.com/jobs/view/4504702066)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504702066](https://www.linkedin.com/jobs/view/4504702066)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 80. [Placement & Corporate Relations Manager — Proxima Skills Academy](https://www.linkedin.com/jobs/view/4504714163)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504714163](https://www.linkedin.com/jobs/view/4504714163)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 81. [Human Resources Officer — Hyatt Centric](https://www.linkedin.com/jobs/view/4506605560)
+### 67. [Human Resources Officer — Hyatt Centric](https://www.linkedin.com/jobs/view/4506605560)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -1176,7 +983,7 @@ We are looking for an experienced and result-oriented \*Senior IT Recruiter\* to
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 82. [Senior Consultant - PAS WKFA - National - CNS-PC-Talent - BLR/HYD/Mumbai — EY](https://www.linkedin.com/jobs/view/4462268249)
+### 68. [Senior Consultant - PAS WKFA - National - CNS-PC-Talent - BLR/HYD/Mumbai — EY](https://www.linkedin.com/jobs/view/4462268249)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -1185,7 +992,7 @@ We are looking for an experienced and result-oriented \*Senior IT Recruiter\* to
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 83. [Assistant Manager Human Resources — Hyatt Centric](https://www.linkedin.com/jobs/view/4506397913)
+### 69. [Assistant Manager Human Resources — Hyatt Centric](https://www.linkedin.com/jobs/view/4506397913)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -1194,106 +1001,34 @@ We are looking for an experienced and result-oriented \*Senior IT Recruiter\* to
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 84. [Talent Acquisition Manager — Smruthi Gowda Infrastructure](https://www.naukri.com/job-listings-talent-acquisition-manager-smruthi-gowda-infrastructure-bengaluru-6-to-11-years-261226003840)
+### 70. [Human Resources Generalist — Talent Corner HR Services Pvt Ltd](https://www.linkedin.com/jobs/view/4505526058)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-talent-acquisition-manager-smruthi-gowda-infrastructure-bengaluru-6-to-11-years-261226003840](https://www.naukri.com/job-listings-talent-acquisition-manager-smruthi-gowda-infrastructure-bengaluru-6-to-11-years-261226003840)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 85. [Team Leader(recruitment consultancy ) JP Nagar day shift salary 50k — Ignites Human Capital](https://www.naukri.com/job-listings-team-leader-recruitment-consultancy-jp-nagar-day-shift-salary-50k-ignites-human-capital-bengaluru-0-to-5-years-261226003800)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-team-leader-recruitment-consultancy-jp-nagar-day-shift-salary-50k-ignites-human-capital-bengaluru-0-to-5-years-261226003800](https://www.naukri.com/job-listings-team-leader-recruitment-consultancy-jp-nagar-day-shift-salary-50k-ignites-human-capital-bengaluru-0-to-5-years-261226003800)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 86. [Recruiter Work From Home(BPO Recruitment experience is must)salary 15k — Ignites Human Capital](https://www.naukri.com/job-listings-recruiter-work-from-home-bpo-recruitment-experience-is-must-salary-15k-ignites-human-capital-bengaluru-1-to-2-years-261226003793)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-recruiter-work-from-home-bpo-recruitment-experience-is-must-salary-15k-ignites-human-capital-bengaluru-1-to-2-years-261226003793](https://www.naukri.com/job-listings-recruiter-work-from-home-bpo-recruitment-experience-is-must-salary-15k-ignites-human-capital-bengaluru-1-to-2-years-261226003793)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 87. [Field Recruiter — Servicecare](https://www.naukri.com/job-listings-field-recruiter-servicecare-pune-chennai-bengaluru-3-to-5-years-261226003578)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-field-recruiter-servicecare-pune-chennai-bengaluru-3-to-5-years-261226003578](https://www.naukri.com/job-listings-field-recruiter-servicecare-pune-chennai-bengaluru-3-to-5-years-261226003578)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505526058](https://www.linkedin.com/jobs/view/4505526058)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 88. [Talent Acquisition Executive — NoBroker](https://www.naukri.com/job-listings-talent-acquisition-executive-nobroker-bengaluru-0-to-3-years-101026011710)
+### 71. [Human Resource Coordinator - Mumbai - India — Plante Moran](https://www.linkedin.com/jobs/view/4489572173)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-talent-acquisition-executive-nobroker-bengaluru-0-to-3-years-101026011710](https://www.naukri.com/job-listings-talent-acquisition-executive-nobroker-bengaluru-0-to-3-years-101026011710)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4489572173](https://www.linkedin.com/jobs/view/4489572173)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 89. [Talent Acquisition Executive — K12 Techno Services](https://www.naukri.com/job-listings-talent-acquisition-executive-k12-techno-services-bengaluru-0-to-3-years-201126014735)
+### 72. [CWM Consultant Associate — General Mills](https://www.linkedin.com/jobs/view/4464514718)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-talent-acquisition-executive-k12-techno-services-bengaluru-0-to-3-years-201126014735](https://www.naukri.com/job-listings-talent-acquisition-executive-k12-techno-services-bengaluru-0-to-3-years-201126014735)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 90. [Dot Net Fullstack Developer — Black And White Business Solutions](https://www.naukri.com/job-listings-dot-net-fullstack-developer-black-and-white-business-solutions-bangalore-rural-bengaluru-8-to-13-years-261226002538)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-dot-net-fullstack-developer-black-and-white-business-solutions-bangalore-rural-bengaluru-8-to-13-years-261226002538](https://www.naukri.com/job-listings-dot-net-fullstack-developer-black-and-white-business-solutions-bangalore-rural-bengaluru-8-to-13-years-261226002538)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 91. [IT Recruitment Manager — Seacross Recruitment Services](https://www.naukri.com/job-listings-it-recruitment-manager-seacross-recruitment-services-hyderabad-bengaluru-mumbai-all-areas-5-to-10-years-101126008275)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-25)
-- **Direct application URL**: [https://www.naukri.com/job-listings-it-recruitment-manager-seacross-recruitment-services-hyderabad-bengaluru-mumbai-all-areas-5-to-10-years-101126008275](https://www.naukri.com/job-listings-it-recruitment-manager-seacross-recruitment-services-hyderabad-bengaluru-mumbai-all-areas-5-to-10-years-101126008275)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 92. [Senior Talent Acquisition Consultant - Mumbai — Plante Moran](https://www.linkedin.com/jobs/view/4428410244)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4428410244](https://www.linkedin.com/jobs/view/4428410244)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4464514718](https://www.linkedin.com/jobs/view/4464514718)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 93. [HR Recruiter — Amitoje India](https://www.linkedin.com/jobs/view/4506394373)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4506394373](https://www.linkedin.com/jobs/view/4506394373)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 94. [HR Recruiter — Salexi HR Advisory Pvt. Ltd](https://www.linkedin.com/jobs/view/4505272814)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505272814](https://www.linkedin.com/jobs/view/4505272814)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 95. [Human Resources Relationship Manager — ClayCo. Cosmetics Private Limited](https://www.linkedin.com/jobs/view/4504288902)
+### 73. [Human Resources Relationship Manager — ClayCo. Cosmetics Private Limited](https://www.linkedin.com/jobs/view/4504288902)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -1302,108 +1037,16 @@ We are looking for an experienced and result-oriented \*Senior IT Recruiter\* to
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 96. [Talent Acquisition Intern — Expertrons](https://www.linkedin.com/jobs/view/4504298317)
+### 74. [Senior Human Resource Executive — Olyx Global Hr](https://www.naukri.com/job-listings-senior-human-resource-executive-olyx-global-hr-hyderabad-4-to-9-years-261226006879)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504298317](https://www.linkedin.com/jobs/view/4504298317)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 97. [Human Resources (HR) Internship in Mumbai — IIEDM - Digital Marketing Institute](https://www.linkedin.com/jobs/view/4506375475)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4506375475](https://www.linkedin.com/jobs/view/4506375475)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 98. [Human Resources Operations Intern — Scale100x.ai](https://www.linkedin.com/jobs/view/4504706220)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504706220](https://www.linkedin.com/jobs/view/4504706220)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 99. [HR Assistant — Duracool Airconditioning](https://in.indeed.com/viewjob?jk=f980127a5c3b179e)
-- **Why your profile matches**: Matches your target role and skills in End-to-end recruitment, Stakeholder management.
-- **Most important skills required**: End-to-end recruitment, Stakeholder management
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://in.indeed.com/viewjob?jk=f980127a5c3b179e](https://in.indeed.com/viewjob?jk=f980127a5c3b179e)
-- **Concerns**: None identified
-- **Job Description Summary**: **JOB DESCRIPTION**
-
-**HR Support- TA & Operations**
-
-**Location:** Andheri East, Mumbai  
-**Working Days:** 6 Days a Week (2nd & 4th Saturday Half Day)
-
-**Experience:** 0-2yrs
-
-**About the Role**
-
-We are looking for a proactive Talent Acquisition Specialist to manage end-to-end recruitment across technical, non-technical, corporate, and managerial...
-
-### 100. [Walk In - Executive Talent Acquisition (Male only) — MALABAR GOLD & DIAMONDS](https://www.naukri.com/job-listings-walk-in-executive-talent-acquisition-male-only-malabar-gold-diamonds-mumbai-1-to-5-years-021126003768)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-walk-in-executive-talent-acquisition-male-only-malabar-gold-diamonds-mumbai-1-to-5-years-021126003768](https://www.naukri.com/job-listings-walk-in-executive-talent-acquisition-male-only-malabar-gold-diamonds-mumbai-1-to-5-years-021126003768)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 101. [Talent Acquisition Executive — Wunderbar Kids](https://www.naukri.com/job-listings-talent-acquisition-executive-wunderbar-kids-mumbai-1-to-3-years-261226003380)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-talent-acquisition-executive-wunderbar-kids-mumbai-1-to-3-years-261226003380](https://www.naukri.com/job-listings-talent-acquisition-executive-wunderbar-kids-mumbai-1-to-3-years-261226003380)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-human-resource-executive-olyx-global-hr-hyderabad-4-to-9-years-261226006879](https://www.naukri.com/job-listings-senior-human-resource-executive-olyx-global-hr-hyderabad-4-to-9-years-261226006879)
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 102. [Human Resource Recruiter — Vrinda Global](https://www.naukri.com/job-listings-human-resource-recruiter-vrinda-global-mumbai-1-to-3-years-261226002964)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-human-resource-recruiter-vrinda-global-mumbai-1-to-3-years-261226002964](https://www.naukri.com/job-listings-human-resource-recruiter-vrinda-global-mumbai-1-to-3-years-261226002964)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 103. [Human Resource Recruiter — PES Hr Services](https://www.naukri.com/job-listings-human-resource-recruiter-pes-hr-services-navi-mumbai-0-to-1-years-291026025745)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-human-resource-recruiter-pes-hr-services-navi-mumbai-0-to-1-years-291026025745](https://www.naukri.com/job-listings-human-resource-recruiter-pes-hr-services-navi-mumbai-0-to-1-years-291026025745)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 104. [Hiring Now  HR Recruiter | Female Candidates Only | Hyderabad|| — Axis Services](https://www.naukri.com/job-listings-hiring-now-hr-recruiter-female-candidates-only-hyderabad-axis-services-hyderabad-0-to-2-years-261226002595)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-hiring-now-hr-recruiter-female-candidates-only-hyderabad-axis-services-hyderabad-0-to-2-years-261226002595](https://www.naukri.com/job-listings-hiring-now-hr-recruiter-female-candidates-only-hyderabad-axis-services-hyderabad-0-to-2-years-261226002595)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 105. [US IT Recruitment Specialist (30 Days Internship) Night Shifts — Vcloud Technologies Investment](https://www.naukri.com/job-listings-us-it-recruitment-specialist-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000127)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-25)
-- **Direct application URL**: [https://www.naukri.com/job-listings-us-it-recruitment-specialist-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000127](https://www.naukri.com/job-listings-us-it-recruitment-specialist-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000127)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 106. [Talent Acquisition Intern — Dr Reddys Foundation (DRF)](https://www.naukri.com/job-listings-talent-acquisition-intern-dr-reddys-foundation-drf-hyderabad-0-to-1-years-261226000043)
+### 75. [Talent Acquisition Intern — Dr Reddys Foundation (DRF)](https://www.naukri.com/job-listings-talent-acquisition-intern-dr-reddys-foundation-drf-hyderabad-0-to-1-years-261226000043)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -1412,34 +1055,43 @@ We are looking for a proactive Talent Acquisition Specialist to manage end-to-en
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 107. [Information Technology Recruiter — Avantez services india pvt ltd](https://www.linkedin.com/jobs/view/4504293972)
+### 76. [Talent Acquisition Partner — Peloton Consulting Group](https://www.linkedin.com/jobs/view/4498863684)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504293972](https://www.linkedin.com/jobs/view/4504293972)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4498863684](https://www.linkedin.com/jobs/view/4498863684)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 108. [Senior Services Support Associate - Talent Acquisition - Business Recruiting Coordination - Hyderabad — Deloitte](https://www.linkedin.com/jobs/view/4463822991)
+### 77. [Recruitment Manager — GLOBAL PLACEMENTS](https://www.linkedin.com/jobs/view/4505502967)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4463822991](https://www.linkedin.com/jobs/view/4463822991)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505502967](https://www.linkedin.com/jobs/view/4505502967)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 109. [Human Resources Manager — Sampangi Group](https://www.linkedin.com/jobs/view/4505274853)
+### 78. [Recruitment Specialist — GLOBAL PLACEMENTS](https://www.linkedin.com/jobs/view/4505514446)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505274853](https://www.linkedin.com/jobs/view/4505274853)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505514446](https://www.linkedin.com/jobs/view/4505514446)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 110. [Senior Executive Human Resources — Flow Interio Private Limited](https://www.linkedin.com/jobs/view/4499349128)
+### 79. [Human Resources Intern — GLOBAL PLACEMENTS](https://www.linkedin.com/jobs/view/4505521152)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505521152](https://www.linkedin.com/jobs/view/4505521152)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 80. [Senior Executive Human Resources — Flow Interio Private Limited](https://www.linkedin.com/jobs/view/4499349128)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -1448,322 +1100,367 @@ We are looking for a proactive Talent Acquisition Specialist to manage end-to-en
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 111. [US IT Staffing Recruiter (30 Days Internship) Night Shifts — Vcloud Technologies Investment](https://www.naukri.com/job-listings-us-it-staffing-recruiter-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000124)
+### 81. [Client Account Manager — Runmap Infotech Private Ltd.](https://www.linkedin.com/jobs/view/4506619383)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-25)
-- **Direct application URL**: [https://www.naukri.com/job-listings-us-it-staffing-recruiter-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000124](https://www.naukri.com/job-listings-us-it-staffing-recruiter-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000124)
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4506619383](https://www.linkedin.com/jobs/view/4506619383)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 112. [Technology Recruiter at Jobot - Work 100% Remote! — Jobot](https://www.linkedin.com/jobs/view/4504705001)
+### 82. [Oracle HCM Technical - Manager — PwC Acceleration Center India](https://www.linkedin.com/jobs/view/4471761185)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504705001](https://www.linkedin.com/jobs/view/4504705001)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4471761185](https://www.linkedin.com/jobs/view/4471761185)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 113. [Recruiter Tech (m/w/d) · 180° · 100 % Remote — Recruitment Circle](https://www.linkedin.com/jobs/view/4500121133)
+### 83. [Assistant Manager, Tech Services (Procurement) — LSEG](https://www.linkedin.com/jobs/view/4481393259)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4500121133](https://www.linkedin.com/jobs/view/4500121133)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4481393259](https://www.linkedin.com/jobs/view/4481393259)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 114. [Sales Headhunter (Remote, Porto Alegre) — Blacksmith Agency](https://www.linkedin.com/jobs/view/4506365424)
+### 84. [Sales Headhunter (Remote, Sao Paulo) — Blacksmith Agency](https://www.linkedin.com/jobs/view/4506616305)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-25)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4506365424](https://www.linkedin.com/jobs/view/4506365424)
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4506616305](https://www.linkedin.com/jobs/view/4506616305)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 115. [Talent Acquisition Partner, Sales (Remote, Guayaquil) — Blacksmith Agency](https://www.linkedin.com/jobs/view/4506371369)
+### 85. [Sales Job - Insurance Agency Manager — Xwell Human Resource](https://www.naukri.com/job-listings-sales-insurance-agency-manager-xwell-human-resource-noida-ahmedabad-gurugram-delhi-ncr-vadodara-mumbai-all-areas-3-to-8-years-271226003157)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-25)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4506371369](https://www.linkedin.com/jobs/view/4506371369)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-sales-insurance-agency-manager-xwell-human-resource-noida-ahmedabad-gurugram-delhi-ncr-vadodara-mumbai-all-areas-3-to-8-years-271226003157](https://www.naukri.com/job-listings-sales-insurance-agency-manager-xwell-human-resource-noida-ahmedabad-gurugram-delhi-ncr-vadodara-mumbai-all-areas-3-to-8-years-271226003157)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 86. [Store Manager — Manpowergroup Services India](https://www.naukri.com/job-listings-store-manager-manpowergroup-services-india-pune-mumbai-all-areas-3-to-7-years-271226003151)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-store-manager-manpowergroup-services-india-pune-mumbai-all-areas-3-to-7-years-271226003151](https://www.naukri.com/job-listings-store-manager-manpowergroup-services-india-pune-mumbai-all-areas-3-to-7-years-271226003151)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 87. [Talent Acquisition Manager || Thane — TP](https://www.naukri.com/job-listings-talent-acquisition-manager-thane-tp-thane-navi-mumbai-mumbai-all-areas-4-to-9-years-121126035583)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-talent-acquisition-manager-thane-tp-thane-navi-mumbai-mumbai-all-areas-4-to-9-years-121126035583](https://www.naukri.com/job-listings-talent-acquisition-manager-thane-tp-thane-navi-mumbai-mumbai-all-areas-4-to-9-years-121126035583)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 88. [Assistant Manager - Recruitment || Malad (Mumbai) — TP](https://www.naukri.com/job-listings-assistant-manager-recruitment-malad-mumbai-tp-mumbai-suburban-goregaon-mumbai-all-areas-3-to-6-years-091226000020)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-assistant-manager-recruitment-malad-mumbai-tp-mumbai-suburban-goregaon-mumbai-all-areas-3-to-6-years-091226000020](https://www.naukri.com/job-listings-assistant-manager-recruitment-malad-mumbai-tp-mumbai-suburban-goregaon-mumbai-all-areas-3-to-6-years-091226000020)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 89. [Ayurvedic Doctor — Hindustan Consulting Services India](https://www.naukri.com/job-listings-ayurvedic-doctor-hindustan-consulting-services-india-kochi-kolkata-bhopal-indore-thane-nashik-navi-mumbai-vadodara-thiruvananthapuram-1-to-6-years-271226003063)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-ayurvedic-doctor-hindustan-consulting-services-india-kochi-kolkata-bhopal-indore-thane-nashik-navi-mumbai-vadodara-thiruvananthapuram-1-to-6-years-271226003063](https://www.naukri.com/job-listings-ayurvedic-doctor-hindustan-consulting-services-india-kochi-kolkata-bhopal-indore-thane-nashik-navi-mumbai-vadodara-thiruvananthapuram-1-to-6-years-271226003063)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 90. [Officer - TA — Jaquar & Company](https://www.naukri.com/job-listings-officer-ta-jaquar-and-company-pvt-ltd-gurugram-6-to-11-years-271226002957)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-officer-ta-jaquar-and-company-pvt-ltd-gurugram-6-to-11-years-271226002957](https://www.naukri.com/job-listings-officer-ta-jaquar-and-company-pvt-ltd-gurugram-6-to-11-years-271226002957)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 116. [Freshers APPLY!!! Hiring Business Associate BCOM-BBA-MBA-MCOM — Ascentia Organisation](https://www.naukri.com/job-listings-freshers-apply-hiring-business-associate-bcom-bba-mba-mcom-ascentia-organisation-bengaluru-0-to-2-years-261226008050)
+### 91. [E-Commerce Team Leader & Recruitment Manager — Bhushan](https://www.naukri.com/job-listings-e-commerce-team-leader-recruitment-manager-bhushan-charkhi-dadri-0-to-1-years-271226002884)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-freshers-apply-hiring-business-associate-bcom-bba-mba-mcom-ascentia-organisation-bengaluru-0-to-2-years-261226008050](https://www.naukri.com/job-listings-freshers-apply-hiring-business-associate-bcom-bba-mba-mcom-ascentia-organisation-bengaluru-0-to-2-years-261226008050)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 117. [Walk-in || Mega Walk-In Drive For Customer Service Executive — TP](https://www.naukri.com/job-listings-mega-walk-in-drive-for-customer-service-executive-tp-gurugram-0-to-3-years-261226007833)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-mega-walk-in-drive-for-customer-service-executive-tp-gurugram-0-to-3-years-261226007833](https://www.naukri.com/job-listings-mega-walk-in-drive-for-customer-service-executive-tp-gurugram-0-to-3-years-261226007833)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 118. [Assistant Manager (Aluminum Profile Design) — Steersman Talent Acquisition](https://www.naukri.com/job-listings-assistant-manager-aluminum-profile-design-steersman-talent-acquisition-gurugram-4-to-6-years-010826011462)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-assistant-manager-aluminum-profile-design-steersman-talent-acquisition-gurugram-4-to-6-years-010826011462](https://www.naukri.com/job-listings-assistant-manager-aluminum-profile-design-steersman-talent-acquisition-gurugram-4-to-6-years-010826011462)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 119. [Joint / Deputy Manager ( uPVC Profile Design) — Steersman Talent Acquisition](https://www.naukri.com/job-listings-joint-deputy-manager-upvc-profile-design-steersman-talent-acquisition-noida-gurugram-delhi-ncr-5-to-10-years-310726026095)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-joint-deputy-manager-upvc-profile-design-steersman-talent-acquisition-noida-gurugram-delhi-ncr-5-to-10-years-310726026095](https://www.naukri.com/job-listings-joint-deputy-manager-upvc-profile-design-steersman-talent-acquisition-noida-gurugram-delhi-ncr-5-to-10-years-310726026095)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 120. [Assistant Manager ( uPVC Profile Design) — Steersman Talent Acquisition](https://www.naukri.com/job-listings-assistant-manager-upvc-profile-design-steersman-talent-acquisition-gurugram-4-to-6-years-010826011566)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-assistant-manager-upvc-profile-design-steersman-talent-acquisition-gurugram-4-to-6-years-010826011566](https://www.naukri.com/job-listings-assistant-manager-upvc-profile-design-steersman-talent-acquisition-gurugram-4-to-6-years-010826011566)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 121. [Counter Sales Executive — Independent Recruitment Consultant (freelancer)](https://www.naukri.com/job-listings-counter-sales-executive-independent-recruitment-consultant-freelancer-mumbai-4-to-9-years-261226007831)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-counter-sales-executive-independent-recruitment-consultant-freelancer-mumbai-4-to-9-years-261226007831](https://www.naukri.com/job-listings-counter-sales-executive-independent-recruitment-consultant-freelancer-mumbai-4-to-9-years-261226007831)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 122. [Photographer — Independent Recruitment Consultant (freelancer)](https://www.naukri.com/job-listings-photographer-independent-recruitment-consultant-freelancer-mumbai-2-to-7-years-261226007828)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-photographer-independent-recruitment-consultant-freelancer-mumbai-2-to-7-years-261226007828](https://www.naukri.com/job-listings-photographer-independent-recruitment-consultant-freelancer-mumbai-2-to-7-years-261226007828)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 123. [Business Development Head | Oncology Business Vertical — Talent Corner Hr Services](https://www.naukri.com/job-listings-business-development-head-oncology-business-vertical-talent-corner-hr-services-navi-mumbai-5-to-10-years-261226007690)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-business-development-head-oncology-business-vertical-talent-corner-hr-services-navi-mumbai-5-to-10-years-261226007690](https://www.naukri.com/job-listings-business-development-head-oncology-business-vertical-talent-corner-hr-services-navi-mumbai-5-to-10-years-261226007690)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 124. [Commerce Freshers For Accounts Executive Role — Setplan Consultancy Services](https://www.naukri.com/job-listings-commerce-freshers-for-accounts-executive-role-setplan-consultancy-services-bengaluru-0-to-1-years-101226023695)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-commerce-freshers-for-accounts-executive-role-setplan-consultancy-services-bengaluru-0-to-1-years-101226023695](https://www.naukri.com/job-listings-commerce-freshers-for-accounts-executive-role-setplan-consultancy-services-bengaluru-0-to-1-years-101226023695)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 125. [Deputy General Manager- MEP — KPC Projects](https://www.naukri.com/job-listings-deputy-general-manager-mep-kpc-projects-hyderabad-22-to-30-years-091226056936)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-deputy-general-manager-mep-kpc-projects-hyderabad-22-to-30-years-091226056936](https://www.naukri.com/job-listings-deputy-general-manager-mep-kpc-projects-hyderabad-22-to-30-years-091226056936)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 126. [MBA Freshers For Govt Tender Executive Role with Kannada Proficiency — Setplan Consultancy Services](https://www.naukri.com/job-listings-mba-freshers-for-govt-tender-executive-role-with-kannada-proficiency-setplan-consultancy-services-bengaluru-0-to-1-years-261226007520)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-mba-freshers-for-govt-tender-executive-role-with-kannada-proficiency-setplan-consultancy-services-bengaluru-0-to-1-years-261226007520](https://www.naukri.com/job-listings-mba-freshers-for-govt-tender-executive-role-with-kannada-proficiency-setplan-consultancy-services-bengaluru-0-to-1-years-261226007520)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 127. [Sales Intern with PPO — Growth Hire Partners](https://www.naukri.com/job-listings-sales-intern-with-ppo-growth-hire-partners-bengaluru-0-to-1-years-261226007872)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (Posted today)
-- **Direct application URL**: [https://www.naukri.com/job-listings-sales-intern-with-ppo-growth-hire-partners-bengaluru-0-to-1-years-261226007872](https://www.naukri.com/job-listings-sales-intern-with-ppo-growth-hire-partners-bengaluru-0-to-1-years-261226007872)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 128. [Urgent hiring || Collection Executive || fresher || experienced — Globiva](https://www.naukri.com/job-listings-urgent-hiring-collection-executive-fresher-experienced-globiva-gurugram-0-to-1-years-261226007353)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-urgent-hiring-collection-executive-fresher-experienced-globiva-gurugram-0-to-1-years-261226007353](https://www.naukri.com/job-listings-urgent-hiring-collection-executive-fresher-experienced-globiva-gurugram-0-to-1-years-261226007353)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 129. [Walk-in || Bulk Hiring !! Customer Support Executive || Fresher and experience — Globiva](https://www.naukri.com/job-listings-bulk-hiring-customer-support-executive-fresher-and-experience-globiva-gurugram-0-to-2-years-111226016811)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-bulk-hiring-customer-support-executive-fresher-and-experience-globiva-gurugram-0-to-2-years-111226016811](https://www.naukri.com/job-listings-bulk-hiring-customer-support-executive-fresher-and-experience-globiva-gurugram-0-to-2-years-111226016811)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 130. [Bulk Hiring !! Customer Support Executive || Fresher and experience — Globiva](https://www.naukri.com/job-listings-bulk-hiring-customer-support-executive-fresher-and-experience-globiva-gurugram-0-to-2-years-300926034411)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-bulk-hiring-customer-support-executive-fresher-and-experience-globiva-gurugram-0-to-2-years-300926034411](https://www.naukri.com/job-listings-bulk-hiring-customer-support-executive-fresher-and-experience-globiva-gurugram-0-to-2-years-300926034411)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 131. [Walk-in || Customer Support Executive — Finagle Financial Services](https://www.naukri.com/job-listings-customer-support-executive-finagle-financial-services-gurugram-1-to-2-years-261226006608)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-customer-support-executive-finagle-financial-services-gurugram-1-to-2-years-261226006608](https://www.naukri.com/job-listings-customer-support-executive-finagle-financial-services-gurugram-1-to-2-years-261226006608)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 132. [Manager Talent Acquisition — Career Usher](https://www.naukri.com/job-listings-manager-talent-acquisition-career-usher-gurugram-10-to-13-years-161226034167)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-manager-talent-acquisition-career-usher-gurugram-10-to-13-years-161226034167](https://www.naukri.com/job-listings-manager-talent-acquisition-career-usher-gurugram-10-to-13-years-161226034167)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 133. [Travel Process Associate/ Customer Service/ Jobs in Gurugram | Fresher — Talent City Consultants](https://www.naukri.com/job-listings-travel-process-associate-customer-service-jobs-in-gurugram-fresher-talent-city-consultants-new-delhi-gurugram-delhi-ncr-0-to-1-years-161126023729)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-travel-process-associate-customer-service-jobs-in-gurugram-fresher-talent-city-consultants-new-delhi-gurugram-delhi-ncr-0-to-1-years-161126023729](https://www.naukri.com/job-listings-travel-process-associate-customer-service-jobs-in-gurugram-fresher-talent-city-consultants-new-delhi-gurugram-delhi-ncr-0-to-1-years-161126023729)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 134. [Bulk Hiring !! Fresher and Exp !! Sales Executive !! apply now !! — Globiva](https://www.naukri.com/job-listings-bulk-hiring-fresher-and-exp-sales-executive-apply-now-globiva-gurugram-0-to-3-years-241226024192)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-bulk-hiring-fresher-and-exp-sales-executive-apply-now-globiva-gurugram-0-to-3-years-241226024192](https://www.naukri.com/job-listings-bulk-hiring-fresher-and-exp-sales-executive-apply-now-globiva-gurugram-0-to-3-years-241226024192)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 135. [Hiring For Customer Support Executive || Fresher and experienced — Globiva](https://www.naukri.com/job-listings-hiring-for-customer-support-executive-fresher-and-experienced-globiva-gurugram-0-to-3-years-040926015005)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-hiring-for-customer-support-executive-fresher-and-experienced-globiva-gurugram-0-to-3-years-040926015005](https://www.naukri.com/job-listings-hiring-for-customer-support-executive-fresher-and-experienced-globiva-gurugram-0-to-3-years-040926015005)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 136. [Customer  Support Process | Fresher Can Apply | 25k | Gurgaon — Talent City Consultants](https://www.naukri.com/job-listings-customer-support-process-fresher-can-apply-25k-gurgaon-talent-city-consultants-new-delhi-gurugram-delhi-ncr-0-to-2-years-201126022710)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-customer-support-process-fresher-can-apply-25k-gurgaon-talent-city-consultants-new-delhi-gurugram-delhi-ncr-0-to-2-years-201126022710](https://www.naukri.com/job-listings-customer-support-process-fresher-can-apply-25k-gurgaon-talent-city-consultants-new-delhi-gurugram-delhi-ncr-0-to-2-years-201126022710)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-e-commerce-team-leader-recruitment-manager-bhushan-charkhi-dadri-0-to-1-years-271226002884](https://www.naukri.com/job-listings-e-commerce-team-leader-recruitment-manager-bhushan-charkhi-dadri-0-to-1-years-271226002884)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 137. [Urgent Hiring Fresher | Travel Process | Travel CS | Gurgaon — Talent City Consultants](https://www.naukri.com/job-listings-urgent-hiring-fresher-travel-process-travel-cs-gurgaon-talent-city-consultants-new-delhi-gurugram-delhi-ncr-0-to-2-years-201126016903)
+### 92. [Sales Manager — Jobixo](https://www.naukri.com/job-listings-sales-manager-jobixo-gurugram-4-to-6-years-271226002842)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-sales-manager-jobixo-gurugram-4-to-6-years-271226002842](https://www.naukri.com/job-listings-sales-manager-jobixo-gurugram-4-to-6-years-271226002842)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 93. [Senior SFCC Developer — Epam Systems](https://www.naukri.com/job-listings-senior-sfcc-developer-epam-systems-pune-chennai-gurugram-5-to-8-years-121126034501)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-sfcc-developer-epam-systems-pune-chennai-gurugram-5-to-8-years-121126034501](https://www.naukri.com/job-listings-senior-sfcc-developer-epam-systems-pune-chennai-gurugram-5-to-8-years-121126034501)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 94. [Senior Security Testing Engineer - Penetration Testing — Epam Systems](https://www.naukri.com/job-listings-senior-security-testing-engineer-penetration-testing-epam-systems-pune-gurugram-coimbatore-5-to-10-years-211226024719)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-security-testing-engineer-penetration-testing-epam-systems-pune-gurugram-coimbatore-5-to-10-years-211226024719](https://www.naukri.com/job-listings-senior-security-testing-engineer-penetration-testing-epam-systems-pune-gurugram-coimbatore-5-to-10-years-211226024719)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 95. [Service Delivery Manager — Epam Systems](https://www.naukri.com/job-listings-service-delivery-manager-epam-systems-pune-gurugram-coimbatore-10-to-16-years-041226016157)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-service-delivery-manager-epam-systems-pune-gurugram-coimbatore-10-to-16-years-041226016157](https://www.naukri.com/job-listings-service-delivery-manager-epam-systems-pune-gurugram-coimbatore-10-to-16-years-041226016157)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 96. [Lead Business Analyst - Digital Asset Management — Epam Systems](https://www.naukri.com/job-listings-lead-business-analyst-digital-asset-management-epam-systems-pune-gurugram-coimbatore-8-to-12-years-301126022885)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-business-analyst-digital-asset-management-epam-systems-pune-gurugram-coimbatore-8-to-12-years-301126022885](https://www.naukri.com/job-listings-lead-business-analyst-digital-asset-management-epam-systems-pune-gurugram-coimbatore-8-to-12-years-301126022885)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 97. [Senior Security Systems Engineer - SailPoint + Java — Epam Systems](https://www.naukri.com/job-listings-senior-security-systems-engineer-sailpoint-java-epam-systems-pune-gurugram-coimbatore-5-to-10-years-181226030345)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-security-systems-engineer-sailpoint-java-epam-systems-pune-gurugram-coimbatore-5-to-10-years-181226030345](https://www.naukri.com/job-listings-senior-security-systems-engineer-sailpoint-java-epam-systems-pune-gurugram-coimbatore-5-to-10-years-181226030345)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 98. [Lead/Senior Security System Engineer — Epam Systems](https://www.naukri.com/job-listings-lead-senior-security-system-engineer-epam-systems-chennai-gurugram-coimbatore-10-to-15-years-261026020067)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-senior-security-system-engineer-epam-systems-chennai-gurugram-coimbatore-10-to-15-years-261026020067](https://www.naukri.com/job-listings-lead-senior-security-system-engineer-epam-systems-chennai-gurugram-coimbatore-10-to-15-years-261026020067)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 99. [Consultant Workforce Experience - Learning and Enablement — Epam Systems](https://www.naukri.com/job-listings-consultant-workforce-experience-learning-and-enablement-epam-systems-chennai-gurugram-coimbatore-12-to-18-years-211026016100)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-consultant-workforce-experience-learning-and-enablement-epam-systems-chennai-gurugram-coimbatore-12-to-18-years-211026016100](https://www.naukri.com/job-listings-consultant-workforce-experience-learning-and-enablement-epam-systems-chennai-gurugram-coimbatore-12-to-18-years-211026016100)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 100. [Lead / Senior Software Engineer - Salesforce FSL — Epam Systems](https://www.naukri.com/job-listings-lead-senior-software-engineer-salesforce-fsl-epam-systems-hyderabad-gurugram-bengaluru-7-to-12-years-091226026830)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-senior-software-engineer-salesforce-fsl-epam-systems-hyderabad-gurugram-bengaluru-7-to-12-years-091226026830](https://www.naukri.com/job-listings-lead-senior-software-engineer-salesforce-fsl-epam-systems-hyderabad-gurugram-bengaluru-7-to-12-years-091226026830)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 101. [DevOps-SRE Technology Consultant — Epam Systems](https://www.naukri.com/job-listings-devops-sre-technology-consultant-epam-systems-pune-gurugram-coimbatore-20-to-25-years-161026025366)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-devops-sre-technology-consultant-epam-systems-pune-gurugram-coimbatore-20-to-25-years-161026025366](https://www.naukri.com/job-listings-devops-sre-technology-consultant-epam-systems-pune-gurugram-coimbatore-20-to-25-years-161026025366)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 102. [Lead AI Solution Engineer — Epam Systems](https://www.naukri.com/job-listings-lead-ai-solution-engineer-epam-systems-pune-gurugram-coimbatore-8-to-13-years-101226020678)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-ai-solution-engineer-epam-systems-pune-gurugram-coimbatore-8-to-13-years-101226020678](https://www.naukri.com/job-listings-lead-ai-solution-engineer-epam-systems-pune-gurugram-coimbatore-8-to-13-years-101226020678)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 103. [Senior Software Engineer - BRAZE — Epam Systems](https://www.naukri.com/job-listings-senior-software-engineer-braze-epam-systems-pune-gurugram-coimbatore-4-to-9-years-211226023801)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-software-engineer-braze-epam-systems-pune-gurugram-coimbatore-4-to-9-years-211226023801](https://www.naukri.com/job-listings-senior-software-engineer-braze-epam-systems-pune-gurugram-coimbatore-4-to-9-years-211226023801)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 104. [Senior Supply Chain Consultant — Epam Systems](https://www.naukri.com/job-listings-senior-supply-chain-consultant-epam-systems-pune-gurugram-coimbatore-17-to-21-years-201126028943)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-supply-chain-consultant-epam-systems-pune-gurugram-coimbatore-17-to-21-years-201126028943](https://www.naukri.com/job-listings-senior-supply-chain-consultant-epam-systems-pune-gurugram-coimbatore-17-to-21-years-201126028943)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 105. [Security Architect - Agent Identity Management — Epam Systems](https://www.naukri.com/job-listings-security-architect-agent-identity-management-epam-systems-pune-gurugram-coimbatore-10-to-15-years-181226030418)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-security-architect-agent-identity-management-epam-systems-pune-gurugram-coimbatore-10-to-15-years-181226030418](https://www.naukri.com/job-listings-security-architect-agent-identity-management-epam-systems-pune-gurugram-coimbatore-10-to-15-years-181226030418)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 106. [Lead Engineer - Neutronics — Epam Systems](https://www.naukri.com/job-listings-lead-engineer-neutronics-epam-systems-pune-gurugram-coimbatore-8-to-13-years-221226032015)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-engineer-neutronics-epam-systems-pune-gurugram-coimbatore-8-to-13-years-221226032015](https://www.naukri.com/job-listings-lead-engineer-neutronics-epam-systems-pune-gurugram-coimbatore-8-to-13-years-221226032015)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 107. [Lead Generative AI Developer with AWS — Epam Systems](https://www.naukri.com/job-listings-lead-generative-ai-developer-with-aws-epam-systems-pune-gurugram-coimbatore-10-to-15-years-231226030604)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-generative-ai-developer-with-aws-epam-systems-pune-gurugram-coimbatore-10-to-15-years-231226030604](https://www.naukri.com/job-listings-lead-generative-ai-developer-with-aws-epam-systems-pune-gurugram-coimbatore-10-to-15-years-231226030604)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 108. [Lead/Senior Software Engineering - Camunda & Java — Epam Systems](https://www.naukri.com/job-listings-lead-senior-software-engineering-camunda-java-epam-systems-pune-gurugram-coimbatore-5-to-10-years-171226021997)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-senior-software-engineering-camunda-java-epam-systems-pune-gurugram-coimbatore-5-to-10-years-171226021997](https://www.naukri.com/job-listings-lead-senior-software-engineering-camunda-java-epam-systems-pune-gurugram-coimbatore-5-to-10-years-171226021997)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 109. [Lead Forward Deployed Engineer - GCP — Epam Systems](https://www.naukri.com/job-listings-lead-forward-deployed-engineer-gcp-epam-systems-pune-gurugram-coimbatore-8-to-13-years-111126034285)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-forward-deployed-engineer-gcp-epam-systems-pune-gurugram-coimbatore-8-to-13-years-111126034285](https://www.naukri.com/job-listings-lead-forward-deployed-engineer-gcp-epam-systems-pune-gurugram-coimbatore-8-to-13-years-111126034285)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 110. [Practice Leader - AI-Native Security Managed Services — Epam Systems](https://www.naukri.com/job-listings-practice-leader-ai-native-security-managed-services-epam-systems-pune-gurugram-coimbatore-20-to-25-years-241226013699)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-practice-leader-ai-native-security-managed-services-epam-systems-pune-gurugram-coimbatore-20-to-25-years-241226013699](https://www.naukri.com/job-listings-practice-leader-ai-native-security-managed-services-epam-systems-pune-gurugram-coimbatore-20-to-25-years-241226013699)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 111. [Business Consulting Manufacturing — Epam Systems](https://www.naukri.com/job-listings-business-consulting-manufacturing-epam-systems-pune-gurugram-coimbatore-13-to-19-years-071226032822)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-business-consulting-manufacturing-epam-systems-pune-gurugram-coimbatore-13-to-19-years-071226032822](https://www.naukri.com/job-listings-business-consulting-manufacturing-epam-systems-pune-gurugram-coimbatore-13-to-19-years-071226032822)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 112. [Senior Software Engineer - Boomi Integration Developer — Epam Systems](https://www.naukri.com/job-listings-senior-software-engineer-boomi-integration-developer-epam-systems-chennai-gurugram-coimbatore-5-to-10-years-171226028406)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-software-engineer-boomi-integration-developer-epam-systems-chennai-gurugram-coimbatore-5-to-10-years-171226028406](https://www.naukri.com/job-listings-senior-software-engineer-boomi-integration-developer-epam-systems-chennai-gurugram-coimbatore-5-to-10-years-171226028406)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 113. [Google Workspace Architect — Epam Systems](https://www.naukri.com/job-listings-google-workspace-architect-epam-systems-pune-gurugram-coimbatore-11-to-17-years-081226050463)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-google-workspace-architect-epam-systems-pune-gurugram-coimbatore-11-to-17-years-081226050463](https://www.naukri.com/job-listings-google-workspace-architect-epam-systems-pune-gurugram-coimbatore-11-to-17-years-081226050463)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 114. [Business Consulting - Supply Chain Management — Epam Systems](https://www.naukri.com/job-listings-business-consulting-supply-chain-management-epam-systems-pune-gurugram-coimbatore-13-to-18-years-201126016957)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-business-consulting-supply-chain-management-epam-systems-pune-gurugram-coimbatore-13-to-18-years-201126016957](https://www.naukri.com/job-listings-business-consulting-supply-chain-management-epam-systems-pune-gurugram-coimbatore-13-to-18-years-201126016957)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 115. [Lead Business Analyst - Capital Markets Credit Risk — Epam Systems](https://www.naukri.com/job-listings-lead-business-analyst-capital-markets-credit-risk-epam-systems-gurugram-bengaluru-10-to-15-years-021226047746)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-business-analyst-capital-markets-credit-risk-epam-systems-gurugram-bengaluru-10-to-15-years-021226047746](https://www.naukri.com/job-listings-lead-business-analyst-capital-markets-credit-risk-epam-systems-gurugram-bengaluru-10-to-15-years-021226047746)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 116. [Senior Security Architect — Epam Systems](https://www.naukri.com/job-listings-senior-security-architect-epam-systems-chennai-gurugram-coimbatore-12-to-20-years-261026020990)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-security-architect-epam-systems-chennai-gurugram-coimbatore-12-to-20-years-261026020990](https://www.naukri.com/job-listings-senior-security-architect-epam-systems-chennai-gurugram-coimbatore-12-to-20-years-261026020990)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 117. [Lead Software Engineer - BRAZE — Epam Systems](https://www.naukri.com/job-listings-lead-software-engineer-braze-epam-systems-pune-gurugram-coimbatore-8-to-13-years-211226023787)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-software-engineer-braze-epam-systems-pune-gurugram-coimbatore-8-to-13-years-211226023787](https://www.naukri.com/job-listings-lead-software-engineer-braze-epam-systems-pune-gurugram-coimbatore-8-to-13-years-211226023787)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 118. [AI Native Forward Deployed Engineer — Epam Systems](https://www.naukri.com/job-listings-ai-native-forward-deployed-engineer-epam-systems-pune-chennai-gurugram-6-to-11-years-241226022371)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-ai-native-forward-deployed-engineer-epam-systems-pune-chennai-gurugram-6-to-11-years-241226022371](https://www.naukri.com/job-listings-ai-native-forward-deployed-engineer-epam-systems-pune-chennai-gurugram-6-to-11-years-241226022371)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 119. [Senior Functional Consultant - Content Authoring — Epam Systems](https://www.naukri.com/job-listings-senior-functional-consultant-content-authoring-epam-systems-pune-gurugram-coimbatore-7-to-8-years-201126015857)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-functional-consultant-content-authoring-epam-systems-pune-gurugram-coimbatore-7-to-8-years-201126015857](https://www.naukri.com/job-listings-senior-functional-consultant-content-authoring-epam-systems-pune-gurugram-coimbatore-7-to-8-years-201126015857)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 120. [Hospitality Export Head (From 5 star hotels only) — Beyond Border Consultants](https://www.linkedin.com/jobs/view/4505292742)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-urgent-hiring-fresher-travel-process-travel-cs-gurgaon-talent-city-consultants-new-delhi-gurugram-delhi-ncr-0-to-2-years-201126016903](https://www.naukri.com/job-listings-urgent-hiring-fresher-travel-process-travel-cs-gurgaon-talent-city-consultants-new-delhi-gurugram-delhi-ncr-0-to-2-years-201126016903)
-- **Concerns**: None identified
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505292742](https://www.linkedin.com/jobs/view/4505292742)
+- **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 138. [Hiring ! Hiring!  Experience- Customer Support — Globiva](https://www.naukri.com/job-listings-hiring-hiring-experience-customer-support-globiva-gurugram-delhi-ncr-1-to-2-years-050326006766)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-hiring-hiring-experience-customer-support-globiva-gurugram-delhi-ncr-1-to-2-years-050326006766](https://www.naukri.com/job-listings-hiring-hiring-experience-customer-support-globiva-gurugram-delhi-ncr-1-to-2-years-050326006766)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 139. [Bulk Hiring !! Customer Support Executive || Experience and fresher || — Globiva](https://www.naukri.com/job-listings-bulk-hiring-customer-support-executive-experience-and-fresher-globiva-new-delhi-gurugram-0-to-3-years-031026008755)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-bulk-hiring-customer-support-executive-experience-and-fresher-globiva-new-delhi-gurugram-0-to-3-years-031026008755](https://www.naukri.com/job-listings-bulk-hiring-customer-support-executive-experience-and-fresher-globiva-new-delhi-gurugram-0-to-3-years-031026008755)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 140. [Apply Fresher and experienced || Immediate Hiring- Sales Ans customer — Globiva](https://www.naukri.com/job-listings-apply-fresher-and-experienced-immediate-hiring-sales-ans-customer-globiva-gurugram-0-to-2-years-020726011796)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-apply-fresher-and-experienced-immediate-hiring-sales-ans-customer-globiva-gurugram-0-to-2-years-020726011796](https://www.naukri.com/job-listings-apply-fresher-and-experienced-immediate-hiring-sales-ans-customer-globiva-gurugram-0-to-2-years-020726011796)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 141. [Hiring Sales Executive - Immediate Joiner| — Globiva](https://www.naukri.com/job-listings-hiring-sales-executive-immediate-joiner-globiva-new-delhi-gurugram-delhi-ncr-0-to-3-years-260326020711)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-hiring-sales-executive-immediate-joiner-globiva-new-delhi-gurugram-delhi-ncr-0-to-3-years-260326020711](https://www.naukri.com/job-listings-hiring-sales-executive-immediate-joiner-globiva-new-delhi-gurugram-delhi-ncr-0-to-3-years-260326020711)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 142. [Walk-in || Bulk Hiring || Apply now !! Fresher and Exp !!Sales Executive !! — Globiva](https://www.naukri.com/job-listings-bulk-hiring-apply-now-fresher-and-exp-sales-executive-globiva-new-delhi-gurugram-0-to-3-years-031226025069)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-bulk-hiring-apply-now-fresher-and-exp-sales-executive-globiva-new-delhi-gurugram-0-to-3-years-031226025069](https://www.naukri.com/job-listings-bulk-hiring-apply-now-fresher-and-exp-sales-executive-globiva-new-delhi-gurugram-0-to-3-years-031226025069)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 143. [Sales executive- Fresher and Experienced || Immediate Joiner — Globiva](https://www.naukri.com/job-listings-sales-executive-fresher-and-experienced-immediate-joiner-globiva-new-delhi-gurugram-delhi-ncr-0-to-1-years-050326011751)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-sales-executive-fresher-and-experienced-immediate-joiner-globiva-new-delhi-gurugram-delhi-ncr-0-to-1-years-050326011751](https://www.naukri.com/job-listings-sales-executive-fresher-and-experienced-immediate-joiner-globiva-new-delhi-gurugram-delhi-ncr-0-to-1-years-050326011751)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 144. [Business Development Manager-DaaS & Leasing Solution — Seacross Recruitment Services](https://www.naukri.com/job-listings-business-development-manager-daas-leasing-solution-seacross-recruitment-services-noida-gurugram-delhi-ncr-10-to-20-years-261226004578)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-business-development-manager-daas-leasing-solution-seacross-recruitment-services-noida-gurugram-delhi-ncr-10-to-20-years-261226004578](https://www.naukri.com/job-listings-business-development-manager-daas-leasing-solution-seacross-recruitment-services-noida-gurugram-delhi-ncr-10-to-20-years-261226004578)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 145. [Chief Manager HR/AVP HR — Bajaj Capital](https://www.naukri.com/job-listings-chief-manager-hr-avp-hr-bajaj-capital-gurugram-delhi-ncr-5-to-9-years-181226016580)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-chief-manager-hr-avp-hr-bajaj-capital-gurugram-delhi-ncr-5-to-9-years-181226016580](https://www.naukri.com/job-listings-chief-manager-hr-avp-hr-bajaj-capital-gurugram-delhi-ncr-5-to-9-years-181226016580)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 146. [Regional Manager – Corporate Relations — Edunet Foundation](https://www.linkedin.com/jobs/view/4506390670)
+### 121. [Regional Manager – Corporate Relations — Edunet Foundation](https://www.linkedin.com/jobs/view/4506390670)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -1772,223 +1469,349 @@ We are looking for a proactive Talent Acquisition Specialist to manage end-to-en
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 147. [We are Hiring Freshers — Creative Solutions](https://www.naukri.com/job-listings-we-are-hiring-freshers-creative-solutions-bengaluru-0-to-0-years-261226007724)
+### 122. [Quality Solution Architect — Epam Systems](https://www.naukri.com/job-listings-quality-solution-architect-epam-systems-hyderabad-chennai-bengaluru-12-to-19-years-040926016754)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-we-are-hiring-freshers-creative-solutions-bengaluru-0-to-0-years-261226007724](https://www.naukri.com/job-listings-we-are-hiring-freshers-creative-solutions-bengaluru-0-to-0-years-261226007724)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 148. [Paediatrics-Assocaiate/Professor — Softline Recruitment Solutions](https://www.naukri.com/job-listings-paediatrics-assocaiate-professor-softline-recruitment-solutions-hyderabad-chennai-bengaluru-2-to-7-years-261226007507)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-paediatrics-assocaiate-professor-softline-recruitment-solutions-hyderabad-chennai-bengaluru-2-to-7-years-261226007507](https://www.naukri.com/job-listings-paediatrics-assocaiate-professor-softline-recruitment-solutions-hyderabad-chennai-bengaluru-2-to-7-years-261226007507)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 149. [Relationship Manager - Bangalore South & East — Profex Tech](https://www.naukri.com/job-listings-relationship-manager-bangalore-south-east-profex-tech-bengaluru-0-to-5-years-261226003719)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-relationship-manager-bangalore-south-east-profex-tech-bengaluru-0-to-5-years-261226003719](https://www.naukri.com/job-listings-relationship-manager-bangalore-south-east-profex-tech-bengaluru-0-to-5-years-261226003719)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 150. [Payment Controls - Delivery Manager — Centre For Recruitment & Selection](https://www.naukri.com/job-listings-controls-delivery-manager-centre-for-recruitment-selection-hyderabad-pune-bengaluru-10-to-20-years-261226007422)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-controls-delivery-manager-centre-for-recruitment-selection-hyderabad-pune-bengaluru-10-to-20-years-261226007422](https://www.naukri.com/job-listings-controls-delivery-manager-centre-for-recruitment-selection-hyderabad-pune-bengaluru-10-to-20-years-261226007422)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-quality-solution-architect-epam-systems-hyderabad-chennai-bengaluru-12-to-19-years-040926016754](https://www.naukri.com/job-listings-quality-solution-architect-epam-systems-hyderabad-chennai-bengaluru-12-to-19-years-040926016754)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 151. [ISO (GISO) Business Analyst — Centre For Recruitment & Selection](https://www.naukri.com/job-listings-iso-giso-business-analyst-centre-for-recruitment-selection-hyderabad-pune-bengaluru-10-to-20-years-261226007370)
+### 123. [Senior Python Software Engineer - R/Shiny — Epam Systems](https://www.naukri.com/job-listings-senior-python-software-engineer-r-shiny-epam-systems-bengaluru-5-to-10-years-181226019626)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-iso-giso-business-analyst-centre-for-recruitment-selection-hyderabad-pune-bengaluru-10-to-20-years-261226007370](https://www.naukri.com/job-listings-iso-giso-business-analyst-centre-for-recruitment-selection-hyderabad-pune-bengaluru-10-to-20-years-261226007370)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-python-software-engineer-r-shiny-epam-systems-bengaluru-5-to-10-years-181226019626](https://www.naukri.com/job-listings-senior-python-software-engineer-r-shiny-epam-systems-bengaluru-5-to-10-years-181226019626)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 152. [International Support Executive - Freshers Welcome — JobShop](https://www.naukri.com/job-listings-international-support-executive-freshers-welcome-jobshop-bengaluru-0-to-5-years-261226007345)
+### 124. [Solution Architect – Python with GenAI — Epam Systems](https://www.naukri.com/job-listings-solution-architect-python-with-genai-epam-systems-hyderabad-bengaluru-9-to-14-years-040926017220)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-international-support-executive-freshers-welcome-jobshop-bengaluru-0-to-5-years-261226007345](https://www.naukri.com/job-listings-international-support-executive-freshers-welcome-jobshop-bengaluru-0-to-5-years-261226007345)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 153. [Customer Service Associate - 200+ Openings | BPO — JobShop](https://www.naukri.com/job-listings-customer-service-associate-200-openings-bpo-jobshop-bengaluru-0-to-5-years-261226007308)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-customer-service-associate-200-openings-bpo-jobshop-bengaluru-0-to-5-years-261226007308](https://www.naukri.com/job-listings-customer-service-associate-200-openings-bpo-jobshop-bengaluru-0-to-5-years-261226007308)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 154. [Join Our Team | UK Voice Process | Unlimited Earning Potential — JobShop](https://www.naukri.com/job-listings-join-our-team-uk-voice-process-unlimited-earning-potential-jobshop-bengaluru-0-to-5-years-261226007278)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-join-our-team-uk-voice-process-unlimited-earning-potential-jobshop-bengaluru-0-to-5-years-261226007278](https://www.naukri.com/job-listings-join-our-team-uk-voice-process-unlimited-earning-potential-jobshop-bengaluru-0-to-5-years-261226007278)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 155. [Good  Communication Skills Required || Crazy Incentives || UK Shift — JobShop](https://www.naukri.com/job-listings-good-communication-skills-required-crazy-incentives-uk-shift-jobshop-bengaluru-0-to-5-years-261226007183)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-good-communication-skills-required-crazy-incentives-uk-shift-jobshop-bengaluru-0-to-5-years-261226007183](https://www.naukri.com/job-listings-good-communication-skills-required-crazy-incentives-uk-shift-jobshop-bengaluru-0-to-5-years-261226007183)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 156. [Designer — Eleven Eleven Ind Culinarium](https://www.naukri.com/job-listings-designer-eleven-eleven-ind-culinarium-bengaluru-0-to-2-years-261226007111)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-designer-eleven-eleven-ind-culinarium-bengaluru-0-to-2-years-261226007111](https://www.naukri.com/job-listings-designer-eleven-eleven-ind-culinarium-bengaluru-0-to-2-years-261226007111)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 157. [Freshers APPLY!!! Hiring Business Associate IN Marketing Domain!!!!! — Ascentia Organisation](https://www.naukri.com/job-listings-freshers-apply-hiring-business-associate-in-marketing-domain-ascentia-organisation-bengaluru-0-to-3-years-261226007012)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-freshers-apply-hiring-business-associate-in-marketing-domain-ascentia-organisation-bengaluru-0-to-3-years-261226007012](https://www.naukri.com/job-listings-freshers-apply-hiring-business-associate-in-marketing-domain-ascentia-organisation-bengaluru-0-to-3-years-261226007012)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 158. [Area Sales Manager — NoBroker](https://www.naukri.com/job-listings-area-sales-manager-nobroker-pune-chennai-bengaluru-2-to-5-years-051226015688)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-area-sales-manager-nobroker-pune-chennai-bengaluru-2-to-5-years-051226015688](https://www.naukri.com/job-listings-area-sales-manager-nobroker-pune-chennai-bengaluru-2-to-5-years-051226015688)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 159. [Corporate Sales Manager — Career Catch Solutions Chennai](https://www.naukri.com/job-listings-corporate-sales-manager-career-catch-solutions-chennai-bengaluru-0-to-4-years-261226006746)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-corporate-sales-manager-career-catch-solutions-chennai-bengaluru-0-to-4-years-261226006746](https://www.naukri.com/job-listings-corporate-sales-manager-career-catch-solutions-chennai-bengaluru-0-to-4-years-261226006746)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 160. [Software Engineer — Movate Technologies](https://www.naukri.com/job-listings-software-engineer-movate-technologies-hyderabad-chennai-bengaluru-0-to-0-years-261226006596)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-software-engineer-movate-technologies-hyderabad-chennai-bengaluru-0-to-0-years-261226006596](https://www.naukri.com/job-listings-software-engineer-movate-technologies-hyderabad-chennai-bengaluru-0-to-0-years-261226006596)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 161. [Walk-in || Health Manager | Hospital Sales — Hirepage Solutions Hyderabad](https://www.naukri.com/job-listings-health-manager-hospital-sales-hirepage-solutions-hyderabad-mysuru-bengaluru-1-to-3-years-261226006370)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-health-manager-hospital-sales-hirepage-solutions-hyderabad-mysuru-bengaluru-1-to-3-years-261226006370](https://www.naukri.com/job-listings-health-manager-hospital-sales-hirepage-solutions-hyderabad-mysuru-bengaluru-1-to-3-years-261226006370)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-solution-architect-python-with-genai-epam-systems-hyderabad-bengaluru-9-to-14-years-040926017220](https://www.naukri.com/job-listings-solution-architect-python-with-genai-epam-systems-hyderabad-bengaluru-9-to-14-years-040926017220)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 162. [Hiring For US Recruitment Profile !! Salary Upto 6lpa — Ishmeet Consultant](https://www.naukri.com/job-listings-hiring-for-us-recruitment-profile-salary-upto-6lpa-ishmeet-consultant-hyderabad-chennai-bengaluru-1-to-6-years-151226036107)
+### 125. [Lead Systems Engineer - Data DevOps/MLOps — Epam Systems](https://www.naukri.com/job-listings-lead-systems-engineer-data-devops-mlops-epam-systems-chennai-coimbatore-bengaluru-8-to-12-years-040926017805)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-systems-engineer-data-devops-mlops-epam-systems-chennai-coimbatore-bengaluru-8-to-12-years-040926017805](https://www.naukri.com/job-listings-lead-systems-engineer-data-devops-mlops-epam-systems-chennai-coimbatore-bengaluru-8-to-12-years-040926017805)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 126. [Senior Data Software Engineer — Epam Systems](https://www.naukri.com/job-listings-senior-data-software-engineer-epam-systems-hyderabad-pune-bengaluru-5-to-8-years-040926017992)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-data-software-engineer-epam-systems-hyderabad-pune-bengaluru-5-to-8-years-040926017992](https://www.naukri.com/job-listings-senior-data-software-engineer-epam-systems-hyderabad-pune-bengaluru-5-to-8-years-040926017992)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 127. [Senior Systems Engineer - Microsoft Azure with Gen AI — Epam Systems](https://www.naukri.com/job-listings-senior-systems-engineer-microsoft-azure-with-gen-ai-epam-systems-hyderabad-chennai-bengaluru-5-to-8-years-040926017295)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-systems-engineer-microsoft-azure-with-gen-ai-epam-systems-hyderabad-chennai-bengaluru-5-to-8-years-040926017295](https://www.naukri.com/job-listings-senior-systems-engineer-microsoft-azure-with-gen-ai-epam-systems-hyderabad-chennai-bengaluru-5-to-8-years-040926017295)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 128. [Lead Data Modeler — Epam Systems](https://www.naukri.com/job-listings-lead-data-modeler-epam-systems-hyderabad-chennai-bengaluru-7-to-12-years-040926017859)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-data-modeler-epam-systems-hyderabad-chennai-bengaluru-7-to-12-years-040926017859](https://www.naukri.com/job-listings-lead-data-modeler-epam-systems-hyderabad-chennai-bengaluru-7-to-12-years-040926017859)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 129. [Senior Software Engineer - Salesforce Primary Cloud — Epam Systems](https://www.naukri.com/job-listings-senior-software-engineer-salesforce-primary-cloud-epam-systems-chennai-jaipur-bengaluru-6-to-9-years-040926018184)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-software-engineer-salesforce-primary-cloud-epam-systems-chennai-jaipur-bengaluru-6-to-9-years-040926018184](https://www.naukri.com/job-listings-senior-software-engineer-salesforce-primary-cloud-epam-systems-chennai-jaipur-bengaluru-6-to-9-years-040926018184)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 130. [Lead Java Developer with GCP (AI/Agentic Workflows) — Epam Systems](https://www.naukri.com/job-listings-lead-java-developer-with-gcp-ai-agentic-workflows-epam-systems-pune-bengaluru-8-to-13-years-181226018446)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-java-developer-with-gcp-ai-agentic-workflows-epam-systems-pune-bengaluru-8-to-13-years-181226018446](https://www.naukri.com/job-listings-lead-java-developer-with-gcp-ai-agentic-workflows-epam-systems-pune-bengaluru-8-to-13-years-181226018446)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 131. [Senior Data Modeler — Epam Systems](https://www.naukri.com/job-listings-senior-data-modeler-epam-systems-hyderabad-chennai-bengaluru-5-to-8-years-040926018164)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-data-modeler-epam-systems-hyderabad-chennai-bengaluru-5-to-8-years-040926018164](https://www.naukri.com/job-listings-senior-data-modeler-epam-systems-hyderabad-chennai-bengaluru-5-to-8-years-040926018164)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 132. [Lead / Senior Pricing Audit Specialist — Epam Systems](https://www.naukri.com/job-listings-lead-senior-pricing-audit-specialist-epam-systems-hyderabad-jaipur-bengaluru-5-to-10-years-181126034068)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-senior-pricing-audit-specialist-epam-systems-hyderabad-jaipur-bengaluru-5-to-10-years-181126034068](https://www.naukri.com/job-listings-lead-senior-pricing-audit-specialist-epam-systems-hyderabad-jaipur-bengaluru-5-to-10-years-181126034068)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 133. [Senior Python Automation Test Engineer with AI — Epam Systems](https://www.naukri.com/job-listings-senior-python-automation-test-engineer-with-ai-epam-systems-hyderabad-chennai-bengaluru-5-to-8-years-040926018148)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-python-automation-test-engineer-with-ai-epam-systems-hyderabad-chennai-bengaluru-5-to-8-years-040926018148](https://www.naukri.com/job-listings-senior-python-automation-test-engineer-with-ai-epam-systems-hyderabad-chennai-bengaluru-5-to-8-years-040926018148)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 134. [Solution Architect / Senior Solution Architect - Java with Any Cloud — Epam Systems](https://www.naukri.com/job-listings-solution-architect-senior-solution-architect-java-with-any-cloud-epam-systems-hyderabad-pune-bengaluru-12-to-20-years-040926018257)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-solution-architect-senior-solution-architect-java-with-any-cloud-epam-systems-hyderabad-pune-bengaluru-12-to-20-years-040926018257](https://www.naukri.com/job-listings-solution-architect-senior-solution-architect-java-with-any-cloud-epam-systems-hyderabad-pune-bengaluru-12-to-20-years-040926018257)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 135. [Senior Java Developer with GCP (AI/Agentic Workflows) — Epam Systems](https://www.naukri.com/job-listings-senior-java-developer-with-gcp-ai-agentic-workflows-epam-systems-pune-bengaluru-5-to-10-years-181226018790)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-java-developer-with-gcp-ai-agentic-workflows-epam-systems-pune-bengaluru-5-to-10-years-181226018790](https://www.naukri.com/job-listings-senior-java-developer-with-gcp-ai-agentic-workflows-epam-systems-pune-bengaluru-5-to-10-years-181226018790)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 136. [Lead Software Engineer - Data — Epam Systems](https://www.naukri.com/job-listings-lead-software-engineer-data-epam-systems-bengaluru-8-to-12-years-040926018440)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-software-engineer-data-epam-systems-bengaluru-8-to-12-years-040926018440](https://www.naukri.com/job-listings-lead-software-engineer-data-epam-systems-bengaluru-8-to-12-years-040926018440)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 137. [Lead Staffing Specialist — Epam Systems](https://www.naukri.com/job-listings-lead-staffing-specialist-epam-systems-hyderabad-chennai-bengaluru-8-to-12-years-040926018448)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-staffing-specialist-epam-systems-hyderabad-chennai-bengaluru-8-to-12-years-040926018448](https://www.naukri.com/job-listings-lead-staffing-specialist-epam-systems-hyderabad-chennai-bengaluru-8-to-12-years-040926018448)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 138. [Lead Software Engineer - Salesforce Primary Cloud — Epam Systems](https://www.naukri.com/job-listings-lead-software-engineer-salesforce-primary-cloud-epam-systems-hyderabad-chennai-bengaluru-8-to-12-years-040926018542)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-software-engineer-salesforce-primary-cloud-epam-systems-hyderabad-chennai-bengaluru-8-to-12-years-040926018542](https://www.naukri.com/job-listings-lead-software-engineer-salesforce-primary-cloud-epam-systems-hyderabad-chennai-bengaluru-8-to-12-years-040926018542)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 139. [Lead Snowflake Data Engineer — Epam Systems](https://www.naukri.com/job-listings-lead-snowflake-data-engineer-epam-systems-hyderabad-pune-bengaluru-8-to-12-years-040926018661)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-snowflake-data-engineer-epam-systems-hyderabad-pune-bengaluru-8-to-12-years-040926018661](https://www.naukri.com/job-listings-lead-snowflake-data-engineer-epam-systems-hyderabad-pune-bengaluru-8-to-12-years-040926018661)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 140. [Solution Architect - MERN — Epam Systems](https://www.naukri.com/job-listings-solution-architect-mern-epam-systems-hyderabad-chennai-bengaluru-10-to-18-years-040926018690)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-solution-architect-mern-epam-systems-hyderabad-chennai-bengaluru-10-to-18-years-040926018690](https://www.naukri.com/job-listings-solution-architect-mern-epam-systems-hyderabad-chennai-bengaluru-10-to-18-years-040926018690)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 141. [Senior Software Engineer - (Java Fullstack Angular) — Epam Systems](https://www.naukri.com/job-listings-senior-software-engineer-java-fullstack-angular-epam-systems-hyderabad-bengaluru-6-to-11-years-040926018636)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-software-engineer-java-fullstack-angular-epam-systems-hyderabad-bengaluru-6-to-11-years-040926018636](https://www.naukri.com/job-listings-senior-software-engineer-java-fullstack-angular-epam-systems-hyderabad-bengaluru-6-to-11-years-040926018636)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 142. [Lead Mobile Automation Test Engineer — Epam Systems](https://www.naukri.com/job-listings-lead-mobile-automation-test-engineer-epam-systems-hyderabad-chennai-bengaluru-9-to-14-years-040926018862)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-mobile-automation-test-engineer-epam-systems-hyderabad-chennai-bengaluru-9-to-14-years-040926018862](https://www.naukri.com/job-listings-lead-mobile-automation-test-engineer-epam-systems-hyderabad-chennai-bengaluru-9-to-14-years-040926018862)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 143. [Senior Software Engineer - Python with GenAI, LLM — Epam Systems](https://www.naukri.com/job-listings-senior-software-engineer-python-with-genai-llm-epam-systems-hyderabad-pune-bengaluru-5-to-8-years-040926018964)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-software-engineer-python-with-genai-llm-epam-systems-hyderabad-pune-bengaluru-5-to-8-years-040926018964](https://www.naukri.com/job-listings-senior-software-engineer-python-with-genai-llm-epam-systems-hyderabad-pune-bengaluru-5-to-8-years-040926018964)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 144. [Sr. Data / Data Solutions Architect - Databricks — Epam Systems](https://www.naukri.com/job-listings-sr-data-data-solutions-architect-databricks-epam-systems-hyderabad-chennai-bengaluru-12-to-22-years-121026013132)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-sr-data-data-solutions-architect-databricks-epam-systems-hyderabad-chennai-bengaluru-12-to-22-years-121026013132](https://www.naukri.com/job-listings-sr-data-data-solutions-architect-databricks-epam-systems-hyderabad-chennai-bengaluru-12-to-22-years-121026013132)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 145. [Lead AI Engineer — Epam Systems](https://www.naukri.com/job-listings-lead-ai-engineer-epam-systems-hyderabad-pune-bengaluru-8-to-12-years-040926019001)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-ai-engineer-epam-systems-hyderabad-pune-bengaluru-8-to-12-years-040926019001](https://www.naukri.com/job-listings-lead-ai-engineer-epam-systems-hyderabad-pune-bengaluru-8-to-12-years-040926019001)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 146. [Lead Palantir Data Software Engineer — Epam Systems](https://www.naukri.com/job-listings-lead-palantir-data-software-engineer-epam-systems-hyderabad-pune-bengaluru-9-to-12-years-040926019106)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-palantir-data-software-engineer-epam-systems-hyderabad-pune-bengaluru-9-to-12-years-040926019106](https://www.naukri.com/job-listings-lead-palantir-data-software-engineer-epam-systems-hyderabad-pune-bengaluru-9-to-12-years-040926019106)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 147. [Director - Delivery Management — Epam Systems](https://www.naukri.com/job-listings-director-delivery-management-epam-systems-hyderabad-chennai-bengaluru-20-to-30-years-040926019049)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-director-delivery-management-epam-systems-hyderabad-chennai-bengaluru-20-to-30-years-040926019049](https://www.naukri.com/job-listings-director-delivery-management-epam-systems-hyderabad-chennai-bengaluru-20-to-30-years-040926019049)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 148. [Senior Palantir Data Software Engineer — Epam Systems](https://www.naukri.com/job-listings-senior-palantir-data-software-engineer-epam-systems-hyderabad-pune-bengaluru-5-to-8-years-040926019177)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-palantir-data-software-engineer-epam-systems-hyderabad-pune-bengaluru-5-to-8-years-040926019177](https://www.naukri.com/job-listings-senior-palantir-data-software-engineer-epam-systems-hyderabad-pune-bengaluru-5-to-8-years-040926019177)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 149. [EDS Supplemental Workforce Lead - India — Black & Veatch](https://www.linkedin.com/jobs/view/4465640619)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-hiring-for-us-recruitment-profile-salary-upto-6lpa-ishmeet-consultant-hyderabad-chennai-bengaluru-1-to-6-years-151226036107](https://www.naukri.com/job-listings-hiring-for-us-recruitment-profile-salary-upto-6lpa-ishmeet-consultant-hyderabad-chennai-bengaluru-1-to-6-years-151226036107)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4465640619](https://www.linkedin.com/jobs/view/4465640619)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 150. [Junior Architect @ Andheri, Mumbai — Talent Corner Hr Services](https://www.naukri.com/job-listings-junior-architect-andheri-mumbai-talent-corner-hr-services-mumbai-suburban-navi-mumbai-mumbai-all-areas-1-to-6-years-120926016192)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-junior-architect-andheri-mumbai-talent-corner-hr-services-mumbai-suburban-navi-mumbai-mumbai-all-areas-1-to-6-years-120926016192](https://www.naukri.com/job-listings-junior-architect-andheri-mumbai-talent-corner-hr-services-mumbai-suburban-navi-mumbai-mumbai-all-areas-1-to-6-years-120926016192)
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 163. [Wanted Doctors and Specialist For Oman — Resolve Itech Corp](https://www.naukri.com/job-listings-wanted-doctors-and-specialist-for-oman-resolve-itech-corp-new-delhi-bengaluru-oman-3-to-7-years-261226005770)
+### 151. [Service Technician (Electronics) For Solar company @ Dombivali, Mumbai — Talent Corner Hr Services](https://www.naukri.com/job-listings-service-technician-electronics-for-solar-company-dombivali-mumbai-talent-corner-hr-services-mumbai-mumbai-suburban-navi-mumbai-1-to-4-years-191226017390)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-service-technician-electronics-for-solar-company-dombivali-mumbai-talent-corner-hr-services-mumbai-mumbai-suburban-navi-mumbai-1-to-4-years-191226017390](https://www.naukri.com/job-listings-service-technician-electronics-for-solar-company-dombivali-mumbai-talent-corner-hr-services-mumbai-mumbai-suburban-navi-mumbai-1-to-4-years-191226017390)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 152. [Design & Estimation Engineer- LV Panel design & estimation @ Rabale — Talent Corner Hr Services](https://www.naukri.com/job-listings-design-estimation-engineer-lv-panel-design-estimation-rabale-talent-corner-hr-services-mumbai-suburban-navi-mumbai-mumbai-all-areas-1-to-6-years-141226019550)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-design-estimation-engineer-lv-panel-design-estimation-rabale-talent-corner-hr-services-mumbai-suburban-navi-mumbai-mumbai-all-areas-1-to-6-years-141226019550](https://www.naukri.com/job-listings-design-estimation-engineer-lv-panel-design-estimation-rabale-talent-corner-hr-services-mumbai-suburban-navi-mumbai-mumbai-all-areas-1-to-6-years-141226019550)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 153. [Territory Sales Manager :Bhopal, Ahmedabad, PUN, HYD, BLR, MUM, Luckno — The Recruiters](https://www.naukri.com/job-listings-territory-sales-manager-bhopal-ahmedabad-pun-hyd-blr-mum-luckno-the-bhopal-indore-pune-lucknow-ahmedabad-mumbai-all-areas-2-to-5-years-221226033056)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-territory-sales-manager-bhopal-ahmedabad-pun-hyd-blr-mum-luckno-the-bhopal-indore-pune-lucknow-ahmedabad-mumbai-all-areas-2-to-5-years-221226033056](https://www.naukri.com/job-listings-territory-sales-manager-bhopal-ahmedabad-pun-hyd-blr-mum-luckno-the-bhopal-indore-pune-lucknow-ahmedabad-mumbai-all-areas-2-to-5-years-221226033056)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 154. [Zonal Sales Manager - 3 Vaccancies - Delhi, Mumbai and Kolkata — The Recruiters](https://www.naukri.com/job-listings-zonal-sales-manager-3-vaccancies-delhi-mumbai-and-kolkata-the-kolkata-new-delhi-mumbai-all-areas-10-to-15-years-221226032325)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-zonal-sales-manager-3-vaccancies-delhi-mumbai-and-kolkata-the-kolkata-new-delhi-mumbai-all-areas-10-to-15-years-221226032325](https://www.naukri.com/job-listings-zonal-sales-manager-3-vaccancies-delhi-mumbai-and-kolkata-the-kolkata-new-delhi-mumbai-all-areas-10-to-15-years-221226032325)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 155. [Senior Collibra Engineer — Epam Systems](https://www.naukri.com/job-listings-senior-collibra-engineer-epam-systems-mumbai-9-to-14-years-040926018777)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-collibra-engineer-epam-systems-mumbai-9-to-14-years-040926018777](https://www.naukri.com/job-listings-senior-collibra-engineer-epam-systems-mumbai-9-to-14-years-040926018777)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 156. [B2B Enterprise Sales Executive - ILL, Broadband & Managed Wi-Fi — Independent Recruitment Consultant (freelancer)](https://www.naukri.com/job-listings-b2b-enterprise-sales-executive-ill-broadband-managed-wi-fi-independent-recruitment-consultant-freelancer-pune-mumbai-all-areas-1-to-6-years-141226025612)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-wanted-doctors-and-specialist-for-oman-resolve-itech-corp-new-delhi-bengaluru-oman-3-to-7-years-261226005770](https://www.naukri.com/job-listings-wanted-doctors-and-specialist-for-oman-resolve-itech-corp-new-delhi-bengaluru-oman-3-to-7-years-261226005770)
-- **Concerns**: None identified
+- **Direct application URL**: [https://www.naukri.com/job-listings-b2b-enterprise-sales-executive-ill-broadband-managed-wi-fi-independent-recruitment-consultant-freelancer-pune-mumbai-all-areas-1-to-6-years-141226025612](https://www.naukri.com/job-listings-b2b-enterprise-sales-executive-ill-broadband-managed-wi-fi-independent-recruitment-consultant-freelancer-pune-mumbai-all-areas-1-to-6-years-141226025612)
+- **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 164. [Hdfc Bank Hirirng -Virtual Relationship Manager -On Role -Up To 5 LPA — Undisclosed Recruiter](https://www.naukri.com/job-listings-hdfc-bank-hirirng-virtual-relationship-manager-on-role-up-to-5-lpa-undisclosed-recruiter-madurai-vijayawada-bengaluru-1-to-6-years-261226005769)
+### 157. [Counter Sales Executive — Independent Recruitment Consultant (freelancer)](https://www.naukri.com/job-listings-counter-sales-executive-independent-recruitment-consultant-freelancer-mumbai-4-to-9-years-261226007831)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-hdfc-bank-hirirng-virtual-relationship-manager-on-role-up-to-5-lpa-undisclosed-recruiter-madurai-vijayawada-bengaluru-1-to-6-years-261226005769](https://www.naukri.com/job-listings-hdfc-bank-hirirng-virtual-relationship-manager-on-role-up-to-5-lpa-undisclosed-recruiter-madurai-vijayawada-bengaluru-1-to-6-years-261226005769)
+- **Direct application URL**: [https://www.naukri.com/job-listings-counter-sales-executive-independent-recruitment-consultant-freelancer-mumbai-4-to-9-years-261226007831](https://www.naukri.com/job-listings-counter-sales-executive-independent-recruitment-consultant-freelancer-mumbai-4-to-9-years-261226007831)
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 165. [Wanted Registered Nurse For Maldives — Resolve Itech Corp](https://www.naukri.com/job-listings-wanted-registered-nurse-for-maldives-resolve-itech-corp-lucknow-bengaluru-mumbai-all-areas-2-to-6-years-261226005737)
+### 158. [Photographer — Independent Recruitment Consultant (freelancer)](https://www.naukri.com/job-listings-photographer-independent-recruitment-consultant-freelancer-mumbai-2-to-7-years-261226007828)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-wanted-registered-nurse-for-maldives-resolve-itech-corp-lucknow-bengaluru-mumbai-all-areas-2-to-6-years-261226005737](https://www.naukri.com/job-listings-wanted-registered-nurse-for-maldives-resolve-itech-corp-lucknow-bengaluru-mumbai-all-areas-2-to-6-years-261226005737)
+- **Direct application URL**: [https://www.naukri.com/job-listings-photographer-independent-recruitment-consultant-freelancer-mumbai-2-to-7-years-261226007828](https://www.naukri.com/job-listings-photographer-independent-recruitment-consultant-freelancer-mumbai-2-to-7-years-261226007828)
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 166. [Assistant Manager - Customer Success Operations — Talent Advisors](https://www.naukri.com/job-listings-assistant-manager-customer-success-operations-talent-advisors-bengaluru-8-to-13-years-261226005688)
+### 159. [Business Development Head | Oncology Business Vertical — Talent Corner Hr Services](https://www.naukri.com/job-listings-business-development-head-oncology-business-vertical-talent-corner-hr-services-navi-mumbai-5-to-10-years-261226007690)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-assistant-manager-customer-success-operations-talent-advisors-bengaluru-8-to-13-years-261226005688](https://www.naukri.com/job-listings-assistant-manager-customer-success-operations-talent-advisors-bengaluru-8-to-13-years-261226005688)
+- **Direct application URL**: [https://www.naukri.com/job-listings-business-development-head-oncology-business-vertical-talent-corner-hr-services-navi-mumbai-5-to-10-years-261226007690](https://www.naukri.com/job-listings-business-development-head-oncology-business-vertical-talent-corner-hr-services-navi-mumbai-5-to-10-years-261226007690)
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 167. [Hiring For a HR Recruiter -Location Hennur || Good communication — JobShop](https://www.naukri.com/job-listings-hiring-for-a-hr-recruiter-location-hennur-good-communication-jobshop-bengaluru-0-to-5-years-261226005664)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-hiring-for-a-hr-recruiter-location-hennur-good-communication-jobshop-bengaluru-0-to-5-years-261226005664](https://www.naukri.com/job-listings-hiring-for-a-hr-recruiter-location-hennur-good-communication-jobshop-bengaluru-0-to-5-years-261226005664)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 168. [Urgently Hiring Nurses For Germany — Resolve Itech Corp](https://www.naukri.com/job-listings-urgently-hiring-nurses-for-germany-resolve-itech-corp-new-delhi-bengaluru-mumbai-all-areas-1-to-5-years-261226005645)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-urgently-hiring-nurses-for-germany-resolve-itech-corp-new-delhi-bengaluru-mumbai-all-areas-1-to-5-years-261226005645](https://www.naukri.com/job-listings-urgently-hiring-nurses-for-germany-resolve-itech-corp-new-delhi-bengaluru-mumbai-all-areas-1-to-5-years-261226005645)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 169. [International Voice Process | Experienced Candidates | Sal Up To 6LPA — JobShop](https://www.naukri.com/job-listings-international-voice-process-experienced-candidates-sal-up-to-6lpa-jobshop-bengaluru-0-to-5-years-261226005517)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-international-voice-process-experienced-candidates-sal-up-to-6lpa-jobshop-bengaluru-0-to-5-years-261226005517](https://www.naukri.com/job-listings-international-voice-process-experienced-candidates-sal-up-to-6lpa-jobshop-bengaluru-0-to-5-years-261226005517)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 170. [Wanted Staff Nurses For UAE — Resolve Itech Corp](https://www.naukri.com/job-listings-wanted-staff-nurses-for-uae-resolve-itech-corp-chennai-bengaluru-united-arab-emirates-3-to-6-years-261226005512)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-wanted-staff-nurses-for-uae-resolve-itech-corp-chennai-bengaluru-united-arab-emirates-3-to-6-years-261226005512](https://www.naukri.com/job-listings-wanted-staff-nurses-for-uae-resolve-itech-corp-chennai-bengaluru-united-arab-emirates-3-to-6-years-261226005512)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 171. [Civil Engineer — Falcon Services](https://www.naukri.com/job-listings-civil-engineer-falcon-services-mumbai-all-areas-4-to-5-years-261226007428)
+### 160. [Civil Engineer — Falcon Services](https://www.naukri.com/job-listings-civil-engineer-falcon-services-mumbai-all-areas-4-to-5-years-261226007428)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -1997,7 +1820,7 @@ We are looking for a proactive Talent Acquisition Specialist to manage end-to-en
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 172. [Work From Home | Data Entry Operator — Undisclosed Recruiter](https://www.naukri.com/job-listings-work-from-home-data-entry-operator-undisclosed-recruiter-mumbai-all-areas-0-to-5-years-261226007396)
+### 161. [Work From Home | Data Entry Operator — Undisclosed Recruiter](https://www.naukri.com/job-listings-work-from-home-data-entry-operator-undisclosed-recruiter-mumbai-all-areas-0-to-5-years-261226007396)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2006,7 +1829,7 @@ We are looking for a proactive Talent Acquisition Specialist to manage end-to-en
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 173. [Business Development /Marketing Manager - Real Estate - Vashi — SGM Placements](https://www.naukri.com/job-listings-business-development-marketing-manager-real-estate-vashi-sgm-placements-mumbai-navi-mumbai-3-to-8-years-261226007197)
+### 162. [Business Development /Marketing Manager - Real Estate - Vashi — SGM Placements](https://www.naukri.com/job-listings-business-development-marketing-manager-real-estate-vashi-sgm-placements-mumbai-navi-mumbai-3-to-8-years-261226007197)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2015,7 +1838,7 @@ We are looking for a proactive Talent Acquisition Specialist to manage end-to-en
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 174. [Officer - Data Privacy & DPDP Compliance - MNC - Navi Mumbai — SGM Placements](https://www.naukri.com/job-listings-officer-data-privacy-dpdp-compliance-mnc-navi-mumbai-sgm-placements-thane-navi-mumbai-mumbai-all-areas-1-to-6-years-261226007151)
+### 163. [Officer - Data Privacy & DPDP Compliance - MNC - Navi Mumbai — SGM Placements](https://www.naukri.com/job-listings-officer-data-privacy-dpdp-compliance-mnc-navi-mumbai-sgm-placements-thane-navi-mumbai-mumbai-all-areas-1-to-6-years-261226007151)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2024,7 +1847,7 @@ We are looking for a proactive Talent Acquisition Specialist to manage end-to-en
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 175. [Accounts Executive — Falcon Services](https://www.naukri.com/job-listings-accounts-executive-falcon-services-mumbai-suburban-1-to-3-years-091126007404)
+### 164. [Accounts Executive — Falcon Services](https://www.naukri.com/job-listings-accounts-executive-falcon-services-mumbai-suburban-1-to-3-years-091126007404)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2033,7 +1856,7 @@ We are looking for a proactive Talent Acquisition Specialist to manage end-to-en
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 176. [Business Development Executive — T&M Services Consulting](https://www.naukri.com/job-listings-business-development-executive-t-m-services-consulting-mumbai-mumbai-suburban-goregaon-1-to-4-years-261226006896)
+### 165. [Business Development Executive — T&M Services Consulting](https://www.naukri.com/job-listings-business-development-executive-t-m-services-consulting-mumbai-mumbai-suburban-goregaon-1-to-4-years-261226006896)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2042,7 +1865,7 @@ We are looking for a proactive Talent Acquisition Specialist to manage end-to-en
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 177. [Tele Caller / Customer Care — Papillon Resource Management](https://www.naukri.com/job-listings-tele-caller-customer-care-papillon-resource-management-mumbai-0-to-2-years-261226006966)
+### 166. [Tele Caller / Customer Care — Papillon Resource Management](https://www.naukri.com/job-listings-tele-caller-customer-care-papillon-resource-management-mumbai-0-to-2-years-261226006966)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2051,7 +1874,7 @@ We are looking for a proactive Talent Acquisition Specialist to manage end-to-en
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 178. [Agency Sales Manager — Anand Enterprises](https://www.naukri.com/job-listings-agency-sales-manager-anand-enterprises-mumbai-new-delhi-pune-1-to-6-years-261226006859)
+### 167. [Agency Sales Manager — Anand Enterprises](https://www.naukri.com/job-listings-agency-sales-manager-anand-enterprises-mumbai-new-delhi-pune-1-to-6-years-261226006859)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2060,7 +1883,7 @@ We are looking for a proactive Talent Acquisition Specialist to manage end-to-en
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 179. [Medical Oncologist — Inventure Hr Solutions](https://www.naukri.com/job-listings-medical-oncologist-inventure-hr-solutions-nashik-mumbai-all-areas-0-to-2-years-061126022734)
+### 168. [Medical Oncologist — Inventure Hr Solutions](https://www.naukri.com/job-listings-medical-oncologist-inventure-hr-solutions-nashik-mumbai-all-areas-0-to-2-years-061126022734)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2069,7 +1892,7 @@ We are looking for a proactive Talent Acquisition Specialist to manage end-to-en
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 180. [Business Development Executive & Coordinator| 1-6yrs| Remote — Gryphon Hytech Services](https://www.naukri.com/job-listings-business-development-executive-coordinator-1-6yrs-remote-gryphon-hytech-services-mumbai-all-areas-1-to-6-years-100125912830)
+### 169. [Business Development Executive & Coordinator| 1-6yrs| Remote — Gryphon Hytech Services](https://www.naukri.com/job-listings-business-development-executive-coordinator-1-6yrs-remote-gryphon-hytech-services-mumbai-all-areas-1-to-6-years-100125912830)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2078,97 +1901,7 @@ We are looking for a proactive Talent Acquisition Specialist to manage end-to-en
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 181. [Hiring For Sales Coordinator - Vashi - Freshers Can apply — Aspire Consultancy Services](https://www.naukri.com/job-listings-hiring-for-sales-coordinator-vashi-freshers-can-apply-aspire-consultancy-services-navi-mumbai-0-to-5-years-140225021578)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-hiring-for-sales-coordinator-vashi-freshers-can-apply-aspire-consultancy-services-navi-mumbai-0-to-5-years-140225021578](https://www.naukri.com/job-listings-hiring-for-sales-coordinator-vashi-freshers-can-apply-aspire-consultancy-services-navi-mumbai-0-to-5-years-140225021578)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 182. [Openings For Accountant - Andheri & Malad — Aspire Consultancy Services](https://www.naukri.com/job-listings-openings-for-accountant-andheri-malad-aspire-consultancy-services-mumbai-mumbai-all-areas-1-to-4-years-130226035498)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-openings-for-accountant-andheri-malad-aspire-consultancy-services-mumbai-mumbai-all-areas-1-to-4-years-130226035498](https://www.naukri.com/job-listings-openings-for-accountant-andheri-malad-aspire-consultancy-services-mumbai-mumbai-all-areas-1-to-4-years-130226035498)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 183. [Assistant Brand Manager- Andheri — Aspire Consultancy Services](https://www.naukri.com/job-listings-assistant-brand-manager-andheri-aspire-consultancy-services-mumbai-5-to-10-years-071226013962)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-assistant-brand-manager-andheri-aspire-consultancy-services-mumbai-5-to-10-years-071226013962](https://www.naukri.com/job-listings-assistant-brand-manager-andheri-aspire-consultancy-services-mumbai-5-to-10-years-071226013962)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 184. [Assistant Manager- Recruitment, Payroll and Compliance- only females — Aspire Consultancy Services](https://www.naukri.com/job-listings-assistant-manager-recruitment-payroll-and-compliance-only-females-aspire-consultancy-services-mumbai-4-to-9-years-211226025161)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-assistant-manager-recruitment-payroll-and-compliance-only-females-aspire-consultancy-services-mumbai-4-to-9-years-211226025161](https://www.naukri.com/job-listings-assistant-manager-recruitment-payroll-and-compliance-only-females-aspire-consultancy-services-mumbai-4-to-9-years-211226025161)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 185. [HR Executive (Recruitment & Operations — KMI Business Technologies](https://www.naukri.com/job-listings-hr-executive-recruitment-operations-kmi-business-technologies-mumbai-4-to-6-years-261226006401)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-hr-executive-recruitment-operations-kmi-business-technologies-mumbai-4-to-6-years-261226006401](https://www.naukri.com/job-listings-hr-executive-recruitment-operations-kmi-business-technologies-mumbai-4-to-6-years-261226006401)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 186. [NICU Medical Officer — Eepic Management](https://www.naukri.com/job-listings-nicu-medical-officer-eepic-management-mumbai-1-to-3-years-261226006085)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-nicu-medical-officer-eepic-management-mumbai-1-to-3-years-261226006085](https://www.naukri.com/job-listings-nicu-medical-officer-eepic-management-mumbai-1-to-3-years-261226006085)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 187. [HR ADMIN — Namo Namokar Engineering](https://www.naukri.com/job-listings-hr-admin-namo-namokar-engineering-navi-mumbai-mumbai-all-areas-1-to-3-years-261226005891)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-hr-admin-namo-namokar-engineering-navi-mumbai-mumbai-all-areas-1-to-3-years-261226005891](https://www.naukri.com/job-listings-hr-admin-namo-namokar-engineering-navi-mumbai-mumbai-all-areas-1-to-3-years-261226005891)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 188. [Travel Process Associate — Paradise Recruitment Consultant](https://www.naukri.com/job-listings-travel-process-associate-paradise-recruitment-consultant-thane-navi-mumbai-1-to-5-years-191126017443)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-travel-process-associate-paradise-recruitment-consultant-thane-navi-mumbai-1-to-5-years-191126017443](https://www.naukri.com/job-listings-travel-process-associate-paradise-recruitment-consultant-thane-navi-mumbai-1-to-5-years-191126017443)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 189. [Human Resource Executive — Loyka](https://www.naukri.com/job-listings-human-resource-executive-loyka-navi-mumbai-mumbai-all-areas-3-to-7-years-261226005129)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-human-resource-executive-loyka-navi-mumbai-mumbai-all-areas-3-to-7-years-261226005129](https://www.naukri.com/job-listings-human-resource-executive-loyka-navi-mumbai-mumbai-all-areas-3-to-7-years-261226005129)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 190. [HR — Independent Recruitment Consultant (freelancer)](https://www.naukri.com/job-listings-hr-independent-recruitment-consultant-freelancer-mumbai-2-to-4-years-261226004809)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-hr-independent-recruitment-consultant-freelancer-mumbai-2-to-4-years-261226004809](https://www.naukri.com/job-listings-hr-independent-recruitment-consultant-freelancer-mumbai-2-to-4-years-261226004809)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 191. [Human Resources Intern — CSR Creations](https://www.linkedin.com/jobs/view/4504707213)
+### 170. [Human Resources Intern — CSR Creations](https://www.linkedin.com/jobs/view/4504707213)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2177,16 +1910,115 @@ We are looking for a proactive Talent Acquisition Specialist to manage end-to-en
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 192. [Career Counsellor-Work from Home — IPI Technolab](https://www.naukri.com/job-listings-career-counsellor-work-from-home-ipi-technolab-hyderabad-1-to-5-years-261226007380)
+### 171. [Lead / Senior Business Analyst - Energy Resources — Epam Systems](https://www.naukri.com/job-listings-lead-senior-business-analyst-energy-resources-epam-systems-hyderabad-pune-coimbatore-7-to-12-years-111226023159)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-senior-business-analyst-energy-resources-epam-systems-hyderabad-pune-coimbatore-7-to-12-years-111226023159](https://www.naukri.com/job-listings-lead-senior-business-analyst-energy-resources-epam-systems-hyderabad-pune-coimbatore-7-to-12-years-111226023159)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 172. [AI Testing — Epam Systems](https://www.naukri.com/job-listings-ai-testing-epam-systems-hyderabad-pune-chennai-6-to-11-years-011226027506)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-ai-testing-epam-systems-hyderabad-pune-chennai-6-to-11-years-011226027506](https://www.naukri.com/job-listings-ai-testing-epam-systems-hyderabad-pune-chennai-6-to-11-years-011226027506)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 173. [Lead/Senior Software Engineer - Flowable Java — Epam Systems](https://www.naukri.com/job-listings-lead-senior-software-engineer-flowable-java-epam-systems-hyderabad-pune-8-to-13-years-171226024925)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-senior-software-engineer-flowable-java-epam-systems-hyderabad-pune-8-to-13-years-171226024925](https://www.naukri.com/job-listings-lead-senior-software-engineer-flowable-java-epam-systems-hyderabad-pune-8-to-13-years-171226024925)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 174. [Solution Architect, Production Support (SFCC B2C) — Epam Systems](https://www.naukri.com/job-listings-solution-architect-production-support-sfcc-b2c-epam-systems-hyderabad-pune-chennai-10-to-13-years-121126034645)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-solution-architect-production-support-sfcc-b2c-epam-systems-hyderabad-pune-chennai-10-to-13-years-121126034645](https://www.naukri.com/job-listings-solution-architect-production-support-sfcc-b2c-epam-systems-hyderabad-pune-chennai-10-to-13-years-121126034645)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 175. [Senior Python Software Engineer - Data — Epam Systems](https://www.naukri.com/job-listings-senior-python-software-engineer-data-epam-systems-hyderabad-5-to-10-years-181226020239)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-python-software-engineer-data-epam-systems-hyderabad-5-to-10-years-181226020239](https://www.naukri.com/job-listings-senior-python-software-engineer-data-epam-systems-hyderabad-5-to-10-years-181226020239)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 176. [Lead Security System Engineer - Vulnerability Management with Python — Epam Systems](https://www.naukri.com/job-listings-lead-security-system-engineer-vulnerability-management-with-python-epam-systems-hyderabad-8-to-13-years-211226024887)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-security-system-engineer-vulnerability-management-with-python-epam-systems-hyderabad-8-to-13-years-211226024887](https://www.naukri.com/job-listings-lead-security-system-engineer-vulnerability-management-with-python-epam-systems-hyderabad-8-to-13-years-211226024887)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 177. [Solution Architect / Senior Solution Architect - MEAN — Epam Systems](https://www.naukri.com/job-listings-solution-architect-senior-solution-architect-mean-epam-systems-hyderabad-12-to-18-years-040926018985)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-solution-architect-senior-solution-architect-mean-epam-systems-hyderabad-12-to-18-years-040926018985](https://www.naukri.com/job-listings-solution-architect-senior-solution-architect-mean-epam-systems-hyderabad-12-to-18-years-040926018985)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 178. [Lead / Senior AI Testing — Epam Systems](https://www.naukri.com/job-listings-lead-senior-ai-testing-epam-systems-hyderabad-pune-chennai-7-to-12-years-011226027591)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-lead-senior-ai-testing-epam-systems-hyderabad-pune-chennai-7-to-12-years-011226027591](https://www.naukri.com/job-listings-lead-senior-ai-testing-epam-systems-hyderabad-pune-chennai-7-to-12-years-011226027591)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 179. [Senior Python Software Engineer — Epam Systems](https://www.naukri.com/job-listings-senior-python-software-engineer-epam-systems-hyderabad-5-to-10-years-171226037242)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-python-software-engineer-epam-systems-hyderabad-5-to-10-years-171226037242](https://www.naukri.com/job-listings-senior-python-software-engineer-epam-systems-hyderabad-5-to-10-years-171226037242)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 180. [Assistant Manager (Aluminum Profile Design) — Steersman Talent Acquisition](https://www.naukri.com/job-listings-assistant-manager-aluminum-profile-design-steersman-talent-acquisition-gurugram-4-to-6-years-010826011462)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-career-counsellor-work-from-home-ipi-technolab-hyderabad-1-to-5-years-261226007380](https://www.naukri.com/job-listings-career-counsellor-work-from-home-ipi-technolab-hyderabad-1-to-5-years-261226007380)
+- **Direct application URL**: [https://www.naukri.com/job-listings-assistant-manager-aluminum-profile-design-steersman-talent-acquisition-gurugram-4-to-6-years-010826011462](https://www.naukri.com/job-listings-assistant-manager-aluminum-profile-design-steersman-talent-acquisition-gurugram-4-to-6-years-010826011462)
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 193. [English / Social Teachers — Beta Education](https://www.naukri.com/job-listings-english-social-teachers-beta-education-hyderabad-telangana-andhra-pradesh-2-to-7-years-261226007099)
+### 181. [Joint / Deputy Manager ( uPVC Profile Design) — Steersman Talent Acquisition](https://www.naukri.com/job-listings-joint-deputy-manager-upvc-profile-design-steersman-talent-acquisition-noida-gurugram-delhi-ncr-5-to-10-years-310726026095)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.naukri.com/job-listings-joint-deputy-manager-upvc-profile-design-steersman-talent-acquisition-noida-gurugram-delhi-ncr-5-to-10-years-310726026095](https://www.naukri.com/job-listings-joint-deputy-manager-upvc-profile-design-steersman-talent-acquisition-noida-gurugram-delhi-ncr-5-to-10-years-310726026095)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 182. [Assistant Manager ( uPVC Profile Design) — Steersman Talent Acquisition](https://www.naukri.com/job-listings-assistant-manager-upvc-profile-design-steersman-talent-acquisition-gurugram-4-to-6-years-010826011566)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.naukri.com/job-listings-assistant-manager-upvc-profile-design-steersman-talent-acquisition-gurugram-4-to-6-years-010826011566](https://www.naukri.com/job-listings-assistant-manager-upvc-profile-design-steersman-talent-acquisition-gurugram-4-to-6-years-010826011566)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 183. [English / Social Teachers — Beta Education](https://www.naukri.com/job-listings-english-social-teachers-beta-education-hyderabad-telangana-andhra-pradesh-2-to-7-years-261226007099)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2195,16 +2027,7 @@ We are looking for a proactive Talent Acquisition Specialist to manage end-to-en
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 194. [Walk-in || Mega Walk-in  Drive For  International Semivoice Process — IntouchCX](https://www.naukri.com/job-listings-mega-walk-in-drive-for-international-semivoice-process-intouchcx-hyderabad-1-to-6-years-261226006999)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-mega-walk-in-drive-for-international-semivoice-process-intouchcx-hyderabad-1-to-6-years-261226006999](https://www.naukri.com/job-listings-mega-walk-in-drive-for-international-semivoice-process-intouchcx-hyderabad-1-to-6-years-261226006999)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 195. [Wanted Teachers ( All subjects) — Beta Education](https://www.naukri.com/job-listings-wanted-teachers-all-subjects-beta-education-hyderabad-telangana-andhra-pradesh-2-to-7-years-261226006942)
+### 184. [Wanted Teachers ( All subjects) — Beta Education](https://www.naukri.com/job-listings-wanted-teachers-all-subjects-beta-education-hyderabad-telangana-andhra-pradesh-2-to-7-years-261226006942)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2213,167 +2036,25 @@ We are looking for a proactive Talent Acquisition Specialist to manage end-to-en
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 196. [Int Sales Executive || CTC Upto 8.5(Incl Vari) LPA || US Night Shifts — Axis Services](https://www.naukri.com/job-listings-int-sales-executive-ctc-upto-8-5-incl-vari-lpa-us-night-shifts-axis-services-hyderabad-2-to-7-years-261226006723)
+### 185. [Construction Recruiter at Jobot - Work 100% Remote! — Jobot](https://www.linkedin.com/jobs/view/4504731400)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-int-sales-executive-ctc-upto-8-5-incl-vari-lpa-us-night-shifts-axis-services-hyderabad-2-to-7-years-261226006723](https://www.naukri.com/job-listings-int-sales-executive-ctc-upto-8-5-incl-vari-lpa-us-night-shifts-axis-services-hyderabad-2-to-7-years-261226006723)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 197. [Human Resource Executive — Bvsr Constructions](https://www.naukri.com/job-listings-human-resource-executive-bvsr-constructions-hyderabad-1-to-5-years-261226006534)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-human-resource-executive-bvsr-constructions-hyderabad-1-to-5-years-261226006534](https://www.naukri.com/job-listings-human-resource-executive-bvsr-constructions-hyderabad-1-to-5-years-261226006534)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 198. [WE ARE Hiring  HR Recruiter  Female  Hyderabad — Axis Services](https://www.naukri.com/job-listings-we-are-hiring-hr-recruiter-female-hyderabad-axis-services-hyderabad-0-to-1-years-261226006293)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-we-are-hiring-hr-recruiter-female-hyderabad-axis-services-hyderabad-0-to-1-years-261226006293](https://www.naukri.com/job-listings-we-are-hiring-hr-recruiter-female-hyderabad-axis-services-hyderabad-0-to-1-years-261226006293)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 199. [HR Recruiters || Day Shift || Female || Freshers & Experienced || Hyd — Axis Services](https://www.naukri.com/job-listings-hr-day-shift-female-freshers-experienced-hyd-axis-services-hyderabad-0-to-1-years-261226006145)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-hr-day-shift-female-freshers-experienced-hyd-axis-services-hyderabad-0-to-1-years-261226006145](https://www.naukri.com/job-listings-hr-day-shift-female-freshers-experienced-hyd-axis-services-hyderabad-0-to-1-years-261226006145)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 200. [MULTI-CITY Career Opportunity | AR Callers — Axis Services](https://www.naukri.com/job-listings-multi-city-career-opportunity-ar-callers-axis-services-hyderabad-chennai-coimbatore-1-to-6-years-261226006076)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-multi-city-career-opportunity-ar-callers-axis-services-hyderabad-chennai-coimbatore-1-to-6-years-261226006076](https://www.naukri.com/job-listings-multi-city-career-opportunity-ar-callers-axis-services-hyderabad-chennai-coimbatore-1-to-6-years-261226006076)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 201. [ERP End-User / Finance & Supply Chain Operations — Vedamcloud Technologies](https://www.naukri.com/job-listings-erp-end-user-finance-supply-chain-operations-vedamcloud-technologies-hyderabad-0-to-5-years-261226005884)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-erp-end-user-finance-supply-chain-operations-vedamcloud-technologies-hyderabad-0-to-5-years-261226005884](https://www.naukri.com/job-listings-erp-end-user-finance-supply-chain-operations-vedamcloud-technologies-hyderabad-0-to-5-years-261226005884)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 202. [Registered Nurse Staff — Apollo Knowledge Ventures Limited](https://www.naukri.com/job-listings-registered-nurse-staff-apollo-knowledge-ventures-limited-hyderabad-1-to-6-years-261226005576)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-registered-nurse-staff-apollo-knowledge-ventures-limited-hyderabad-1-to-6-years-261226005576](https://www.naukri.com/job-listings-registered-nurse-staff-apollo-knowledge-ventures-limited-hyderabad-1-to-6-years-261226005576)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 203. [Walk-in || Tele Caller — Q'fleet](https://www.naukri.com/job-listings-tele-caller-q-fleet-rangareddy-hyderabad-0-to-3-years-261226005391)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-tele-caller-q-fleet-rangareddy-hyderabad-0-to-3-years-261226005391](https://www.naukri.com/job-listings-tele-caller-q-fleet-rangareddy-hyderabad-0-to-3-years-261226005391)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 204. [Neurologist & Cardiologist medical professor — Softline Recruitment Solutions](https://www.naukri.com/job-listings-neurologist-cardiologist-medical-professor-softline-recruitment-solutions-hyderabad-chennai-bengaluru-2-to-7-years-261226004646)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-neurologist-cardiologist-medical-professor-softline-recruitment-solutions-hyderabad-chennai-bengaluru-2-to-7-years-261226004646](https://www.naukri.com/job-listings-neurologist-cardiologist-medical-professor-softline-recruitment-solutions-hyderabad-chennai-bengaluru-2-to-7-years-261226004646)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 205. [Walk-in || Front Line Sales — Casagrand](https://www.naukri.com/job-listings-front-line-sales-casagrand-hyderabad-5-to-9-years-261226004608)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-front-line-sales-casagrand-hyderabad-5-to-9-years-261226004608](https://www.naukri.com/job-listings-front-line-sales-casagrand-hyderabad-5-to-9-years-261226004608)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504731400](https://www.linkedin.com/jobs/view/4504731400)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 206. [C++ Technical Lead — Onzestt Services](https://www.naukri.com/job-listings-c-technical-lead-onzestt-services-hyderabad-pune-bengaluru-7-to-12-years-261226004397)
+### 186. [USA Accountant Bookkeeper Payroll & 1099Specialist (Part-Time, Remote) — Smooth Back Office](https://www.naukri.com/job-listings-usa-accountant-bookkeeper-payroll-1099specialist-part-time-remote-smooth-back-office-new-delhi-2-to-4-years-271226001818)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-c-technical-lead-onzestt-services-hyderabad-pune-bengaluru-7-to-12-years-261226004397](https://www.naukri.com/job-listings-c-technical-lead-onzestt-services-hyderabad-pune-bengaluru-7-to-12-years-261226004397)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-usa-accountant-bookkeeper-payroll-1099specialist-part-time-remote-smooth-back-office-new-delhi-2-to-4-years-271226001818](https://www.naukri.com/job-listings-usa-accountant-bookkeeper-payroll-1099specialist-part-time-remote-smooth-back-office-new-delhi-2-to-4-years-271226001818)
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 207. [Senior Systems Engineer Medical Devices — Onzestt Services](https://www.naukri.com/job-listings-senior-systems-engineer-medical-devices-onzestt-services-hyderabad-pune-bengaluru-6-to-11-years-261226004257)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-senior-systems-engineer-medical-devices-onzestt-services-hyderabad-pune-bengaluru-6-to-11-years-261226004257](https://www.naukri.com/job-listings-senior-systems-engineer-medical-devices-onzestt-services-hyderabad-pune-bengaluru-6-to-11-years-261226004257)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 208. [Head Digital Marketing — VIPRA FINCORP](https://www.naukri.com/job-listings-head-digital-marketing-vipra-fincorp-hyderabad-5-to-10-years-261226004125)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-head-digital-marketing-vipra-fincorp-hyderabad-5-to-10-years-261226004125](https://www.naukri.com/job-listings-head-digital-marketing-vipra-fincorp-hyderabad-5-to-10-years-261226004125)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 209. [S&L Executive — LYWO RECRUITMENT CONSULTING](https://www.naukri.com/job-listings-s-l-executive-lywo-recruitment-consulting-visakhapatnam-hyderabad-3-to-7-years-261226003807)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-s-l-executive-lywo-recruitment-consulting-visakhapatnam-hyderabad-3-to-7-years-261226003807](https://www.naukri.com/job-listings-s-l-executive-lywo-recruitment-consulting-visakhapatnam-hyderabad-3-to-7-years-261226003807)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 210. [Sr. HR Recruiter — Muthoot FincorpLtd](https://in.indeed.com/viewjob?jk=bd3fb0b4d7884284)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://in.indeed.com/viewjob?jk=bd3fb0b4d7884284](https://in.indeed.com/viewjob?jk=bd3fb0b4d7884284)
-- **Concerns**: None identified
-- **Job Description Summary**: **JOB DESCRIPTION | HR / FIELD RECRUITMENT**
-
-**Field Hiring Executive**
-
-Johnson Market, Bengaluru • Full-Time • On-Field
-
-**Job Category:** HR / Field Recruitment
-
-**Location:** Johnson Market, Bengaluru
-
-**Experience:** 3 to 5 Years (Field Hiring)
-
-**Job Type:** Full-Time | On-Field
-
-**Role Overview**
-
-Looking for an experienced Field Hiring Exe...
-
-### 211. [Human Resources Generalist — Brickfolio Pvt. Ltd](https://www.linkedin.com/jobs/view/4504700094)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504700094](https://www.linkedin.com/jobs/view/4504700094)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 212. [Business Development Executive (BDE) Founding Team — Anchorline Global Trade](https://www.naukri.com/job-listings-business-development-executive-bde-founding-team-anchorline-global-trade-mumbai-0-to-4-years-261226007677)
+### 187. [Business Development Executive (BDE) Founding Team — Anchorline Global Trade](https://www.naukri.com/job-listings-business-development-executive-bde-founding-team-anchorline-global-trade-mumbai-0-to-4-years-261226007677)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2382,125 +2063,16 @@ Looking for an experienced Field Hiring Exe...
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 213. [Business Development Specialist-Work from Home — IPI Technolab](https://www.naukri.com/job-listings-business-development-specialist-work-from-home-ipi-technolab-dehradun-1-to-5-years-261226007421)
+### 188. [Business Development Executive — Whizz HR](https://www.linkedin.com/jobs/view/4506645200)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-business-development-specialist-work-from-home-ipi-technolab-dehradun-1-to-5-years-261226007421](https://www.naukri.com/job-listings-business-development-specialist-work-from-home-ipi-technolab-dehradun-1-to-5-years-261226007421)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 214. [Customer Support Executive (WFH) — Twelve I Consultant](https://www.naukri.com/job-listings-customer-support-executive-wfh-twelve-i-consultant-hyderabad-0-to-1-years-261226007194)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-customer-support-executive-wfh-twelve-i-consultant-hyderabad-0-to-1-years-261226007194](https://www.naukri.com/job-listings-customer-support-executive-wfh-twelve-i-consultant-hyderabad-0-to-1-years-261226007194)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 215. [Customer Support Executive — Shining Stars Institution & travels](https://www.naukri.com/job-listings-customer-support-executive-shining-stars-institution-travels-indore-0-to-4-years-261226007069)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-customer-support-executive-shining-stars-institution-travels-indore-0-to-4-years-261226007069](https://www.naukri.com/job-listings-customer-support-executive-shining-stars-institution-travels-indore-0-to-4-years-261226007069)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 216. [Customer Service Executive @WFH — Shining Stars Institution & travels](https://www.naukri.com/job-listings-customer-service-executive-wfh-shining-stars-institution-travels-kolkata-0-to-3-years-261226006863)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-customer-service-executive-wfh-shining-stars-institution-travels-kolkata-0-to-3-years-261226006863](https://www.naukri.com/job-listings-customer-service-executive-wfh-shining-stars-institution-travels-kolkata-0-to-3-years-261226006863)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 217. [HR Recruiter executive (Recruitment) Work from Home. — Ayka Communication](https://www.naukri.com/job-listings-hr-recruiter-executive-recruitment-work-from-home-ayka-communication-ranchi-1-to-6-years-261226006332)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-hr-recruiter-executive-recruitment-work-from-home-ayka-communication-ranchi-1-to-6-years-261226006332](https://www.naukri.com/job-listings-hr-recruiter-executive-recruitment-work-from-home-ayka-communication-ranchi-1-to-6-years-261226006332)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 218. [SAP Basis Consultant — Ananta Services](https://in.indeed.com/viewjob?jk=7b55b4e828b64a9d)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://in.indeed.com/viewjob?jk=7b55b4e828b64a9d](https://in.indeed.com/viewjob?jk=7b55b4e828b64a9d)
-- **Concerns**: None identified
-- **Job Description Summary**: **Required Skills:**
-
-•⁠ ⁠Hands-on experience in SAP S/4HANA Cloud Public Edition Implementation
-
-•⁠ ⁠Strong knowledge of SAP Basis / SAP Cloud Administration.
-
-•⁠ ⁠Experience with SAP Cloud ALM, IAS/IPS (SAP Cloud Identity Services).
-
-•⁠ ⁠Knowledge of SAP Public Cloud Communication Management, Transport Management & Monitoring.
-
-•⁠ ⁠Familiarity wi...
-
-### 219. [Tele Sales Executive — Adda247](https://www.naukri.com/job-listings-tele-sales-executive-adda247-gurugram-0-to-2-years-261226004831)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-tele-sales-executive-adda247-gurugram-0-to-2-years-261226004831](https://www.naukri.com/job-listings-tele-sales-executive-adda247-gurugram-0-to-2-years-261226004831)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 220. [HR Recruiter — Wrixty Services](https://www.naukri.com/job-listings-hr-recruiter-wrixty-services-gurugram-1-to-4-years-261226003294)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-hr-recruiter-wrixty-services-gurugram-1-to-4-years-261226003294](https://www.naukri.com/job-listings-hr-recruiter-wrixty-services-gurugram-1-to-4-years-261226003294)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 221. [AS. Customer Service Expert(Work from home) — NoBroker](https://www.naukri.com/job-listings-as-customer-service-expert-work-from-home-nobroker-bengaluru-1-to-2-years-221226021034)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-as-customer-service-expert-work-from-home-nobroker-bengaluru-1-to-2-years-221226021034](https://www.naukri.com/job-listings-as-customer-service-expert-work-from-home-nobroker-bengaluru-1-to-2-years-221226021034)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 222. [AS, Sales Executive (Work From Home) — NoBroker](https://www.naukri.com/job-listings-as-sales-executive-work-from-home-nobroker-bengaluru-1-to-2-years-261226004531)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-as-sales-executive-work-from-home-nobroker-bengaluru-1-to-2-years-261226004531](https://www.naukri.com/job-listings-as-sales-executive-work-from-home-nobroker-bengaluru-1-to-2-years-261226004531)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 223. [Presales Executive (WFH) — NoBroker](https://www.naukri.com/job-listings-presales-executive-wfh-nobroker-bengaluru-0-to-1-years-091026014318)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-presales-executive-wfh-nobroker-bengaluru-0-to-1-years-091026014318](https://www.naukri.com/job-listings-presales-executive-wfh-nobroker-bengaluru-0-to-1-years-091026014318)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4506645200](https://www.linkedin.com/jobs/view/4506645200)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 224. [Sales Executive — Salexi HR Advisory Pvt. Ltd](https://www.linkedin.com/jobs/view/4505277710)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505277710](https://www.linkedin.com/jobs/view/4505277710)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 225. [Head of Account Managers — Series-A Hiring](https://www.linkedin.com/jobs/view/4506604205)
+### 189. [Head of Account Managers — Series-A Hiring](https://www.linkedin.com/jobs/view/4506604205)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2509,7 +2081,7 @@ Looking for an experienced Field Hiring Exe...
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 226. [Research Manager - Insights (Expert Acquisition) — Guidepoint](https://www.linkedin.com/jobs/view/4482847875)
+### 190. [Research Manager - Insights (Expert Acquisition) — Guidepoint](https://www.linkedin.com/jobs/view/4482847875)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2518,80 +2090,43 @@ Looking for an experienced Field Hiring Exe...
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 227. [Business Development Manager (BDM) — jobmatchmaker consultancy](https://in.indeed.com/viewjob?jk=5af576e5c304d31b)
+### 191. [Career Counsellor-Work from Home — IPI Technolab](https://www.naukri.com/job-listings-career-counsellor-work-from-home-ipi-technolab-hyderabad-1-to-5-years-261226007380)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://in.indeed.com/viewjob?jk=5af576e5c304d31b](https://in.indeed.com/viewjob?jk=5af576e5c304d31b)
+- **Direct application URL**: [https://www.naukri.com/job-listings-career-counsellor-work-from-home-ipi-technolab-hyderabad-1-to-5-years-261226007380](https://www.naukri.com/job-listings-career-counsellor-work-from-home-ipi-technolab-hyderabad-1-to-5-years-261226007380)
 - **Concerns**: None identified
-- **Job Description Summary**: **Designation: Business Development Sr Executive/Manager**
+- **Job Description Summary**: 
 
-**Location:** Mulund, Mumbai
-
-**Experience:** 4–8 Years
-
-**Employment Type:** Full-time,
-
-**Key Responsibilities**
-
-**1. B2B Lead Generation & Prospecting**
-
-* Identify and generate potential corporate clients through outbound calling, LinkedIn, Sales Navigator, business databases, referra...
-
-### 228. [SAP CPI / BTP Integration Consultant — Sana web Technologies](https://in.indeed.com/viewjob?jk=111db9e4f848e6cd)
+### 192. [Customer Support Executive (WFH) — Twelve I Consultant](https://www.naukri.com/job-listings-customer-support-executive-wfh-twelve-i-consultant-hyderabad-0-to-1-years-261226007194)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://in.indeed.com/viewjob?jk=111db9e4f848e6cd](https://in.indeed.com/viewjob?jk=111db9e4f848e6cd)
+- **Direct application URL**: [https://www.naukri.com/job-listings-customer-support-executive-wfh-twelve-i-consultant-hyderabad-0-to-1-years-261226007194](https://www.naukri.com/job-listings-customer-support-executive-wfh-twelve-i-consultant-hyderabad-0-to-1-years-261226007194)
 - **Concerns**: None identified
-- **Job Description Summary**: **Dear Candidates,**
+- **Job Description Summary**: 
 
-**Greetings From VThrive Solutions !!**
-
-**WE ARE HIRING | SAP CPI / BTP Integration Consultant !**
-
-**Experience :** 10+ Years
-
-**Employment Type :** Full-Time
-
-**Notice Period :** Immediate Joiners only Preferred
-
-**Location Preference : Any Where in india.**
-
-**Job Description :**
-
-**What we are Looking** : As a SR. SAP CPI...
-
-### 229. [Sales Executive — Tushar Gudhoo](https://www.naukri.com/job-listings-sales-executive-tushar-gudhoo-hyderabad-1-to-6-years-261226003332)
+### 193. [WE ARE Hiring  HR Recruiter  Female  Hyderabad — Axis Services](https://www.naukri.com/job-listings-we-are-hiring-hr-recruiter-female-hyderabad-axis-services-hyderabad-0-to-1-years-261226006293)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-sales-executive-tushar-gudhoo-hyderabad-1-to-6-years-261226003332](https://www.naukri.com/job-listings-sales-executive-tushar-gudhoo-hyderabad-1-to-6-years-261226003332)
+- **Direct application URL**: [https://www.naukri.com/job-listings-we-are-hiring-hr-recruiter-female-hyderabad-axis-services-hyderabad-0-to-1-years-261226006293](https://www.naukri.com/job-listings-we-are-hiring-hr-recruiter-female-hyderabad-axis-services-hyderabad-0-to-1-years-261226006293)
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 230. [US Recruitment Executive (30 Days Internship) Night Shifts — Vcloud Technologies Investment](https://www.naukri.com/job-listings-us-recruitment-executive-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000129)
+### 194. [HR Recruiters || Day Shift || Female || Freshers & Experienced || Hyd — Axis Services](https://www.naukri.com/job-listings-hr-day-shift-female-freshers-experienced-hyd-axis-services-hyderabad-0-to-1-years-261226006145)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-25)
-- **Direct application URL**: [https://www.naukri.com/job-listings-us-recruitment-executive-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000129](https://www.naukri.com/job-listings-us-recruitment-executive-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000129)
-- **Concerns**: Salary not disclosed
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.naukri.com/job-listings-hr-day-shift-female-freshers-experienced-hyd-axis-services-hyderabad-0-to-1-years-261226006145](https://www.naukri.com/job-listings-hr-day-shift-female-freshers-experienced-hyd-axis-services-hyderabad-0-to-1-years-261226006145)
+- **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 231. [US Staffing Specialist (30 Days Internship) Night Shifts — Vcloud Technologies Investment](https://www.naukri.com/job-listings-us-staffing-specialist-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000118)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-25)
-- **Direct application URL**: [https://www.naukri.com/job-listings-us-staffing-specialist-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000118](https://www.naukri.com/job-listings-us-staffing-specialist-30-days-internship-night-shifts-vcloud-technologies-investment-hyderabad-0-to-0-years-261226000118)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 232. [Lead Technical Talent Partner — Thoughtworks](https://www.thoughtworks.com/careers/jobs)
+### 195. [Lead Technical Talent Partner — Thoughtworks](https://www.thoughtworks.com/careers/jobs)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2605,7 +2140,7 @@ Responsibilities:
 - Promote diversity and inclusion across tech recruitment funnels.
 - Partner with Technical Directors on capacity planning and headcount ...
 
-### 233. [Global People Operations & HR Generalist — Deel](https://www.deel.com/careers)
+### 196. [Global People Operations & HR Generalist — Deel](https://www.deel.com/careers)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2621,7 +2156,7 @@ Responsibilities:
 
 Requiremen...
 
-### 234. [Applied AI / Machine Learning Engineer — Hugging Face](https://huggingface.co/jobs)
+### 197. [Applied AI / Machine Learning Engineer — Hugging Face](https://huggingface.co/jobs)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2638,7 +2173,7 @@ Responsibilities:
 Requirements:
 - ...
 
-### 235. [Strategic Partnerships & Enterprise BD Lead — Notion](https://www.notion.so/careers)
+### 198. [Strategic Partnerships & Enterprise BD Lead — Notion](https://www.notion.so/careers)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2652,7 +2187,7 @@ Responsibilities:
 - Collaborate with Product, Marketing, and Legal teams on partner go-to-market.
 - Deepen ecosystem relationships with cloud providers and enterprise consultants....
 
-### 236. [Technical Content & SEO Strategist — Cloudflare](https://www.cloudflare.com/careers/)
+### 199. [Technical Content & SEO Strategist — Cloudflare](https://www.cloudflare.com/careers/)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2666,7 +2201,7 @@ Responsibilities:
 - Conduct technical SEO audits, keyword research, and search ranking optimizations.
 - Collaborate with engineering teams to translate complex cloud features into...
 
-### 237. [Senior Financial Analyst (M&A Advisory) — Deloitte](https://www2.deloitte.com/careers)
+### 200. [Senior Financial Analyst (M&A Advisory) — Deloitte](https://www2.deloitte.com/careers)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2683,18 +2218,55 @@ Responsibilities:
 Requirements:
 - 3-6 years ex...
 
-### 238. [Talent Acquisition Manager — R.K interior Pvt. Ltd](https://in.indeed.com/viewjob?jk=38b07d975b74bde8)
-- **Why your profile matches**: Matches your target role and skills in End-to-end recruitment, Stakeholder management.
-- **Most important skills required**: End-to-end recruitment, Stakeholder management
+### 201. [Business Head — Weekday](https://in.indeed.com/viewjob?jk=d327141e3ba8f4ad)
+- **Why your profile matches**: Matches your target role and skills in Stakeholder management.
+- **Most important skills required**: Stakeholder management
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://in.indeed.com/viewjob?jk=38b07d975b74bde8](https://in.indeed.com/viewjob?jk=38b07d975b74bde8)
+- **Direct application URL**: [https://in.indeed.com/viewjob?jk=d327141e3ba8f4ad](https://in.indeed.com/viewjob?jk=d327141e3ba8f4ad)
 - **Concerns**: None identified
-- **Job Description Summary**: Candidate Profile : Construction / Civil Interior companies Only
+- **Job Description Summary**: **This role is for one of our clients**
 
-To lead and manage end-to-end talent acquisition activities with a strong focus on core recruitment for Interior Fit-Out, Turnkey Interior and Civil Contracting projects. The role requires expertise in sourcing, attracting and hiring skilled professionals across project execution, de...
+**Seniority level**: Mid-Senior Level
 
-### 239. [Senior Officer, Talent Acquisition (IDL) 1 — Celestica](https://www.linkedin.com/jobs/view/4472387855)
+**JobType**: full-time
+
+**Experience**: 15+ yrs
+
+**Location**: Delhi NCR, with extensive pan-India travel
+
+**Role Summary**
+
+The Chief Business Officer will run the India business end to end, owning revenue, P&L, cash flow, people and growth. The mandate includes buildi...
+
+### 202. [高级招聘专员 — 东莞安联电器元件有限公司](https://www.linkedin.com/jobs/view/4504711738)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504711738](https://www.linkedin.com/jobs/view/4504711738)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 203. [Talent Acquisition Business Partner — Stryker](https://www.linkedin.com/jobs/view/4472589205)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4472589205](https://www.linkedin.com/jobs/view/4472589205)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 204. [Talent-Acquisition-Specialist. — Fixed Solutions](https://www.linkedin.com/jobs/view/4504725744)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504725744](https://www.linkedin.com/jobs/view/4504725744)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 205. [Senior Officer, Talent Acquisition (IDL) 1 — Celestica](https://www.linkedin.com/jobs/view/4472387855)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2703,7 +2275,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 240. [Specialist/ Senior Specialist, Talent Acquisition — BorgWarner](https://www.linkedin.com/jobs/view/4436072386)
+### 206. [Specialist/ Senior Specialist, Talent Acquisition — BorgWarner](https://www.linkedin.com/jobs/view/4436072386)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2712,16 +2284,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 241. [高级招聘专员 — 上海潓美医疗科技有限公司](https://www.linkedin.com/jobs/view/4504290199)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504290199](https://www.linkedin.com/jobs/view/4504290199)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 242. [Specialist, Recruitment — Athena](https://www.linkedin.com/jobs/view/4498558519)
+### 207. [Specialist, Recruitment — Athena](https://www.linkedin.com/jobs/view/4498558519)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2730,16 +2293,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 243. [Chuyên viên Nhân sự — ITECOM., JSC](https://www.linkedin.com/jobs/view/4210783429)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4210783429](https://www.linkedin.com/jobs/view/4210783429)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 244. [Recruiter — Medline](https://www.linkedin.com/jobs/view/4496135780)
+### 208. [Recruiter — Medline](https://www.linkedin.com/jobs/view/4496135780)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2748,7 +2302,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 245. [Senior / People and Culture Executive (Talent Acquisition) — Raffles Hotels & Resorts](https://www.linkedin.com/jobs/view/4506386724)
+### 209. [Senior / People and Culture Executive (Talent Acquisition) — Raffles Hotels & Resorts](https://www.linkedin.com/jobs/view/4506386724)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2757,7 +2311,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 246. [Senior Recruiting Specialist — BNBuilders](https://www.linkedin.com/jobs/view/4488592565)
+### 210. [Senior Recruiting Specialist — BNBuilders](https://www.linkedin.com/jobs/view/4488592565)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2766,25 +2320,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 247. [Corporate Recruiter — Invenergy](https://www.linkedin.com/jobs/view/4491009471)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4491009471](https://www.linkedin.com/jobs/view/4491009471)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 248. [Recruitment Specialist — Sharon Joint Stock Company](https://www.linkedin.com/jobs/view/4505262807)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505262807](https://www.linkedin.com/jobs/view/4505262807)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 249. [Lead Sourcing and Recruiting Specialist — GE Aerospace](https://www.linkedin.com/jobs/view/4498558285)
+### 211. [Lead Sourcing and Recruiting Specialist — GE Aerospace](https://www.linkedin.com/jobs/view/4498558285)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2793,7 +2329,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 250. [High Volume Recruiter — Medline](https://www.linkedin.com/jobs/view/4496139659)
+### 212. [High Volume Recruiter — Medline](https://www.linkedin.com/jobs/view/4496139659)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2802,7 +2338,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 251. [Hr-specialist rekrytering — FOI](https://www.linkedin.com/jobs/view/4497566308)
+### 213. [Hr-specialist rekrytering — FOI](https://www.linkedin.com/jobs/view/4497566308)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2811,7 +2347,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 252. [Recruitment Specialist — Mobile Air & Power Rentals](https://www.linkedin.com/jobs/view/4472831675)
+### 214. [Recruitment Specialist — Mobile Air & Power Rentals](https://www.linkedin.com/jobs/view/4472831675)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2820,7 +2356,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 253. [Talent Acquisition Officer -  environnement IT/Industrie - Antibes, France  (H/F) — Astek](https://www.linkedin.com/jobs/view/4480056426)
+### 215. [Talent Acquisition Officer -  environnement IT/Industrie - Antibes, France  (H/F) — Astek](https://www.linkedin.com/jobs/view/4480056426)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2829,7 +2365,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 254. [Senior Talent Acquisition Partner (R6153) — Shield](https://www.linkedin.com/jobs/view/4491003492)
+### 216. [Senior Talent Acquisition Partner (R6153) — Shield](https://www.linkedin.com/jobs/view/4491003492)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2838,25 +2374,115 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 255. [RECRUITER L2 1 1 1 — Wipro](https://www.linkedin.com/jobs/view/4505264773)
+### 217. [人力资源专员 — TCL.Online Services Incorporated](https://www.linkedin.com/jobs/view/4506612730)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505264773](https://www.linkedin.com/jobs/view/4505264773)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4506612730](https://www.linkedin.com/jobs/view/4506612730)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 256. [Talent Acquisition Partner EMEA — Versigent](https://www.linkedin.com/jobs/view/4462852292)
+### 218. [US Healthcare Recruiter — Adientone](https://www.naukri.com/job-listings-us-healthcare-recruiter-adientone-noida-0-to-5-years-171126028501)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-25)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4462852292](https://www.linkedin.com/jobs/view/4462852292)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-us-healthcare-recruiter-adientone-noida-0-to-5-years-171126028501](https://www.naukri.com/job-listings-us-healthcare-recruiter-adientone-noida-0-to-5-years-171126028501)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 219. [HR Executive - Recruitment & HR Operations — Kovans Ventures](https://www.naukri.com/job-listings-hr-executive-recruitment-hr-operations-kovans-ventures-ahmedabad-0-to-2-years-271226003107)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-hr-executive-recruitment-hr-operations-kovans-ventures-ahmedabad-0-to-2-years-271226003107](https://www.naukri.com/job-listings-hr-executive-recruitment-hr-operations-kovans-ventures-ahmedabad-0-to-2-years-271226003107)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 220. [Hiring For Talent Acquisition Trainee — NJ Technologies](https://www.naukri.com/job-listings-hiring-for-talent-acquisition-trainee-nj-technologies-thiruvananthapuram-0-to-1-years-271226003104)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-hiring-for-talent-acquisition-trainee-nj-technologies-thiruvananthapuram-0-to-1-years-271226003104](https://www.naukri.com/job-listings-hiring-for-talent-acquisition-trainee-nj-technologies-thiruvananthapuram-0-to-1-years-271226003104)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 221. [HR-Talent Aquisition — Sarga Consultants](https://www.naukri.com/job-listings-hr-talent-aquisition-sarga-consultants-mohali-0-to-2-years-220823003930)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-hr-talent-aquisition-sarga-consultants-mohali-0-to-2-years-220823003930](https://www.naukri.com/job-listings-hr-talent-aquisition-sarga-consultants-mohali-0-to-2-years-220823003930)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 222. [Senior Human Resource Executive — Miss Highness](https://www.naukri.com/job-listings-senior-human-resource-executive-miss-highness-noida-kaushambi-delhi-ncr-1-to-4-years-271226001950)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-human-resource-executive-miss-highness-noida-kaushambi-delhi-ncr-1-to-4-years-271226001950](https://www.naukri.com/job-listings-senior-human-resource-executive-miss-highness-noida-kaushambi-delhi-ncr-1-to-4-years-271226001950)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 223. [HR Recruiter — Dequadra Tech](https://www.naukri.com/job-listings-hr-recruiter-dequadra-tech-bhilai-0-to-3-years-271226001949)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-hr-recruiter-dequadra-tech-bhilai-0-to-3-years-271226001949](https://www.naukri.com/job-listings-hr-recruiter-dequadra-tech-bhilai-0-to-3-years-271226001949)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 224. [HR Recruiter | Recruitment Consultancy Exp. Required | Janakpuri — The Progressive Consulting](https://www.naukri.com/job-listings-hr-recruiter-recruitment-consultancy-exp-required-janakpuri-the-progressive-consulting-new-delhi-1-to-5-years-271226001882)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-hr-recruiter-recruitment-consultancy-exp-required-janakpuri-the-progressive-consulting-new-delhi-1-to-5-years-271226001882](https://www.naukri.com/job-listings-hr-recruiter-recruitment-consultancy-exp-required-janakpuri-the-progressive-consulting-new-delhi-1-to-5-years-271226001882)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 257. [HR Recruiter — India Filings Pvt Ltd](https://www.naukri.com/job-listings-hr-recruiter-india-filings-pvt-ltd-chennai-2-to-6-years-261226007703)
+### 225. [Recruitment Specialist | Multi-Domain Hiring | Janakpuri — The Progressive Consulting](https://www.naukri.com/job-listings-recruitment-specialist-multi-domain-hiring-janakpuri-the-progressive-consulting-new-delhi-0-to-5-years-271226001869)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-recruitment-specialist-multi-domain-hiring-janakpuri-the-progressive-consulting-new-delhi-0-to-5-years-271226001869](https://www.naukri.com/job-listings-recruitment-specialist-multi-domain-hiring-janakpuri-the-progressive-consulting-new-delhi-0-to-5-years-271226001869)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 226. [HR Intern — Saiq Mobility](https://www.naukri.com/job-listings-hr-intern-urdriver-chennai-0-to-1-years-271226001785)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.naukri.com/job-listings-hr-intern-urdriver-chennai-0-to-1-years-271226001785](https://www.naukri.com/job-listings-hr-intern-urdriver-chennai-0-to-1-years-271226001785)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 227. [Walk-in || Human Resource Recruiter — Uphire Talent Solutions](https://www.naukri.com/job-listings-human-resource-recruiter-uphire-talent-solutions-ahmedabad-0-to-3-years-150826002665)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.naukri.com/job-listings-human-resource-recruiter-uphire-talent-solutions-ahmedabad-0-to-3-years-150826002665](https://www.naukri.com/job-listings-human-resource-recruiter-uphire-talent-solutions-ahmedabad-0-to-3-years-150826002665)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 228. [Walk-in || Hr Fresher — Uphire Talent Solutions](https://www.naukri.com/job-listings-hr-fresher-uphire-talent-solutions-ahmedabad-0-to-1-years-261226000114)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.naukri.com/job-listings-hr-fresher-uphire-talent-solutions-ahmedabad-0-to-1-years-261226000114](https://www.naukri.com/job-listings-hr-fresher-uphire-talent-solutions-ahmedabad-0-to-1-years-261226000114)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 229. [HR Recruiter — India Filings Pvt Ltd](https://www.naukri.com/job-listings-hr-recruiter-india-filings-pvt-ltd-chennai-2-to-6-years-261226007703)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2865,7 +2491,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 258. [Recruitment & Talent Acquisition Manager / Recruitment Team Leader — Bacs Energy](https://www.naukri.com/job-listings-recruitment-talent-acquisition-manager-recruitment-team-leader-bacs-energy-pune-bhilai-4-to-9-years-261226007049)
+### 230. [Recruitment & Talent Acquisition Manager / Recruitment Team Leader — Bacs Energy](https://www.naukri.com/job-listings-recruitment-talent-acquisition-manager-recruitment-team-leader-bacs-energy-pune-bhilai-4-to-9-years-261226007049)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -2874,124 +2500,16 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 259. [Manager - HR / Industrial Relations / Site HR (Labour Compliance) — Bacs Energy](https://www.naukri.com/job-listings-manager-hr-industrial-relations-site-hr-labour-compliance-bacs-energy-devbhumi-dwarka-mangaluru-bhilai-10-to-12-years-261226006989)
+### 231. [HR Recruitment Intern | Full-Time | Work From Office — The Progressive Consulting](https://www.naukri.com/job-listings-hr-recruitment-intern-full-time-work-from-office-the-progressive-consulting-new-delhi-0-to-1-years-271226001878)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-manager-hr-industrial-relations-site-hr-labour-compliance-bacs-energy-devbhumi-dwarka-mangaluru-bhilai-10-to-12-years-261226006989](https://www.naukri.com/job-listings-manager-hr-industrial-relations-site-hr-labour-compliance-bacs-energy-devbhumi-dwarka-mangaluru-bhilai-10-to-12-years-261226006989)
+- **Posting time verified**: Yes (Posted today)
+- **Direct application URL**: [https://www.naukri.com/job-listings-hr-recruitment-intern-full-time-work-from-office-the-progressive-consulting-new-delhi-0-to-1-years-271226001878](https://www.naukri.com/job-listings-hr-recruitment-intern-full-time-work-from-office-the-progressive-consulting-new-delhi-0-to-1-years-271226001878)
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 260. [Senior Human Resource Executive — Conversehr Business Solutions](https://www.naukri.com/job-listings-senior-human-resource-executive-conversehr-business-solutions-dahej-5-to-8-years-261226006795)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-senior-human-resource-executive-conversehr-business-solutions-dahej-5-to-8-years-261226006795](https://www.naukri.com/job-listings-senior-human-resource-executive-conversehr-business-solutions-dahej-5-to-8-years-261226006795)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 261. [Hr Fresher — High Dive International](https://www.naukri.com/job-listings-hr-fresher-high-dive-international-ludhiana-0-to-5-years-100925022439)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-hr-fresher-high-dive-international-ludhiana-0-to-5-years-100925022439](https://www.naukri.com/job-listings-hr-fresher-high-dive-international-ludhiana-0-to-5-years-100925022439)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 262. [Talent Acquisition Executive — Infinity learn](https://www.naukri.com/job-listings-talent-acquisition-executive-infinity-learn-noida-4-to-5-years-261226006431)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-talent-acquisition-executive-infinity-learn-noida-4-to-5-years-261226006431](https://www.naukri.com/job-listings-talent-acquisition-executive-infinity-learn-noida-4-to-5-years-261226006431)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 263. [Telecaller Receptionist — Roster Hirings](https://www.naukri.com/job-listings-telecaller-receptionist-roster-hirings-panipat-0-to-2-years-261226005815)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-telecaller-receptionist-roster-hirings-panipat-0-to-2-years-261226005815](https://www.naukri.com/job-listings-telecaller-receptionist-roster-hirings-panipat-0-to-2-years-261226005815)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 264. [Human Resource Recruiter Executive Vadodara — Trust Triangle Management](https://www.naukri.com/job-listings-human-resource-recruiter-executive-vadodara-trust-triangle-management-vadodara-0-to-3-years-261226005814)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-human-resource-recruiter-executive-vadodara-trust-triangle-management-vadodara-0-to-3-years-261226005814](https://www.naukri.com/job-listings-human-resource-recruiter-executive-vadodara-trust-triangle-management-vadodara-0-to-3-years-261226005814)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 265. [Human Resource Recruiter — GRIFFON  SOLAR](https://www.naukri.com/job-listings-human-resource-recruiter-griffon-solar-lucknow-1-to-3-years-261226005562)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-human-resource-recruiter-griffon-solar-lucknow-1-to-3-years-261226005562](https://www.naukri.com/job-listings-human-resource-recruiter-griffon-solar-lucknow-1-to-3-years-261226005562)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 266. [Walk-in || Sr. Executive-Recruitment — NPCPL](https://www.naukri.com/job-listings-sr-executive-recruitment-npcpl-bareilly-1-to-3-years-261226005502)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-sr-executive-recruitment-npcpl-bareilly-1-to-3-years-261226005502](https://www.naukri.com/job-listings-sr-executive-recruitment-npcpl-bareilly-1-to-3-years-261226005502)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 267. [Walk-in || Hybrid/WFH/Apprentice/HR/Sales/Med Coding/Lang Trainer/IT HW-NW — Ispeel Solution](https://www.naukri.com/job-listings-hybrid-wfh-apprentice-hr-sales-med-coding-lang-trainer-it-hw-nw-ispeel-solution-chennai-0-to-5-years-261226005171)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-hybrid-wfh-apprentice-hr-sales-med-coding-lang-trainer-it-hw-nw-ispeel-solution-chennai-0-to-5-years-261226005171](https://www.naukri.com/job-listings-hybrid-wfh-apprentice-hr-sales-med-coding-lang-trainer-it-hw-nw-ispeel-solution-chennai-0-to-5-years-261226005171)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 268. [Human Resource Recruiter — Gamenation](https://www.naukri.com/job-listings-human-resource-recruiter-gamenation-chennai-2-to-7-years-200626013761)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-human-resource-recruiter-gamenation-chennai-2-to-7-years-200626013761](https://www.naukri.com/job-listings-human-resource-recruiter-gamenation-chennai-2-to-7-years-200626013761)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 269. [HR Recruiter (Work From Office) — Glorious Hr Services](https://www.naukri.com/job-listings-hr-recruiter-work-from-office-glorious-hr-services-ajmer-0-to-4-years-261226004584)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-hr-recruiter-work-from-office-glorious-hr-services-ajmer-0-to-4-years-261226004584](https://www.naukri.com/job-listings-hr-recruiter-work-from-office-glorious-hr-services-ajmer-0-to-4-years-261226004584)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 270. [Senior Executive - Recruitment — Mccs Infra](https://www.naukri.com/job-listings-senior-executive-recruitment-mccs-infra-jammu-5-to-8-years-261226004432)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-senior-executive-recruitment-mccs-infra-jammu-5-to-8-years-261226004432](https://www.naukri.com/job-listings-senior-executive-recruitment-mccs-infra-jammu-5-to-8-years-261226004432)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 271. [Lead - Talent Acquisition — Busy Infotech](https://www.naukri.com/job-listings-lead-talent-acquisition-busy-infotech-new-delhi-3-to-5-years-220926008877)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-lead-talent-acquisition-busy-infotech-new-delhi-3-to-5-years-220926008877](https://www.naukri.com/job-listings-lead-talent-acquisition-busy-infotech-new-delhi-3-to-5-years-220926008877)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 272. [HR Recruiter Intern | Hybrid | Immediate Joiner Preferred — Profex Tech](https://www.naukri.com/job-listings-hr-recruiter-intern-hybrid-immediate-joiner-preferred-profex-tech-noida-0-to-1-years-261226007455)
+### 232. [HR Recruiter Intern | Hybrid | Immediate Joiner Preferred — Profex Tech](https://www.naukri.com/job-listings-hr-recruiter-intern-hybrid-immediate-joiner-preferred-profex-tech-noida-0-to-1-years-261226007455)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3000,25 +2518,43 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 273. [Recruiter — Orbit Verify](https://www.linkedin.com/jobs/view/4504705086)
+### 233. [Human Resources Intern (Unpaid) — Cook N Klean Page of Hiring](https://www.linkedin.com/jobs/view/4504731064)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504705086](https://www.linkedin.com/jobs/view/4504705086)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504731064](https://www.linkedin.com/jobs/view/4504731064)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 274. [Talent Acquisition Manager — Sneakare](https://www.linkedin.com/jobs/view/4504980047)
+### 234. [Human Resources Intern — Pehchaan The Street School - HR Internship](https://www.linkedin.com/jobs/view/4504018487)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504980047](https://www.linkedin.com/jobs/view/4504980047)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504018487](https://www.linkedin.com/jobs/view/4504018487)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 275. [Executive Search Consultant | — FyndBridge Consultants & Advisors](https://www.linkedin.com/jobs/view/4504707077)
+### 235. [Human Resources Executive — Miss Highness](https://www.linkedin.com/jobs/view/4505518262)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505518262](https://www.linkedin.com/jobs/view/4505518262)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 236. [LAW FIRM MANAGER — Jurisiti](https://www.linkedin.com/jobs/view/4505510648)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505510648](https://www.linkedin.com/jobs/view/4505510648)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 237. [Executive Search Consultant | — FyndBridge Consultants & Advisors](https://www.linkedin.com/jobs/view/4504707077)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3027,7 +2563,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 276. [Lead Recruitment - India — apexanalytix](https://www.linkedin.com/jobs/view/4489258845)
+### 238. [Lead Recruitment - India — apexanalytix](https://www.linkedin.com/jobs/view/4489258845)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3036,7 +2572,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 277. [Human Resources Associate — Bloom Cafe & Cakery](https://www.linkedin.com/jobs/view/4505281976)
+### 239. [Human Resources Associate — Bloom Cafe & Cakery](https://www.linkedin.com/jobs/view/4505281976)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3045,7 +2581,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 278. [Associate Recruiter (temporary), Talent Acquisition, HR — PATH](https://www.linkedin.com/jobs/view/4410092596)
+### 240. [Associate Recruiter (temporary), Talent Acquisition, HR — PATH](https://www.linkedin.com/jobs/view/4410092596)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3054,7 +2590,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 279. [Intern | Founder's office | Executive Search — FyndBridge Consultants & Advisors](https://www.linkedin.com/jobs/view/4504708049)
+### 241. [Intern | Founder's office | Executive Search — FyndBridge Consultants & Advisors](https://www.linkedin.com/jobs/view/4504708049)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3063,52 +2599,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 280. [HR Executive (Freshers Only - Noida) — Value Prospect](https://www.linkedin.com/jobs/view/4505282404)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505282404](https://www.linkedin.com/jobs/view/4505282404)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 281. [Human Resources Administrative Specialist — Payzaza Private Limited](https://www.linkedin.com/jobs/view/4504281534)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504281534](https://www.linkedin.com/jobs/view/4504281534)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 282. [Human Resources Intern — Pehchaan The Street School - HR Internship](https://www.linkedin.com/jobs/view/4504702603)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504702603](https://www.linkedin.com/jobs/view/4504702603)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 283. [Human Resources Manager — SNEAKINN](https://www.linkedin.com/jobs/view/4505293082)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505293082](https://www.linkedin.com/jobs/view/4505293082)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 284. [Human Resources Intern — To-Let Globe](https://www.linkedin.com/jobs/view/4505505177)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505505177](https://www.linkedin.com/jobs/view/4505505177)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 285. [EXECUTIVE - HR, ADMIN & ACCOUNTS — Being Ingenious Media Private Limited](https://www.linkedin.com/jobs/view/4505287722)
+### 242. [EXECUTIVE - HR, ADMIN & ACCOUNTS — Being Ingenious Media Private Limited](https://www.linkedin.com/jobs/view/4505287722)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3117,16 +2608,16 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 286. [PRODUCTION SPECIALIST L1 — Wipro](https://www.linkedin.com/jobs/view/4505279019)
+### 243. [HR Manager — Recloud Consulting](https://www.linkedin.com/jobs/view/4505511568)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505279019](https://www.linkedin.com/jobs/view/4505279019)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505511568](https://www.linkedin.com/jobs/view/4505511568)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 287. [Required Hospital experienced HR Manager — Meddco](https://www.linkedin.com/jobs/view/4504295922)
+### 244. [Required Hospital experienced HR Manager — Meddco](https://www.linkedin.com/jobs/view/4504295922)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3135,79 +2626,205 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 288. [Technical Talent Partner — Intermedia Intelligent Communications](https://www.linkedin.com/jobs/view/4472919996)
+### 245. [Information Technology Recruiter — Newtone consulting](https://www.linkedin.com/jobs/view/4489425625)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4489425625](https://www.linkedin.com/jobs/view/4489425625)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 246. [Corporate Recruiter Consulting — Deloitte](https://www.linkedin.com/jobs/view/4504721678)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504721678](https://www.linkedin.com/jobs/view/4504721678)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 247. [Recruiter II, Business Recruiting — Datadog](https://www.linkedin.com/jobs/view/4378746506)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4378746506](https://www.linkedin.com/jobs/view/4378746506)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 248. [Recruiter - UK — Cognition](https://www.linkedin.com/jobs/view/4483497112)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4472919996](https://www.linkedin.com/jobs/view/4472919996)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4483497112](https://www.linkedin.com/jobs/view/4483497112)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 289. [Sr. Talent Acquisition Partner, Technical & Community — Bentley Systems](https://www.linkedin.com/jobs/view/4494072403)
+### 249. [Recruiter — Info Support](https://www.linkedin.com/jobs/view/4447008384)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4494072403](https://www.linkedin.com/jobs/view/4494072403)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4447008384](https://www.linkedin.com/jobs/view/4447008384)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 290. [Recruteur IT (H/F) — Sword Group](https://www.linkedin.com/jobs/view/4505285913)
+### 250. [Recruiter — ApTask](https://www.linkedin.com/jobs/view/4504719046)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505285913](https://www.linkedin.com/jobs/view/4505285913)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504719046](https://www.linkedin.com/jobs/view/4504719046)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 291. [Recruiter — SAN Engineering Solutions](https://www.linkedin.com/jobs/view/4504298067)
+### 251. [Senior Professional Recruiter — Tata Consultancy Services](https://www.linkedin.com/jobs/view/4471922607)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504298067](https://www.linkedin.com/jobs/view/4504298067)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4471922607](https://www.linkedin.com/jobs/view/4471922607)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 292. [Field Service Recruiter — Hitachi Energy](https://www.linkedin.com/jobs/view/4498529769)
+### 252. [Forward Deployed Recruiter - Tech — Sxaler](https://www.linkedin.com/jobs/view/4414574511)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4498529769](https://www.linkedin.com/jobs/view/4498529769)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4414574511](https://www.linkedin.com/jobs/view/4414574511)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 293. [Senior Talent Acquisition Consultant — WSP in the UK & Ireland](https://www.linkedin.com/jobs/view/4506606460)
+### 253. [V.I.E - Talent Acquisition Partner - IT Lausanne — Extia](https://www.linkedin.com/jobs/view/4489596140)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4506606460](https://www.linkedin.com/jobs/view/4506606460)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4489596140](https://www.linkedin.com/jobs/view/4489596140)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 294. [Sr. Talent Advisor — Marvell Technology](https://www.linkedin.com/jobs/view/4488235631)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-25)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4488235631](https://www.linkedin.com/jobs/view/4488235631)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 295. [Max Healthcare Saket | Executive -HR Talent Acquistion — Max Healthcare](https://www.naukri.com/job-listings-max-healthcare-saket-executive-hr-talent-acquistion-max-healthcare-delhi-ncr-1-to-3-years-261226006142)
+### 254. [Senior TA Business Partner — Guidewire Software](https://www.linkedin.com/jobs/view/4482780168)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-max-healthcare-saket-executive-hr-talent-acquistion-max-healthcare-delhi-ncr-1-to-3-years-261226006142](https://www.naukri.com/job-listings-max-healthcare-saket-executive-hr-talent-acquistion-max-healthcare-delhi-ncr-1-to-3-years-261226006142)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4482780168](https://www.linkedin.com/jobs/view/4482780168)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 255. [Senior Talent Acquisition Partner — Securitas Security Services USA, Inc.](https://www.linkedin.com/jobs/view/4496134714)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4496134714](https://www.linkedin.com/jobs/view/4496134714)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 256. [Senior Talent Acquisition Partner - Product and Engineering — Trustly](https://www.linkedin.com/jobs/view/4490589622)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4490589622](https://www.linkedin.com/jobs/view/4490589622)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 257. [Forward Deployed Recruiter - SWE — Sxaler](https://www.linkedin.com/jobs/view/4415512668)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4415512668](https://www.linkedin.com/jobs/view/4415512668)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 258. [Manager - HR / Industrial Relations / Site HR (Labour Compliance) — Bacs Energy](https://www.naukri.com/job-listings-manager-hr-industrial-relations-site-hr-labour-compliance-bacs-energy-devbhumi-dwarka-mangaluru-bhilai-10-to-12-years-261226006989)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.naukri.com/job-listings-manager-hr-industrial-relations-site-hr-labour-compliance-bacs-energy-devbhumi-dwarka-mangaluru-bhilai-10-to-12-years-261226006989](https://www.naukri.com/job-listings-manager-hr-industrial-relations-site-hr-labour-compliance-bacs-energy-devbhumi-dwarka-mangaluru-bhilai-10-to-12-years-261226006989)
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 296. [Senior Talent Attraction Business Partner — Schneider Electric](https://www.linkedin.com/jobs/view/4497565005)
+### 259. [Senior Human Resource Executive — Conversehr Business Solutions](https://www.naukri.com/job-listings-senior-human-resource-executive-conversehr-business-solutions-dahej-5-to-8-years-261226006795)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-human-resource-executive-conversehr-business-solutions-dahej-5-to-8-years-261226006795](https://www.naukri.com/job-listings-senior-human-resource-executive-conversehr-business-solutions-dahej-5-to-8-years-261226006795)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 260. [Business Development Manager Recruitment — Women First Jobs](https://www.linkedin.com/jobs/view/4504741087)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504741087](https://www.linkedin.com/jobs/view/4504741087)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 261. [Manager, Talent Acquisition (Executive Recruitment) — ERM](https://www.linkedin.com/jobs/view/4504726266)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504726266](https://www.linkedin.com/jobs/view/4504726266)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 262. [Executive Talent Scouting & Search Partner — Nestlé](https://www.linkedin.com/jobs/view/4504842577)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504842577](https://www.linkedin.com/jobs/view/4504842577)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 263. [海外招聘专员 — United Service Technology Ltd.](https://www.linkedin.com/jobs/view/4504711872)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504711872](https://www.linkedin.com/jobs/view/4504711872)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 264. [Senior Talent Acquisition Partner — PwC Luxembourg](https://www.linkedin.com/jobs/view/4438225496)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4438225496](https://www.linkedin.com/jobs/view/4438225496)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 265. [In charge of Recruitment (Tokyo Head Office) - Talent Acquisition Group Talent Acquisition & Organization/Talent Development Section Mobile/RTS Human Resources Department — Rakuten](https://www.linkedin.com/jobs/view/4437128609)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4437128609](https://www.linkedin.com/jobs/view/4437128609)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 266. [资深招聘HR（英语可作为工作语言） — 中宠生物科技股份公司](https://www.linkedin.com/jobs/view/4504711801)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504711801](https://www.linkedin.com/jobs/view/4504711801)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 267. [Senior Talent Attraction Business Partner — Schneider Electric](https://www.linkedin.com/jobs/view/4497565005)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3216,7 +2833,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 297. [Recruiter, GTM/Sales - Japan — Cognition](https://www.linkedin.com/jobs/view/4455892999)
+### 268. [Recruiter, GTM/Sales - Japan — Cognition](https://www.linkedin.com/jobs/view/4455892999)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3225,7 +2842,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 298. [Recruitment Partner Japan — Games Workshop](https://www.linkedin.com/jobs/view/4490755081)
+### 269. [Recruitment Partner Japan — Games Workshop](https://www.linkedin.com/jobs/view/4490755081)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3234,7 +2851,16 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 299. [Talent Acquisition Partner – VIE — Groupe SII](https://www.linkedin.com/jobs/view/4483111671)
+### 270. [Talent Acquisition Recruiter - Japan (B4) — Applied Materials](https://www.linkedin.com/jobs/view/4484372878)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4484372878](https://www.linkedin.com/jobs/view/4484372878)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 271. [Talent Acquisition Partner – VIE — Groupe SII](https://www.linkedin.com/jobs/view/4483111671)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3243,25 +2869,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 300. [Bilingual Talent Acquisition Partner (English/Spanish) — EVERSANA](https://www.linkedin.com/jobs/view/4489579433)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4489579433](https://www.linkedin.com/jobs/view/4489579433)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 301. [招聘专家/资深专家(Global商业化) — Momenta](https://www.linkedin.com/jobs/view/4504267972)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504267972](https://www.linkedin.com/jobs/view/4504267972)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 302. [Talent Acquisition Manager (m/w/d) International — Dirk Rossmann GmbH](https://www.linkedin.com/jobs/view/4490534364)
+### 272. [Talent Acquisition Manager (m/w/d) International — Dirk Rossmann GmbH](https://www.linkedin.com/jobs/view/4490534364)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3270,7 +2878,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 303. [Talent Acquisition Partner — OKX](https://www.linkedin.com/jobs/view/4440747791)
+### 273. [Talent Acquisition Partner — OKX](https://www.linkedin.com/jobs/view/4440747791)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3279,16 +2887,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 304. [Recruiter — McKinsey & Company](https://www.linkedin.com/jobs/view/4498571835)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4498571835](https://www.linkedin.com/jobs/view/4498571835)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 305. [M&A Recruiter, People — OpenAI](https://www.linkedin.com/jobs/view/4497581876)
+### 274. [M&A Recruiter, People — OpenAI](https://www.linkedin.com/jobs/view/4497581876)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3297,7 +2896,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 306. [Talent Acquisition Partner — Prima](https://www.linkedin.com/jobs/view/4482848781)
+### 275. [Talent Acquisition Partner — Prima](https://www.linkedin.com/jobs/view/4482848781)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3306,7 +2905,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 307. [Sr. Specialist, Talent Acquisition — Royal Caribbean Group](https://www.linkedin.com/jobs/view/4483158072)
+### 276. [Sr. Specialist, Talent Acquisition — Royal Caribbean Group](https://www.linkedin.com/jobs/view/4483158072)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3315,7 +2914,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 308. [Talent Acquisition Senior Consultant — Capital Group](https://www.linkedin.com/jobs/view/4481198604)
+### 277. [Talent Acquisition Senior Consultant — Capital Group](https://www.linkedin.com/jobs/view/4481198604)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3324,16 +2923,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 309. [Global Talent Acquisition (Exclusive Full-Time Contract) — GWC GOLDSTAR](https://www.linkedin.com/jobs/view/4504285839)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504285839](https://www.linkedin.com/jobs/view/4504285839)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 310. [Recruiter - German-speaking — Concentrix](https://www.linkedin.com/jobs/view/4488542439)
+### 278. [Recruiter - German-speaking — Concentrix](https://www.linkedin.com/jobs/view/4488542439)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3342,169 +2932,205 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 311. [Virtual Assistant — Torentify](https://www.linkedin.com/jobs/view/4506600622)
+### 279. [Authorization Executive — Paradise Recruitment Consultant](https://www.naukri.com/job-listings-authorization-executive-paradise-recruitment-consultant-thane-1-to-3-years-271226003240)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4506600622](https://www.linkedin.com/jobs/view/4506600622)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-authorization-executive-paradise-recruitment-consultant-thane-1-to-3-years-271226003240](https://www.naukri.com/job-listings-authorization-executive-paradise-recruitment-consultant-thane-1-to-3-years-271226003240)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 280. [OBDX Expert , Digital Banking From Banking Industry Only — International Recruiters](https://www.naukri.com/job-listings-obdx-expert-digital-banking-from-banking-industry-only-international-afghanistan-8-to-10-years-271226003193)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-obdx-expert-digital-banking-from-banking-industry-only-international-afghanistan-8-to-10-years-271226003193](https://www.naukri.com/job-listings-obdx-expert-digital-banking-from-banking-industry-only-international-afghanistan-8-to-10-years-271226003193)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 281. [Hiring Freshers banking and sales — Techno Info Solutions](https://www.naukri.com/job-listings-hiring-freshers-banking-and-sales-techno-info-solutions-karur-coimbatore-erode-0-to-0-years-271226003181)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-hiring-freshers-banking-and-sales-techno-info-solutions-karur-coimbatore-erode-0-to-0-years-271226003181](https://www.naukri.com/job-listings-hiring-freshers-banking-and-sales-techno-info-solutions-karur-coimbatore-erode-0-to-0-years-271226003181)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 282. [Walk-in || HR and Onboarding Executive | HR Intern(Mount RD, Perungudi) — Greams Stationeries & General Merchants](https://www.naukri.com/job-listings-hr-and-onboarding-executive-hr-intern-mount-rd-perungudi-greams-stationeries-general-merchants-chennai-0-to-3-years-271226003165)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-hr-and-onboarding-executive-hr-intern-mount-rd-perungudi-greams-stationeries-general-merchants-chennai-0-to-3-years-271226003165](https://www.naukri.com/job-listings-hr-and-onboarding-executive-hr-intern-mount-rd-perungudi-greams-stationeries-general-merchants-chennai-0-to-3-years-271226003165)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 283. [Human Resource Manager — San Lak Services](https://www.naukri.com/job-listings-human-resource-manager-san-lak-services-india-2-to-7-years-271226003158)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-human-resource-manager-san-lak-services-india-2-to-7-years-271226003158](https://www.naukri.com/job-listings-human-resource-manager-san-lak-services-india-2-to-7-years-271226003158)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 284. [Accountant — Optirecruit Global](https://www.naukri.com/job-listings-accountant-optirecruit-global-new-delhi-2-to-5-years-271226003146)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-accountant-optirecruit-global-new-delhi-2-to-5-years-271226003146](https://www.naukri.com/job-listings-accountant-optirecruit-global-new-delhi-2-to-5-years-271226003146)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 285. [Walk-in || Junior Accountant / Senior Accounts Executive (With Paid Training) — Greams Stationeries & General Merchants](https://www.naukri.com/job-listings-junior-accountant-senior-accounts-executive-with-paid-training-greams-stationeries-general-merchants-chennai-0-to-3-years-271226003111)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-junior-accountant-senior-accounts-executive-with-paid-training-greams-stationeries-general-merchants-chennai-0-to-3-years-271226003111](https://www.naukri.com/job-listings-junior-accountant-senior-accounts-executive-with-paid-training-greams-stationeries-general-merchants-chennai-0-to-3-years-271226003111)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 286. [Walk-in || WE ARE Hiring | HR Recruiter — Webvio Technologies](https://www.naukri.com/job-listings-we-are-hiring-hr-recruiter-webvio-technologies-kolkata-2-to-6-years-271226002897)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-we-are-hiring-hr-recruiter-webvio-technologies-kolkata-2-to-6-years-271226002897](https://www.naukri.com/job-listings-we-are-hiring-hr-recruiter-webvio-technologies-kolkata-2-to-6-years-271226002897)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 287. [Accountant — Nikita Gupta](https://www.naukri.com/job-listings-accountant-nikita-gupta-new-delhi-1-to-3-years-271226002872)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-accountant-nikita-gupta-new-delhi-1-to-3-years-271226002872](https://www.naukri.com/job-listings-accountant-nikita-gupta-new-delhi-1-to-3-years-271226002872)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 312. [Regional Talent Acquisition Lead, North Asia (Japan & Korea) — Johnson Controls](https://www.linkedin.com/jobs/view/4504283132)
+### 288. [Relationship Manager — TekPillar](https://www.naukri.com/job-listings-relationship-manager-tekpillar-mehsana-bardoli-borsad-2-to-5-years-271226002862)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-25)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504283132](https://www.linkedin.com/jobs/view/4504283132)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-relationship-manager-tekpillar-mehsana-bardoli-borsad-2-to-5-years-271226002862](https://www.naukri.com/job-listings-relationship-manager-tekpillar-mehsana-bardoli-borsad-2-to-5-years-271226002862)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 289. [Banking Sales Officer — TekPillar](https://www.naukri.com/job-listings-banking-sales-officer-tekpillar-himatnagar-surat-vadodara-1-to-5-years-271226002825)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-banking-sales-officer-tekpillar-himatnagar-surat-vadodara-1-to-5-years-271226002825](https://www.naukri.com/job-listings-banking-sales-officer-tekpillar-himatnagar-surat-vadodara-1-to-5-years-271226002825)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 290. [Credit Card Sales Manager — Masterkey Management Consultants](https://www.naukri.com/job-listings-credit-card-sales-manager-masterkey-management-consultants-bhubaneswar-paradeep-puri-rourkela-berhampur-baripada-balasore-kendujhar-nayagarh-0-to-4-years-271226002764)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-credit-card-sales-manager-masterkey-management-consultants-bhubaneswar-paradeep-puri-rourkela-berhampur-baripada-balasore-kendujhar-nayagarh-0-to-4-years-271226002764](https://www.naukri.com/job-listings-credit-card-sales-manager-masterkey-management-consultants-bhubaneswar-paradeep-puri-rourkela-berhampur-baripada-balasore-kendujhar-nayagarh-0-to-4-years-271226002764)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 291. [Senior-MQL Executive — Kovai Ias Academy Coimbatore](https://www.naukri.com/job-listings-senior-mql-executive-kovai-ias-academy-coimbatore-coimbatore-4-to-6-years-271226002743)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-senior-mql-executive-kovai-ias-academy-coimbatore-coimbatore-4-to-6-years-271226002743](https://www.naukri.com/job-listings-senior-mql-executive-kovai-ias-academy-coimbatore-coimbatore-4-to-6-years-271226002743)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 292. [Manager-Professional Services — Opengov](https://www.naukri.com/job-listings-manager-professional-services-opengov-pune-12-to-16-years-271226002741)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-manager-professional-services-opengov-pune-12-to-16-years-271226002741](https://www.naukri.com/job-listings-manager-professional-services-opengov-pune-12-to-16-years-271226002741)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 313. [Recruitment Partner (Japan) — Hudson Talent Solutions](https://www.linkedin.com/jobs/view/4486803462)
+### 293. [Bfsi Trainer — Masterkey Management Consultants](https://www.naukri.com/job-listings-bfsi-trainer-masterkey-management-consultants-bhubaneswar-berhampur-sambalpur-1-to-5-years-271226002732)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-25)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4486803462](https://www.linkedin.com/jobs/view/4486803462)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-bfsi-trainer-masterkey-management-consultants-bhubaneswar-berhampur-sambalpur-1-to-5-years-271226002732](https://www.naukri.com/job-listings-bfsi-trainer-masterkey-management-consultants-bhubaneswar-berhampur-sambalpur-1-to-5-years-271226002732)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 294. [Senior Talent Acquisition Partner — Sofina Foods Canada](https://www.linkedin.com/jobs/view/4490774284)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4490774284](https://www.linkedin.com/jobs/view/4490774284)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 314. [EMEA Talent Acquisition Partner (London) — TikTok](https://www.linkedin.com/jobs/view/4505269172)
+### 295. [Senior Talent Partner — Busuu](https://www.linkedin.com/jobs/view/4494228103)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-25)
-- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505269172](https://www.linkedin.com/jobs/view/4505269172)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4494228103](https://www.linkedin.com/jobs/view/4494228103)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 315. [Financial Accountant — Marappan Recruitment](https://www.naukri.com/job-listings-financial-accountant-marappan-recruitment-namakkal-0-to-3-years-261226008203)
+### 296. [Recruiting Partner (alle) — BKW AG](https://www.linkedin.com/jobs/view/4506614880)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-financial-accountant-marappan-recruitment-namakkal-0-to-3-years-261226008203](https://www.naukri.com/job-listings-financial-accountant-marappan-recruitment-namakkal-0-to-3-years-261226008203)
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4506614880](https://www.linkedin.com/jobs/view/4506614880)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 316. [Tele Sales Executive — Om Recruitment Agency](https://www.naukri.com/job-listings-tele-sales-executive-om-recruitment-agency-new-delhi-0-to-1-years-261226007824)
+### 297. [Senior Talent Acquisition Consultant — WSP in the UK & Ireland](https://www.linkedin.com/jobs/view/4506606460)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-tele-sales-executive-om-recruitment-agency-new-delhi-0-to-1-years-261226007824](https://www.naukri.com/job-listings-tele-sales-executive-om-recruitment-agency-new-delhi-0-to-1-years-261226007824)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 317. [Sales Manager-Rooftop mounting structure business — Undisclosed Recruiter](https://www.naukri.com/job-listings-sales-manager-rooftop-mounting-structure-business-undisclosed-recruiter-noida-4-to-9-years-261226007753)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-sales-manager-rooftop-mounting-structure-business-undisclosed-recruiter-noida-4-to-9-years-261226007753](https://www.naukri.com/job-listings-sales-manager-rooftop-mounting-structure-business-undisclosed-recruiter-noida-4-to-9-years-261226007753)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 318. [Workshop Manager — Arti  Garg](https://www.naukri.com/job-listings-workshop-manager-arti-garg-zirakpur-0-to-5-years-261226007706)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-workshop-manager-arti-garg-zirakpur-0-to-5-years-261226007706](https://www.naukri.com/job-listings-workshop-manager-arti-garg-zirakpur-0-to-5-years-261226007706)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 319. [Airport Staff Recruitment Ground Staff Limited Vacancies — Pankaj Madhukar Pathare](https://www.naukri.com/job-listings-airport-staff-recruitment-ground-staff-limited-vacancies-pankaj-madhukar-pathare-varanasi-kolkata-dehradun-0-to-1-years-261226007646)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-airport-staff-recruitment-ground-staff-limited-vacancies-pankaj-madhukar-pathare-varanasi-kolkata-dehradun-0-to-1-years-261226007646](https://www.naukri.com/job-listings-airport-staff-recruitment-ground-staff-limited-vacancies-pankaj-madhukar-pathare-varanasi-kolkata-dehradun-0-to-1-years-261226007646)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 320. [Branch Manager - Affordable Housing Finance — Godrej Properties](https://www.naukri.com/job-listings-branch-manager-affordable-housing-finance-godrej-properties-chengalpattu-krishnagiri-chennai-5-to-10-years-261226007588)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-branch-manager-affordable-housing-finance-godrej-properties-chengalpattu-krishnagiri-chennai-5-to-10-years-261226007588](https://www.naukri.com/job-listings-branch-manager-affordable-housing-finance-godrej-properties-chengalpattu-krishnagiri-chennai-5-to-10-years-261226007588)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4506606460](https://www.linkedin.com/jobs/view/4506606460)
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 321. [Internal Controls & Finance Process Audit Executive — Undisclosed Recruiter](https://www.naukri.com/job-listings-internal-controls-finance-process-audit-executive-undisclosed-recruiter-chennai-3-to-5-years-261226007559)
+### 298. [Senior Corporate Recruiter | Hybrid — Purchasing Power](https://www.linkedin.com/jobs/view/4475027442)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-internal-controls-finance-process-audit-executive-undisclosed-recruiter-chennai-3-to-5-years-261226007559](https://www.naukri.com/job-listings-internal-controls-finance-process-audit-executive-undisclosed-recruiter-chennai-3-to-5-years-261226007559)
-- **Concerns**: None identified
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4475027442](https://www.linkedin.com/jobs/view/4475027442)
+- **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 322. [Mechanical Maintenance In-Charge - Food Factory & General Maintenance — Zenso Global Recruitment](https://www.naukri.com/job-listings-mechanical-maintenance-in-charge-food-factory-general-maintenance-zenso-global-recruitment-dr-congo-africa-5-to-10-years-261226007553)
+### 299. [Executive Recruiter — Higgsfield AI](https://www.linkedin.com/jobs/view/4498876273)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-mechanical-maintenance-in-charge-food-factory-general-maintenance-zenso-global-recruitment-dr-congo-africa-5-to-10-years-261226007553](https://www.naukri.com/job-listings-mechanical-maintenance-in-charge-food-factory-general-maintenance-zenso-global-recruitment-dr-congo-africa-5-to-10-years-261226007553)
-- **Concerns**: None identified
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4498876273](https://www.linkedin.com/jobs/view/4498876273)
+- **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 323. [Deputy Manager || Hdfc Sales — Profex Tech](https://www.naukri.com/job-listings-deputy-manager-hdfc-sales-profex-tech-rudrapur-4-to-6-years-261225018898)
+### 300. [Executive Recruiting Partner — Meta](https://www.linkedin.com/jobs/view/4488935204)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-deputy-manager-hdfc-sales-profex-tech-rudrapur-4-to-6-years-261225018898](https://www.naukri.com/job-listings-deputy-manager-hdfc-sales-profex-tech-rudrapur-4-to-6-years-261225018898)
-- **Concerns**: None identified
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4488935204](https://www.linkedin.com/jobs/view/4488935204)
+- **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 324. [Hdfc Sales Officer || Tikamgarh || Bina || Damoh — Profex Tech](https://www.naukri.com/job-listings-hdfc-sales-officer-tikamgarh-bina-damoh-profex-tech-tikamgarh-damoh-bina-1-to-6-years-271225015000)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-hdfc-sales-officer-tikamgarh-bina-damoh-profex-tech-tikamgarh-damoh-bina-1-to-6-years-271225015000](https://www.naukri.com/job-listings-hdfc-sales-officer-tikamgarh-bina-damoh-profex-tech-tikamgarh-damoh-bina-1-to-6-years-271225015000)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 325. [Senior Executive | Assistant Manager | HR Generalist — Talent Corner Hr Services](https://www.naukri.com/job-listings-senior-executive-assistant-manager-hr-generalist-talent-corner-hr-services-gandhinagar-ahmedabad-7-to-12-years-261226007537)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-senior-executive-assistant-manager-hr-generalist-talent-corner-hr-services-gandhinagar-ahmedabad-7-to-12-years-261226007537](https://www.naukri.com/job-listings-senior-executive-assistant-manager-hr-generalist-talent-corner-hr-services-gandhinagar-ahmedabad-7-to-12-years-261226007537)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 326. [Hiring Sales officer | Hdfc | Bhopal | Jabalpur | Chhatarpur — Profex Tech](https://www.naukri.com/job-listings-hiring-sales-officer-hdfc-bhopal-jabalpur-chhatarpur-profex-tech-bhopal-jabalpur-chhatarpur-1-to-6-years-271225015025)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-hiring-sales-officer-hdfc-bhopal-jabalpur-chhatarpur-profex-tech-bhopal-jabalpur-chhatarpur-1-to-6-years-271225015025](https://www.naukri.com/job-listings-hiring-sales-officer-hdfc-bhopal-jabalpur-chhatarpur-profex-tech-bhopal-jabalpur-chhatarpur-1-to-6-years-271225015025)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 327. [Hiring Sales officer Hdfc || Hapur | Meerut | Gwalior — Profex Tech](https://www.naukri.com/job-listings-hiring-sales-officer-hdfc-hapur-meerut-gwalior-profex-tech-hapur-gwalior-meerut-0-to-6-years-271225015059)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-hiring-sales-officer-hdfc-hapur-meerut-gwalior-profex-tech-hapur-gwalior-meerut-0-to-6-years-271225015059](https://www.naukri.com/job-listings-hiring-sales-officer-hdfc-hapur-meerut-gwalior-profex-tech-hapur-gwalior-meerut-0-to-6-years-271225015059)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 328. [Maths / Physics / Chemistry Faculty — Beta Education](https://www.naukri.com/job-listings-maths-physics-chemistry-faculty-beta-education-telangana-maharashtra-andhra-pradesh-2-to-7-years-261226006619)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-maths-physics-chemistry-faculty-beta-education-telangana-maharashtra-andhra-pradesh-2-to-7-years-261226006619](https://www.naukri.com/job-listings-maths-physics-chemistry-faculty-beta-education-telangana-maharashtra-andhra-pradesh-2-to-7-years-261226006619)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 329. [Requirement Of English / Social Teachers — Beta Education](https://www.naukri.com/job-listings-requirement-of-english-social-teachers-beta-education-telangana-karnataka-andhra-pradesh-2-to-7-years-261226004817)
+### 301. [Requirement Of English / Social Teachers — Beta Education](https://www.naukri.com/job-listings-requirement-of-english-social-teachers-beta-education-telangana-karnataka-andhra-pradesh-2-to-7-years-261226004817)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3513,7 +3139,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 330. [Wanted IIT Faculty (Maths/ Physics/ Chemistry) — Beta Education](https://www.naukri.com/job-listings-wanted-iit-faculty-maths-physics-chemistry-beta-education-telangana-karnataka-andhra-pradesh-4-to-9-years-261226004717)
+### 302. [Wanted IIT Faculty (Maths/ Physics/ Chemistry) — Beta Education](https://www.naukri.com/job-listings-wanted-iit-faculty-maths-physics-chemistry-beta-education-telangana-karnataka-andhra-pradesh-4-to-9-years-261226004717)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3522,25 +3148,34 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 331. [Talent Acquisition Executive — Inovance Technology Private Limited](https://www.naukri.com/job-listings-talent-acquisition-executive-inovance-technology-private-limited-chennai-3-to-6-years-261226003644)
+### 303. [Maths / Physics / Chemistry Faculty — Beta Education](https://www.naukri.com/job-listings-maths-physics-chemistry-faculty-beta-education-telangana-maharashtra-andhra-pradesh-2-to-7-years-261226006619)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-talent-acquisition-executive-inovance-technology-private-limited-chennai-3-to-6-years-261226003644](https://www.naukri.com/job-listings-talent-acquisition-executive-inovance-technology-private-limited-chennai-3-to-6-years-261226003644)
-- **Concerns**: Salary not disclosed
-- **Job Description Summary**: 
-
-### 332. [HR - Talent Acquisition Executive — Infiniti Power](https://www.naukri.com/job-listings-hr-talent-acquisition-executive-infiniti-power-noida-1-to-3-years-261226002968)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-hr-talent-acquisition-executive-infiniti-power-noida-1-to-3-years-261226002968](https://www.naukri.com/job-listings-hr-talent-acquisition-executive-infiniti-power-noida-1-to-3-years-261226002968)
+- **Direct application URL**: [https://www.naukri.com/job-listings-maths-physics-chemistry-faculty-beta-education-telangana-maharashtra-andhra-pradesh-2-to-7-years-261226006619](https://www.naukri.com/job-listings-maths-physics-chemistry-faculty-beta-education-telangana-maharashtra-andhra-pradesh-2-to-7-years-261226006619)
 - **Concerns**: None identified
 - **Job Description Summary**: 
 
-### 333. [Human Resource - Business Partner — EXL](https://www.linkedin.com/jobs/view/4446573653)
+### 304. [Talent Acquisition Executive — Infinity learn](https://www.naukri.com/job-listings-talent-acquisition-executive-infinity-learn-noida-4-to-5-years-261226006431)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.naukri.com/job-listings-talent-acquisition-executive-infinity-learn-noida-4-to-5-years-261226006431](https://www.naukri.com/job-listings-talent-acquisition-executive-infinity-learn-noida-4-to-5-years-261226006431)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 305. [Max Healthcare Saket | Executive -HR Talent Acquistion — Max Healthcare](https://www.naukri.com/job-listings-max-healthcare-saket-executive-hr-talent-acquistion-max-healthcare-delhi-ncr-1-to-3-years-261226006142)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.naukri.com/job-listings-max-healthcare-saket-executive-hr-talent-acquistion-max-healthcare-delhi-ncr-1-to-3-years-261226006142](https://www.naukri.com/job-listings-max-healthcare-saket-executive-hr-talent-acquistion-max-healthcare-delhi-ncr-1-to-3-years-261226006142)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 306. [Human Resource - Business Partner — EXL](https://www.linkedin.com/jobs/view/4446573653)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3549,93 +3184,144 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Salary not disclosed
 - **Job Description Summary**: 
 
-### 334. [International Process Associate — Paradise Recruitment Consultant](https://www.naukri.com/job-listings-international-process-associate-paradise-recruitment-consultant-thane-2-to-6-years-261226007453)
+### 307. [Recruteur (H/F) - 100% télétravail — Main Clue](https://www.linkedin.com/jobs/view/4506624201)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
 - **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-international-process-associate-paradise-recruitment-consultant-thane-2-to-6-years-261226007453](https://www.naukri.com/job-listings-international-process-associate-paradise-recruitment-consultant-thane-2-to-6-years-261226007453)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 335. [Agriculture Process — Paradise Recruitment Consultant](https://www.naukri.com/job-listings-agriculture-process-paradise-recruitment-consultant-mohali-0-to-1-years-061126009244)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-agriculture-process-paradise-recruitment-consultant-mohali-0-to-1-years-061126009244](https://www.naukri.com/job-listings-agriculture-process-paradise-recruitment-consultant-mohali-0-to-1-years-061126009244)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 336. [Electrical Maintenance Engineer | Valsad — Independent Recruitment Consultant (freelancer)](https://www.naukri.com/job-listings-electrical-maintenance-engineer-valsad-independent-recruitment-consultant-freelancer-valsad-vapi-daman-diu-6-to-11-years-261226006683)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-electrical-maintenance-engineer-valsad-independent-recruitment-consultant-freelancer-valsad-vapi-daman-diu-6-to-11-years-261226006683](https://www.naukri.com/job-listings-electrical-maintenance-engineer-valsad-independent-recruitment-consultant-freelancer-valsad-vapi-daman-diu-6-to-11-years-261226006683)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 337. [Refractory Lining Technician (Induction Furnace) — Independent Recruitment Consultant (freelancer)](https://www.naukri.com/job-listings-refractory-lining-technician-induction-furnace-independent-recruitment-consultant-freelancer-bhiwadi-2-to-6-years-261226006449)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-refractory-lining-technician-induction-furnace-independent-recruitment-consultant-freelancer-bhiwadi-2-to-6-years-261226006449](https://www.naukri.com/job-listings-refractory-lining-technician-induction-furnace-independent-recruitment-consultant-freelancer-bhiwadi-2-to-6-years-261226006449)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 338. [Walk-in || Human Resource Recruiter — Kartar Valves](https://www.naukri.com/job-listings-human-resource-recruiter-kartar-valves-jalandhar-1-to-4-years-261226006392)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-human-resource-recruiter-kartar-valves-jalandhar-1-to-4-years-261226006392](https://www.naukri.com/job-listings-human-resource-recruiter-kartar-valves-jalandhar-1-to-4-years-261226006392)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 339. [Human Resource Recruiter — Sehdev Travel](https://www.naukri.com/job-listings-human-resource-recruiter-sehdev-travel-jalandhar-1-to-6-years-261226005776)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://www.naukri.com/job-listings-human-resource-recruiter-sehdev-travel-jalandhar-1-to-6-years-261226005776](https://www.naukri.com/job-listings-human-resource-recruiter-sehdev-travel-jalandhar-1-to-6-years-261226005776)
-- **Concerns**: None identified
-- **Job Description Summary**: 
-
-### 340. [SAP MM Consultant — Ananta Services](https://in.indeed.com/viewjob?jk=1da1d2eb50f59c68)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://in.indeed.com/viewjob?jk=1da1d2eb50f59c68](https://in.indeed.com/viewjob?jk=1da1d2eb50f59c68)
-- **Concerns**: None identified
-- **Job Description Summary**: * **4-6 years of SAP MM consulting experience.**
-
-* **Mandatory hands-on SAP Public Cloud implementation/consulting experience.**
-
-* Strong understanding of **SAP MM / Procurement processes**.
-
-* Hands-on experience with **Procure-to-Pay (P2P)**.
-
-* Experience with **Purchasing, Inventory Management and Invoice Verification**.
-
-* Good understanding...
-
-### 341. [SAP - GTS Analyst — Solventum](https://in.indeed.com/viewjob?jk=92c5c7d32b56cdd7)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://in.indeed.com/viewjob?jk=92c5c7d32b56cdd7](https://in.indeed.com/viewjob?jk=92c5c7d32b56cdd7)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4506624201](https://www.linkedin.com/jobs/view/4506624201)
 - **Concerns**: Salary not disclosed
-- **Job Description Summary**: At Solventum, we improve lives by helping healthcare professionals do their best work. Join a team using innovation and insight to make a real impact on the future of healthcare. All roles listed are with Solventum, and we’re committed to protecting your personal information—learn more in our Privacy Policy
+- **Job Description Summary**: 
 
-**Job Description:**
+### 308. [Recruiter / Talent Partner — Taptap Send](https://www.linkedin.com/jobs/view/4505507041)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
 
-**Job Description:...
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4505507041](https://www.linkedin.com/jobs/view/4505507041)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
 
-### 342. [Senior Technical Consultant – Education Cloud — Krazytech](https://in.indeed.com/viewjob?jk=6b5aee7691c76964)
+### 309. [Consultor de selección de personal — ManpowerGroup Perú](https://www.linkedin.com/jobs/view/4504706457)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504706457](https://www.linkedin.com/jobs/view/4504706457)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 310. [Entry Level Recruiter — gpac](https://www.linkedin.com/jobs/view/4504701865)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504701865](https://www.linkedin.com/jobs/view/4504701865)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 311. [Field Service Recruiter — Hitachi Energy](https://www.linkedin.com/jobs/view/4498529769)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4498529769](https://www.linkedin.com/jobs/view/4498529769)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 312. [Entry Level Staffing Consultant — Ro Health](https://www.linkedin.com/jobs/view/4490599616)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4490599616](https://www.linkedin.com/jobs/view/4490599616)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 313. [Crm Executive — Vishwa Nath Kapoor](https://www.naukri.com/job-listings-crm-executive-vishwa-nath-kapoor-new-delhi-1-to-3-years-271226003148)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-crm-executive-vishwa-nath-kapoor-new-delhi-1-to-3-years-271226003148](https://www.naukri.com/job-listings-crm-executive-vishwa-nath-kapoor-new-delhi-1-to-3-years-271226003148)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 314. [Mechanical Engineer Trainee — Independent Recruitment Consultant (freelancer)](https://www.naukri.com/job-listings-mechanical-engineer-trainee-independent-recruitment-consultant-freelancer-pune-0-to-1-years-271226002542)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-mechanical-engineer-trainee-independent-recruitment-consultant-freelancer-pune-0-to-1-years-271226002542](https://www.naukri.com/job-listings-mechanical-engineer-trainee-independent-recruitment-consultant-freelancer-pune-0-to-1-years-271226002542)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 315. [Travel Expert — Birbal Strategic Consultants](https://www.naukri.com/job-listings-travel-expert-birbal-strategic-consultants-kolkata-indore-ahmedabad-chennai-jaipur-delhi-ncr-1-to-6-years-271226001924)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.naukri.com/job-listings-travel-expert-birbal-strategic-consultants-kolkata-indore-ahmedabad-chennai-jaipur-delhi-ncr-1-to-6-years-271226001924](https://www.naukri.com/job-listings-travel-expert-birbal-strategic-consultants-kolkata-indore-ahmedabad-chennai-jaipur-delhi-ncr-1-to-6-years-271226001924)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 316. [Greenhouse worker (Code SV9) — Independent Recruitment Consultant (freelancer)](https://www.naukri.com/job-listings-greenhouse-worker-code-sv9-independent-recruitment-consultant-freelancer-albania-0-to-5-years-231226020975)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.naukri.com/job-listings-greenhouse-worker-code-sv9-independent-recruitment-consultant-freelancer-albania-0-to-5-years-231226020975](https://www.naukri.com/job-listings-greenhouse-worker-code-sv9-independent-recruitment-consultant-freelancer-albania-0-to-5-years-231226020975)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 317. [CEO / Chief Operating Officer / VP Operations / COO — Independent Recruitment Consultant (freelancer)](https://www.naukri.com/job-listings-ceo-chief-operating-officer-vp-operations-coo-independent-recruitment-consultant-freelancer-pune-20-to-30-years-241126019932)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.naukri.com/job-listings-ceo-chief-operating-officer-vp-operations-coo-independent-recruitment-consultant-freelancer-pune-20-to-30-years-241126019932](https://www.naukri.com/job-listings-ceo-chief-operating-officer-vp-operations-coo-independent-recruitment-consultant-freelancer-pune-20-to-30-years-241126019932)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 318. [Walk-in || Tele Sales Executive — Uphire Talent Solutions](https://www.naukri.com/job-listings-tele-sales-executive-uphire-talent-solutions-ahmedabad-0-to-2-years-261226000057)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://www.naukri.com/job-listings-tele-sales-executive-uphire-talent-solutions-ahmedabad-0-to-2-years-261226000057](https://www.naukri.com/job-listings-tele-sales-executive-uphire-talent-solutions-ahmedabad-0-to-2-years-261226000057)
+- **Concerns**: None identified
+- **Job Description Summary**: 
+
+### 319. [Medical Director — Weekday](https://in.indeed.com/viewjob?jk=7e5803df3868d4c1)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-26)
+- **Direct application URL**: [https://in.indeed.com/viewjob?jk=7e5803df3868d4c1](https://in.indeed.com/viewjob?jk=7e5803df3868d4c1)
+- **Concerns**: None identified
+- **Job Description Summary**: **This role is for one of our clients**
+
+Seniority level: Management Level
+
+JobType: full-time
+
+Experience: 15+ yrs
+
+Location: New Delhi, Delhi, India, NCR
+
+The Medical Director will be responsible for providing medical leadership, ensuring quality  
+patient care, coordinating with doctors and clinical departments, and maintaining high standards of...
+
+### 320. [Senior Branch Head — Bajaj Life](https://www.linkedin.com/jobs/view/4504719694)
+- **Why your profile matches**: Matches your target role and skills in See JD.
+- **Most important skills required**: See JD
+
+- **Posting time verified**: Yes (2026-12-27)
+- **Direct application URL**: [https://www.linkedin.com/jobs/view/4504719694](https://www.linkedin.com/jobs/view/4504719694)
+- **Concerns**: Salary not disclosed
+- **Job Description Summary**: 
+
+### 321. [Senior Technical Consultant – Education Cloud — Krazytech](https://in.indeed.com/viewjob?jk=6b5aee7691c76964)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3644,7 +3330,7 @@ To lead and manage end-to-end talent acquisition activities with a strong focus 
 - **Concerns**: Requires 6–9 yrs (profile has 4.2 yrs)
 - **Job Description Summary**: Senior Technical Consultant – Education Cloud Experience: 6 to 9 years in Salesforce, with hands-on current Education Cloud experience in Higher Education Job Summary We are looking for a Senior Technical Consultant with strong hands-on experience on the current Education Cloud architecture to design, configure, develop and implement solutions for ...
 
-### 343. [Head of Talent Acquisition (Global Engineering) — Zomato](https://www.iimjobs.com/j/head-talent-acquisition-zomato-1748291)
+### 322. [Head of Talent Acquisition (Global Engineering) — Zomato](https://www.iimjobs.com/j/head-talent-acquisition-zomato-1748291)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3660,53 +3346,7 @@ Responsibilities:
 
 Re...
 
-### 344. [HR Recruiter — Alchemist](https://in.indeed.com/viewjob?jk=f2af9382c5910c98)
-- **Why your profile matches**: Matches your target role and skills in End-to-end recruitment.
-- **Most important skills required**: End-to-end recruitment
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://in.indeed.com/viewjob?jk=f2af9382c5910c98](https://in.indeed.com/viewjob?jk=f2af9382c5910c98)
-- **Concerns**: Junior role (2–4 yrs)
-- **Job Description Summary**: **Roles & Responsibilities**
-
-1. Manage end-to-end recruitment activities for various non-IT departments, covering junior, middle and senior-level positions.
-
-2. Understand manpower requirements and job specifications in coordination with respective HODs.
-
-3. Source relevant candidates through multiple channels, including:
-
-o Naukri, LinkedIn, Inde...
-
-### 345. [HR Executive — Kiara Global Services](https://in.indeed.com/viewjob?jk=31208aecc9346568)
-- **Why your profile matches**: Matches your target role and skills in End-to-end recruitment.
-- **Most important skills required**: End-to-end recruitment
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://in.indeed.com/viewjob?jk=31208aecc9346568](https://in.indeed.com/viewjob?jk=31208aecc9346568)
-- **Concerns**: Junior role (1–3 yrs)
-- **Job Description Summary**: **Hiring: HR Executive**
-
-**Job Title:** HR Executive  
-**Department:** Human Resources  
-**Experience:** 1–3 Years  
-**Qualification:** Bachelor's Degree in HR / Business Administration or related field  
-**Preferred Qualification:** MBA / PGDM in HR  
-**Employment Type:** Full-Time
-
-**Job Summary**
-
-We are looking for a proactive and detail-orien...
-
-### 346. [Senior HR Executive — ARR Consultants](https://in.indeed.com/viewjob?jk=55d0f931df94701f)
-- **Why your profile matches**: Matches your target role and skills in End-to-end recruitment.
-- **Most important skills required**: End-to-end recruitment
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://in.indeed.com/viewjob?jk=55d0f931df94701f](https://in.indeed.com/viewjob?jk=55d0f931df94701f)
-- **Concerns**: Junior role (1–3 yrs)
-- **Job Description Summary**: Job Title: Executive / Senior Executive – Human Resources Department: Human Resources Reporting To: GM – HR Experience: 1–3 Years Qualification: Master's Degree in HR / MBA HR Industry: QSR / Retail / Hospitality Location: West Region Job Summary: Responsible for managing end-to-end HR operations across multiple store locations, including recruitme...
-
-### 347. [Director (Corporate Finance & Strategy) — Flipkart](https://www.iimjobs.com/j/director-corporate-finance-flipkart-1749283)
+### 323. [Director (Corporate Finance & Strategy) — Flipkart](https://www.iimjobs.com/j/director-corporate-finance-flipkart-1749283)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
@@ -3720,25 +3360,7 @@ Responsibilities:
 - Evaluate M&A targets and joint-venture opportunities in e-commerce and quick commerce.
 - Present quarterly financial decks to the Board of Directo...
 
-### 348. [Junior HR Executive — Starshine Manufacturing Company Pvt. Ltd](https://in.indeed.com/viewjob?jk=6b64b80ec77f7603)
-- **Why your profile matches**: Matches your target role and skills in See JD.
-- **Most important skills required**: See JD
-
-- **Posting time verified**: Yes (2026-12-26)
-- **Direct application URL**: [https://in.indeed.com/viewjob?jk=6b64b80ec77f7603](https://in.indeed.com/viewjob?jk=6b64b80ec77f7603)
-- **Concerns**: Junior role (1–3 yrs)
-- **Job Description Summary**: **JOB DESCRIPTION – JUNIOR HR OFFICER**
-
-**Company:** Starshine Manufacturing Company Private Limited  
-**Location:** Murbad, Thane, Maharashtra  
-**Department:** Human Resources & Administration  
-**Designation:** Junior HR Officer  
-**Reporting To:** HR Manager / Head – HR & Administration  
-**Job Type:** Full-Time | Factory-Based
-
-**1. Job Purpo...
-
-### 349. [Vice President (Institutional & B2B Sales) — ICICI Securities](https://www.iimjobs.com/j/vp-institutional-sales-icici-1749811)
+### 324. [Vice President (Institutional & B2B Sales) — ICICI Securities](https://www.iimjobs.com/j/vp-institutional-sales-icici-1749811)
 - **Why your profile matches**: Matches your target role and skills in See JD.
 - **Most important skills required**: See JD
 
